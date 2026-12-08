@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Corsica at Fifty — Stage 1: Bonifacio to Zonza (71 km | ~1,600 m)</name>
+    <desc>Pure tarmac South-to-North Stage 1: T10 -&gt; D59 (Sotta, Col de Bacinu 809m, Carbini, Levie) -&gt; D268 (Zonza). Optional +18 km RT out-and-back to Col de Bavella (1,218m, max 7.0%) included as POI.</desc>
+    <author>
+      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
+    </author>
+    <time>2026-12-08T17:11:06Z</time>
+  </metadata>
+  <wpt lat="41.386944" lon="9.156944">
+    <ele>20.0</ele>
+    <name>Bonifacio Start</name>
+    <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>
+    <sym>Flag, Green</sym>
+    <type>Start</type>
+  </wpt>
+  <wpt lat="41.545556" lon="9.195556">
+    <ele>100.0</ele>
+    <name>Sotta - Boulangerie Artisanale</name>
+    <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.631458" lon="9.152136">
+    <ele>809.0</ele>
+    <name>Col de Bacinu (809m)</name>
+    <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>
+    <sym>Summit</sym>
+    <type>Col</type>
+  </wpt>
+  <wpt lat="41.679722" lon="9.147222">
+    <ele>600.0</ele>
+    <name>Carbini (D59)</name>
+    <desc>Quiet Alta Rocca granite village on D59.</desc>
+    <sym>Waypoint</sym>
+    <type>Village</type>
+  </wpt>
+  <wpt lat="41.704722" lon="9.123611">
+    <ele>656.0</ele>
+    <name>Levie - La Boulangerie</name>
+    <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.750278" lon="9.171111">
+    <ele>762.0</ele>
+    <name>Zonza Finish</name>
+    <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>
+    <sym>Flag, Red</sym>
+    <type>Finish</type>
+  </wpt>
+  <wpt lat="41.795833" lon="9.224722">
+    <ele>1218.0</ele>
+    <name>Col de Bavella (Optional +18km RT)</name>
+    <desc>Optional unladen afternoon climb from Zonza on D268 (8.9 km, 5.2% avg, 7.0% max).</desc>
+    <sym>Scenic Area</sym>
+    <type>Optional Extension</type>
+  </wpt>
+  <rte>
+    <name>C50 D1 Zonza</name>
+    <desc>Pure tarmac South-to-North Stage 1: T10 -&gt; D59 (Sotta, Col de Bacinu 809m, Carbini, Levie) -&gt; D268 (Zonza). Optional +18 km RT out-and-back to Col de Bavella (1,218m, max 7.0%) included as POI.</desc>
+    <type>Road Cycling</type>
+    <rtept lat="41.386944" lon="9.156944">
+      <ele>20.0</ele>
+      <name>Bonifacio Start</name>
+      <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>
+      <sym>Flag, Green</sym>
+    </rtept>
+    <rtept lat="41.545556" lon="9.195556">
+      <ele>100.0</ele>
+      <name>Sotta - Boulangerie Artisanale</name>
+      <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.631458" lon="9.152136">
+      <ele>809.0</ele>
+      <name>Col de Bacinu (809m)</name>
+      <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>
+      <sym>Summit</sym>
+    </rtept>
+    <rtept lat="41.679722" lon="9.147222">
+      <ele>600.0</ele>
+      <name>Carbini (D59)</name>
+      <desc>Quiet Alta Rocca granite village on D59.</desc>
+      <sym>Waypoint</sym>
+    </rtept>
+    <rtept lat="41.704722" lon="9.123611">
+      <ele>656.0</ele>
+      <name>Levie - La Boulangerie</name>
+      <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.750278" lon="9.171111">
+      <ele>762.0</ele>
+      <name>Zonza Finish</name>
+      <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>
+      <sym>Flag, Red</sym>
+    </rtept>
+  </rte>
+</gpx>

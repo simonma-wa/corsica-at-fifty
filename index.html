@@ -1,1334 +1,1746 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Corsica at Fifty — May 23–29, 2027</title>
-  <meta name="description" content="Five days of pure road tarmac, high granite passes, and unhurried morning croissants — from Bonifacio to Bastia for Simon's 50th birthday, May 23–29, 2027." />
-
-  <!-- Editorial Typography: Cormorant Garamond & DM Sans -->
+  <meta name="description" content="Five days cycling South to North across Corsica for Simon's 50th birthday. Pure road-bike tarmac, under 100 km a day, climbs capped at 6–8%, and village coffee & croissant stops." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            limestone: '#F7F3EC',
-            sand: '#EFE9DE',
-            ink: '#1B1D1B',
-            stone: '#625E57',
-            terracotta: '#A85234',
-            slate: '#2B4C59',
-            hairline: '#DDD5C7',
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"DM Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-          },
-        },
-      },
-    };
-  </script>
-
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --bg: #f7f3ec;
+      --surface: #efe9df;
+      --card: #fbf8f3;
+      --ink: #1f1b18;
+      --muted: #655b52;
+      --accent: #a65738;
+      --olive: #56634d;
+      --border: rgba(31, 27, 24, 0.12);
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--ink); }
     body {
-      background-color: #F7F3EC;
-      color: #1B1D1B;
-      font-family: 'DM Sans', sans-serif;
+      font-family: var(--sans);
+      font-weight: 400;
+      line-height: 1.68;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
     }
 
-    /* Refined editorial image frame with subtle zoom */
-    .photo-frame {
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    a { color: inherit; }
+
+    /* Top Nav */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 2.4rem;
+      color: #fff;
+      transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+      border-bottom: 1px solid transparent;
+    }
+    .nav.scrolled {
+      background: rgba(247, 243, 236, 0.94);
+      backdrop-filter: blur(12px);
+      color: var(--ink);
+      border-bottom-color: var(--border);
+    }
+    .nav-brand {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.8rem;
+      list-style: none;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .nav-links a {
+      text-decoration: none;
+      opacity: 0.88;
+      transition: opacity 0.2s;
+    }
+    .nav-links a:hover { opacity: 1; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      height: 94vh;
+      min-height: 620px;
+      display: flex;
+      align-items: flex-end;
       overflow: hidden;
+      background: #231e1a;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
       cursor: zoom-in;
-      background-color: #E7E0D3;
+    }
+    .hero-bg img {
+      transform: scale(1.02);
+      transition: transform 0.8s ease;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(20,16,13,0.28) 0%, rgba(20,16,13,0.12) 42%, rgba(20,16,13,0.72) 100%);
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 2.4rem 4.5rem;
+      color: #fff;
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      opacity: 0.88;
+      margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(3.3rem, 7.6vw, 6.4rem);
+      font-weight: 400;
+      line-height: 0.96;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 em { font-style: italic; font-weight: 400; }
+    .hero-sub {
+      font-size: 1.05rem;
+      font-weight: 300;
+      max-width: 560px;
+      opacity: 0.92;
+      margin-bottom: 2rem;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.6rem 2.6rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-top: 1px solid rgba(255,255,255,0.26);
+      padding-top: 1.35rem;
+      opacity: 0.92;
     }
 
-    .photo-frame img {
-      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    /* Editorial Container */
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 2.4rem;
+    }
+    .section {
+      padding: 6.5rem 0;
+    }
+    .section-tight {
+      padding: 4.5rem 0;
+    }
+    .kicker {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+      font-weight: 500;
+    }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 4.2vw, 3.35rem);
+      font-weight: 400;
+      line-height: 1.1;
+      margin-bottom: 1.2rem;
+      color: var(--ink);
+    }
+    .lead {
+      font-family: var(--serif);
+      font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+      line-height: 1.5;
+      color: #2f2924;
+      font-weight: 400;
     }
 
-    .photo-frame:hover img {
+    /* Intro Letter */
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 4.5rem;
+      align-items: start;
+    }
+    .intro-body p {
+      color: var(--muted);
+      margin-top: 1.2rem;
+      font-size: 0.98rem;
+    }
+    .signature {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.6rem;
+      color: var(--ink);
+      margin-top: 1.6rem;
+    }
+    .facts-box {
+      background: var(--surface);
+      padding: 2.4rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+    }
+    .fact-row {
+      padding: 0.95rem 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.9rem;
+    }
+    .fact-row:first-child { padding-top: 0; }
+    .fact-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .fact-label {
+      color: var(--muted);
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      padding-top: 0.15rem;
+    }
+    .fact-val {
+      text-align: right;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    /* Photo Figures */
+    figure.photo {
+      position: relative;
+      overflow: hidden;
+      border-radius: 3px;
+      background: #e3dcd0;
+      cursor: zoom-in;
+    }
+    figure.photo img {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    figure.photo:hover img {
       transform: scale(1.03);
     }
-
-    /* Gentle scroll-reveal */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    figure.photo figcaption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 2.2rem 1.25rem 0.95rem;
+      background: linear-gradient(180deg, transparent 0%, rgba(20,16,13,0.72) 100%);
+      color: #fff;
+      font-size: 0.8rem;
+      letter-spacing: 0.03em;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
     }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    figure.photo figcaption span.loc {
+      font-family: var(--serif);
+      font-size: 1.08rem;
+      font-style: italic;
     }
 
-    /* Lightbox transition */
-    #lightbox {
-      transition: opacity 0.28s ease;
+    /* Day Chapters */
+    .chapter {
+      padding: 5.5rem 0;
+      border-top: 1px solid var(--border);
+    }
+    .chapter-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem 2.5rem;
+      margin-bottom: 2.4rem;
+    }
+    .chapter-head-left { max-width: 680px; }
+    .day-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 1.25rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      margin-top: 0.4rem;
+    }
+    .day-meta-line .dot { opacity: 0.4; }
+    .inline-gpx-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.74rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(166, 87, 56, 0.35);
+      padding-bottom: 2px;
+      transition: border-color 0.2s, color 0.2s;
+      cursor: pointer;
+    }
+    .inline-gpx-link:hover {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+    .chapter-narrative {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3rem;
+      margin-bottom: 2.6rem;
+      align-items: start;
+    }
+    .chapter-narrative p {
+      color: #3f3832;
+      font-size: 0.98rem;
+    }
+    .cafe-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      padding: 1.45rem 1.65rem;
+      border-radius: 3px;
+    }
+    .cafe-card-title {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+    }
+    .cafe-list {
+      list-style: none;
+      display: grid;
+      gap: 0.7rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .cafe-list strong { color: var(--ink); font-weight: 600; }
+
+    /* Varied Magazine Layouts */
+    .layout-1 {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      grid-template-rows: 270px 270px;
+      gap: 1rem;
+    }
+    .layout-1 .span-tall { grid-row: span 2; }
+
+    .layout-strip-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .layout-strip-3 figure { height: 240px; }
+
+    .layout-2 {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr 1fr;
+      gap: 1rem;
+    }
+    .layout-2 figure { height: 390px; }
+
+    .layout-3-top {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .layout-3-top figure { height: 360px; }
+    .layout-3-bot {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+    .layout-3-bot figure { height: 225px; }
+
+    .layout-4 {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .layout-4 figure { height: 340px; }
+    .layout-4-sub {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .layout-4-sub figure { height: 255px; }
+
+    .layout-5-hero {
+      height: 440px;
+      margin-bottom: 1rem;
+    }
+    .layout-5-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .layout-5-grid figure { height: 255px; }
+    .layout-5-duo {
+      display: grid;
+      grid-template-columns: 1fr 1.45fr;
+      gap: 1rem;
+    }
+    .layout-5-duo figure { height: 320px; }
+
+    /* Cafe Rhythm Interlude */
+    .interlude {
+      background: #25201c;
+      color: #f4efe6;
+      padding: 6rem 0;
+    }
+    .interlude h2 { color: #fff; }
+    .interlude .kicker { color: #d5926f; }
+    .interlude-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+    .interlude-item {
+      border-top: 1px solid rgba(255,255,255,0.18);
+      padding-top: 1.4rem;
+    }
+    .interlude-num {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.55rem;
+      color: #d5926f;
+      margin-bottom: 0.4rem;
+    }
+    .interlude-item h3 {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin-bottom: 0.65rem;
+      color: #fff;
+    }
+    .interlude-item p {
+      font-size: 0.88rem;
+      color: rgba(244, 239, 230, 0.78);
+      line-height: 1.65;
+    }
+
+    /* Logistics / Getting There */
+    .travel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+    .travel-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 2rem 2.1rem;
+      border-radius: 4px;
+    }
+    .travel-card h3 {
+      font-family: var(--serif);
+      font-size: 1.65rem;
+      font-weight: 500;
+      margin-bottom: 0.7rem;
+      color: var(--ink);
+    }
+    .travel-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+    }
+    .travel-card p:last-child { margin-bottom: 0; }
+    .travel-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--olive);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Garmin GPX Section */
+    .gpx-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 5.5rem 0;
+    }
+    .gpx-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2.2rem;
+    }
+    .gpx-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.45rem 1.55rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      text-decoration: none;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+    }
+    .gpx-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 24px rgba(31, 27, 24, 0.06);
+    }
+    .gpx-card.featured {
+      background: #25201c;
+      border-color: #25201c;
+      color: #f7f3ec;
+    }
+    .gpx-card.featured:hover {
+      border-color: var(--accent);
+    }
+    .gpx-eyebrow {
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+      font-weight: 600;
+    }
+    .gpx-card.featured .gpx-eyebrow { color: #d5926f; }
+    .gpx-title {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      line-height: 1.2;
+      margin-bottom: 0.45rem;
+    }
+    .gpx-sub {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 1.15rem;
+    }
+    .gpx-card.featured .gpx-sub { color: rgba(247, 243, 236, 0.76); }
+    .gpx-dl-label {
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .gpx-card.featured .gpx-dl-label { color: #fff; }
+
+    details.gpx-help {
+      margin-top: 1.8rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 1.1rem 1.4rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    details.gpx-help summary {
+      cursor: pointer;
+      font-weight: 500;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+    details.gpx-help ol {
+      margin: 0.85rem 0 0 1.25rem;
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    /* RSVP Section */
+    .rsvp-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .rsvp-form {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 2.5rem;
+      border-radius: 4px;
+      margin-top: 2rem;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .form-field.full { grid-column: span 2; }
+    .form-field label {
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      font-family: var(--sans);
+      font-size: 0.94rem;
+      padding: 0.75rem 0.9rem;
+      border: 1px solid rgba(31, 27, 24, 0.2);
+      border-radius: 3px;
+      background: #fff;
+      color: var(--ink);
+      outline: none;
+    }
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: var(--accent);
+    }
+    .rsvp-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.5rem;
+    }
+    .btn {
+      font-family: var(--sans);
+      font-size: 0.76rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 0.9rem 1.45rem;
+      border-radius: 3px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #fff;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn:hover { background: var(--accent); border-color: var(--accent); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: rgba(31, 27, 24, 0.28);
+    }
+    .btn-ghost:hover {
+      background: var(--surface);
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+    .rsvp-preview {
+      margin-top: 1.25rem;
+      padding: 1rem 1.15rem;
+      background: var(--surface);
+      border-radius: 3px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      white-space: pre-wrap;
+      display: none;
+    }
+    .rsvp-preview.visible { display: block; }
+
+    /* Footer & Credits */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 3.5rem 0 4.5rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    details.credits-drawer {
+      margin-top: 1.8rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.2rem;
+    }
+    details.credits-drawer summary {
+      cursor: pointer;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .credits-list {
+      margin-top: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 0.55rem 1.5rem;
+      list-style: none;
+      font-size: 0.78rem;
+    }
+    .credits-list a { text-decoration: underline; text-underline-offset: 2px; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(18, 15, 12, 0.95);
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-img-wrap {
+      max-width: min(1160px, 92vw);
+      max-height: 76vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox-img-wrap img {
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: 76vh;
+      object-fit: contain;
+      border-radius: 2px;
+    }
+    .lightbox-meta {
+      max-width: 760px;
+      text-align: center;
+      color: #f4efe6;
+      margin-top: 1.25rem;
+    }
+    .lightbox-title {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-style: italic;
+    }
+    .lightbox-caption {
+      font-size: 0.9rem;
+      color: rgba(244, 239, 230, 0.8);
+      margin-top: 0.25rem;
+    }
+    .lightbox-credit {
+      font-size: 0.74rem;
+      color: rgba(244, 239, 230, 0.55);
+      margin-top: 0.4rem;
+    }
+    .lightbox-btn {
+      position: fixed;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.22);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 1.25rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      transition: background 0.2s;
+    }
+    .lightbox-btn:hover { background: rgba(255,255,255,0.24); }
+    .lb-close { top: 1.5rem; right: 1.5rem; }
+    .lb-prev { left: 1.5rem; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 1.5rem; top: 50%; transform: translateY(-50%); }
+
+    @media (max-width: 920px) {
+      .nav { padding: 0.95rem 1.35rem; }
+      .nav-links { display: none; }
+      .container, .hero-content { padding-left: 1.35rem; padding-right: 1.35rem; }
+      .intro-grid, .chapter-narrative, .travel-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .interlude-grid { grid-template-columns: 1fr 1fr; }
+      .gpx-grid { grid-template-columns: 1fr 1fr; }
+      .layout-1 { grid-template-columns: 1fr; grid-template-rows: auto; }
+      .layout-1 figure, .layout-1 .span-tall { grid-row: auto; height: 280px; }
+      .layout-2, .layout-3-top, .layout-3-bot, .layout-4, .layout-4-sub, .layout-5-grid, .layout-5-duo, .layout-strip-3 {
+        grid-template-columns: 1fr;
+      }
+      .layout-2 figure, .layout-3-top figure, .layout-3-bot figure, .layout-4 figure, .layout-4-sub figure, .layout-5-hero, .layout-5-grid figure, .layout-5-duo figure, .layout-strip-3 figure {
+        height: 270px;
+      }
+    }
+    @media (max-width: 600px) {
+      .interlude-grid, .gpx-grid, .form-grid { grid-template-columns: 1fr; }
+      .form-field.full { grid-column: auto; }
+      .rsvp-form { padding: 1.6rem; }
     }
   </style>
 </head>
-<body class="bg-limestone text-ink selection:bg-terracotta selection:text-limestone overflow-x-hidden">
+<body>
 
-  <!-- ======================================================================= -->
-  <!-- 1. MINIMAL FLOATING MAGAZINE NAVIGATION                                 -->
-  <!-- ======================================================================= -->
-  <header id="site-nav" class="fixed top-0 inset-x-0 z-40 transition-all duration-500 text-limestone">
-    <div class="max-w-7xl mx-auto px-6 sm:px-10 h-20 flex items-center justify-between">
-      <a href="#top" class="font-serif text-xl sm:text-2xl tracking-[0.14em] uppercase font-medium">
-        Corsica <span class="opacity-60 mx-1">&middot;</span> 50
-      </a>
+  <nav class="nav" id="topNav">
+    <a href="#" class="nav-brand">Corsica at Fifty</a>
+    <ul class="nav-links">
+      <li><a href="#invitation">The Ride</a></li>
+      <li><a href="#day-1">Five Days</a></li>
+      <li><a href="#cafes">Café Rhythm</a></li>
+      <li><a href="#travel">Getting There</a></li>
+      <li><a href="#gpx">GPX Files</a></li>
+      <li><a href="#rsvp">Join Me</a></li>
+    </ul>
+  </nav>
 
-      <!-- Desktop Chapter Links -->
-      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.2em]">
-        <a href="#the-idea" class="hover:opacity-65 transition-opacity">The Idea</a>
-        <a href="#five-days" class="hover:opacity-65 transition-opacity">Five Days</a>
-        <a href="#rituals" class="hover:opacity-65 transition-opacity">Caf&eacute; Rituals</a>
-        <a href="#weather" class="hover:opacity-65 transition-opacity">Weather</a>
-        <a href="#logistics" class="hover:opacity-65 transition-opacity">Logistics</a>
-        <a href="#rsvp" class="pb-1 border-b border-current hover:opacity-65 transition-opacity">Join Me</a>
-      </nav>
-
-      <!-- Mobile Menu Toggle -->
-      <button id="mobile-toggle" aria-label="Toggle navigation" class="md:hidden text-xs uppercase tracking-[0.22em] py-2">
-        Menu
-      </button>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg" data-photo="hero">
+      <img alt="Bonifacio white limestone cliffs and citadel in Corsica" />
     </div>
-
-    <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="hidden md:hidden bg-limestone/98 backdrop-blur-md text-ink border-b border-hairline px-6 py-7 space-y-5">
-      <a href="#the-idea" class="mobile-link block font-serif text-2xl">The Idea</a>
-      <a href="#five-days" class="mobile-link block font-serif text-2xl">Five Days</a>
-      <a href="#rituals" class="mobile-link block font-serif text-2xl">Caf&eacute; Rituals</a>
-      <a href="#weather" class="mobile-link block font-serif text-2xl">Weather</a>
-      <a href="#logistics" class="mobile-link block font-serif text-2xl">Logistics</a>
-      <a href="#rsvp" class="mobile-link block font-serif text-2xl italic text-terracotta">Join Me</a>
+    <div class="hero-content">
+      <p class="eyebrow">Simon’s 50th Birthday Ride · South to North</p>
+      <h1>Corsica <em>at Fifty</em></h1>
+      <p class="hero-sub">Five unhurried days of pure road-bike tarmac from Bonifacio’s white cliffs to Bastia’s Old Port — rhythmic mountain cols, cliffside coastal roads, and warm croissants in stone French villages every morning.</p>
+      <div class="hero-meta">
+        <span>May 23 – 29, 2027</span>
+        <span>Bonifacio → Bastia</span>
+        <span>Max 100 km / Day</span>
+        <span>Climbs Capped 6–8%</span>
+        <span>21–23°C Spring Sun</span>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-
-    <!-- ======================================================================= -->
-    <!-- 2. FULL-BLEED EDITORIAL HERO (Bonifacio Limestone Cliffs)               -->
-    <!-- ======================================================================= -->
-    <section class="relative h-[80vh] min-h-[560px] w-full flex items-end overflow-hidden bg-ink">
-      <img
-        data-photo-key="heroBonifacio"
-        loading="eager"
-        referrerpolicy="no-referrer"
-        alt="Bonifacio white limestone cliffs and Escalier du roi d'Aragon"
-        class="absolute inset-0 w-full h-full object-cover object-center"
-      />
-      <!-- Subtle warm vignette -->
-      <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/30 to-ink/35"></div>
-
-      <div class="relative z-10 max-w-7xl mx-auto w-full px-6 sm:px-10 pb-12 sm:pb-16">
-        <div class="max-w-3xl text-limestone">
-          <div class="inline-flex flex-wrap items-center gap-3 bg-terracotta/95 text-limestone px-4 py-2 mb-5 text-xs sm:text-sm uppercase tracking-[0.22em] font-medium shadow-sm">
-            <span>Sun, May 23 &ndash; Sat, May 29, 2027</span>
-            <span class="opacity-50">&middot;</span>
-            <span>Simon&rsquo;s 50th</span>
-          </div>
-          <h1 class="font-serif text-5xl sm:text-7xl lg:text-[5.5rem] leading-[0.95] font-normal tracking-tight mb-5">
-            Corsica at <span class="italic">Fifty</span>
-          </h1>
-          <p class="text-base sm:text-lg text-limestone/90 font-light leading-relaxed max-w-2xl mb-7">
-            Five days of pure road tarmac, high granite passes, and unhurried morning croissants &mdash; from Figari / Bonifacio to Bastia.
-          </p>
-
-          <!-- Quiet Inline Key Facts -->
-          <div class="pt-5 border-t border-limestone/25 flex flex-wrap items-center gap-x-5 gap-y-2 text-[11px] sm:text-xs uppercase tracking-[0.22em] text-limestone/85">
-            <span>~370&ndash;425 km Total</span>
-            <span class="opacity-40">&middot;</span>
-            <span>Every Day &le; 100 km</span>
-            <span class="opacity-40">&middot;</span>
-            <span>2+ Caf&eacute; Stops Daily</span>
-            <span class="opacity-40">&middot;</span>
-            <span>Zero Gravel</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 2B. AT-A-GLANCE 5-DAY OVERVIEW STRIP (Visible right below the fold)     -->
-    <!-- ======================================================================= -->
-    <section aria-label="5-Day Route Overview" class="bg-sand border-b border-hairline py-8 sm:py-10 px-6 sm:px-10">
-      <div class="max-w-7xl mx-auto">
-        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-6">
-          <p class="text-xs uppercase tracking-[0.24em] text-terracotta font-medium">
-            At a Glance &middot; Sun May 23 (Arrive) &rarr; Sat May 29 (Depart)
-          </p>
-          <p class="text-xs uppercase tracking-[0.18em] text-stone">
-            Bonifacio &rarr; Bastia &middot; Jump to a Stage
-          </p>
+  <!-- INVITATION / INTRO -->
+  <section class="section" id="invitation">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-body">
+          <p class="kicker">The Invitation</p>
+          <h2>Five days, two seas, and a bakery in every valley.</h2>
+          <p class="lead">Turning fifty deserves better than a single evening around a dinner table. I want to spend a week in late May riding the spine of Corsica with good friends — fast enough to feel earned, civilised enough to linger over espresso.</p>
+          <p>We start on Sunday evening above Bonifacio’s white limestone cliffs and finish six nights later over a long birthday dinner at Bastia’s Old Port. Every stage is intentionally capped under 100 km on 100% pure road-bike tarmac, with every mountain pass audited so we ride smooth 4–6.5% climbs rather than brutal Alpine walls.</p>
+          <p>A shared luggage van carries bags and bike boxes from hotel to hotel, leaving us light on the climbs and free to add optional afternoon spins to Col de Bavella, the Scala di Santa Regina gorge, or pastel Erbalunga whenever the legs want more.</p>
+          <p class="signature">— Simon</p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
-          <a href="#day-1" class="group block border-t border-hairline pt-3.5 hover:border-terracotta transition-colors">
-            <div class="flex items-baseline justify-between gap-2">
-              <span class="font-serif italic text-lg text-terracotta">Day 01</span>
-              <span class="text-[11px] uppercase tracking-[0.16em] text-stone">Mon, May 24</span>
-            </div>
-            <p class="font-serif text-xl text-ink group-hover:text-terracotta transition-colors mt-0.5">Bonifacio &rarr; Zonza</p>
-            <p class="text-xs text-stone mt-1">71 km (89 km w/ Bavella) &middot; ~1,600 m</p>
-          </a>
-          <a href="#day-2" class="group block border-t border-hairline pt-3.5 hover:border-terracotta transition-colors">
-            <div class="flex items-baseline justify-between gap-2">
-              <span class="font-serif italic text-lg text-terracotta">Day 02</span>
-              <span class="text-[11px] uppercase tracking-[0.16em] text-stone">Tue, May 25</span>
-            </div>
-            <p class="font-serif text-xl text-ink group-hover:text-terracotta transition-colors mt-0.5">Zonza &rarr; Ghisoni</p>
-            <p class="text-xs text-stone mt-1">83 km &middot; ~1,800 m &middot; Vaccia &amp; Verde</p>
-          </a>
-          <a href="#day-3" class="group block border-t border-hairline pt-3.5 hover:border-terracotta transition-colors">
-            <div class="flex items-baseline justify-between gap-2">
-              <span class="font-serif italic text-lg text-terracotta">Day 03</span>
-              <span class="text-[11px] uppercase tracking-[0.16em] text-stone">Wed, May 26</span>
-            </div>
-            <p class="font-serif text-xl text-ink group-hover:text-terracotta transition-colors mt-0.5">Ghisoni &rarr; Corte</p>
-            <p class="text-xs text-stone mt-1">40&ndash;57 km (~90 km w/ Scala)</p>
-          </a>
-          <a href="#day-4" class="group block border-t border-hairline pt-3.5 hover:border-terracotta transition-colors">
-            <div class="flex items-baseline justify-between gap-2">
-              <span class="font-serif italic text-lg text-terracotta">Day 04</span>
-              <span class="text-[11px] uppercase tracking-[0.16em] text-stone">Thu, May 27</span>
-            </div>
-            <p class="font-serif text-xl text-ink group-hover:text-terracotta transition-colors mt-0.5">Corte &rarr; Saint-Florent</p>
-            <p class="text-xs text-stone mt-1">~82 km &middot; ~1,250 m &middot; Lama &amp; Agriates</p>
-          </a>
-          <a href="#day-5" class="group block border-t border-hairline pt-3.5 hover:border-terracotta transition-colors">
-            <div class="flex items-baseline justify-between gap-2">
-              <span class="font-serif italic text-lg text-terracotta">Day 05</span>
-              <span class="text-[11px] uppercase tracking-[0.16em] text-stone">Fri, May 28</span>
-            </div>
-            <p class="font-serif text-xl text-ink group-hover:text-terracotta transition-colors mt-0.5">Saint-Florent &rarr; Bastia</p>
-            <p class="text-xs text-stone mt-1">~78 km &middot; ~1,350 m &middot; Cap Corse</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 3. PERSONAL INVITATION LETTER ("Why Corsica, Why Fifty")                -->
-    <!-- ======================================================================= -->
-    <section id="the-idea" class="py-20 sm:py-32 px-6 sm:px-10 max-w-7xl mx-auto">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-        <!-- Left: Tall Portrait Photograph of Bonifacio Cliffs (2:3) -->
-        <figure class="lg:col-span-5 reveal">
-          <div class="photo-frame aspect-[2/3]">
-            <img data-photo-key="bonifacioCliffsPortrait" loading="lazy" referrerpolicy="no-referrer" alt="The dramatic vertical limestone cliffs of Bonifacio" class="w-full h-full object-cover" />
+        <aside class="facts-box">
+          <div class="fact-row">
+            <span class="fact-label">Dates</span>
+            <span class="fact-val">Sun May 23 – Sat May 29, 2027</span>
           </div>
-          <figcaption class="text-xs text-stone mt-3 tracking-wide">
-            Bonifacio&rsquo;s stratified limestone cliffs &mdash; where we roll out on Day 01.
-          </figcaption>
-        </figure>
-
-        <!-- Right: Warm First-Person Letter from Simon -->
-        <div class="lg:col-span-7 lg:pl-6 reveal">
-          <p class="text-xs uppercase tracking-[0.25em] text-terracotta mb-5">Why Corsica, Why Fifty</p>
-          <h2 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.06] font-normal text-ink mb-8">
-            Turning fifty in May 2027 deserves <span class="italic">mountain passes</span>, not a banquet hall.
-          </h2>
-
-          <div class="space-y-5 text-stone text-[15px] sm:text-base leading-[1.85]">
-            <p>
-              I&rsquo;ve been dreaming about this ride for years: five consecutive days on road bikes straight up the spine of Corsica, starting atop the white limestone cliffs of Bonifacio in the south and finishing beside the twin bell towers of Bastia&rsquo;s Old Port in the north.
-            </p>
-            <p>
-              The idea is simple. Every single stage is capped strictly under 100&nbsp;km on 100% paved road-bike tarmac &mdash; zero gravel, zero broken D81B. We climb through silent pine forests and granite gorges in the warm late-May morning air, stop at least twice a day for fresh village croissants and espressos, and still have energy left for long dinners by the sea.
-            </p>
-            <p>
-              Whether you fly in for the full week (Sunday, May 23 &ndash; Saturday, May 29, 2027) or join mid-trip in Corte for the final two coastal stages and 50th birthday dinner, I&rsquo;d love to share this island with good friends.
-            </p>
+          <div class="fact-row">
+            <span class="fact-label">Route</span>
+            <span class="fact-val">Bonifacio → Bastia (South → North)</span>
           </div>
-
-          <!-- Quiet Pull-Quote -->
-          <blockquote class="my-10 pl-6 border-l-2 border-terracotta font-serif italic text-2xl sm:text-3xl text-ink leading-snug">
-            &ldquo;Climb steady in the morning, linger at every boulangerie before noon, and let the Mediterranean wait at the bottom of the pass.&rdquo;
-          </blockquote>
-
-          <p class="font-serif italic text-2xl text-ink">&mdash; Simon</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 4. FIVE DISTINCT MAGAZINE DAY CHAPTERS                                  -->
-    <!-- ======================================================================= -->
-    <section id="five-days" class="border-t border-hairline bg-limestone">
-
-      <!-- Night 0 Arrival Strip -->
-      <div class="bg-sand/70 border-b border-hairline py-8 px-6 sm:px-10">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div>
-            <span class="text-[11px] uppercase tracking-[0.24em] text-terracotta">Night 0 &middot; Sunday, May 23</span>
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mt-1">Arrive Figari (FSC) &rarr; Bonifacio <span class="italic text-stone text-xl">(21 km / ~21 min transfer)</span></h3>
+          <div class="fact-row">
+            <span class="fact-label">Distance</span>
+            <span class="fact-val">~350 km base (~435 km w/ bonuses)</span>
           </div>
-          <p class="text-sm text-stone max-w-xl leading-relaxed">
-            Gather for welcome drinks above Bonifacio&rsquo;s white limestone cliffs, pick up pre-delivered rental bikes, and hand bags to the luggage transfer.
-          </p>
-        </div>
-      </div>
-
-      <!-- ===================================================================== -->
-      <!-- DAY 01: Cliffs to Spires (Bonifacio -> Zonza + optional Bavella)      -->
-      <!-- ===================================================================== -->
-      <article id="day-1" class="py-20 sm:py-28 px-6 sm:px-10 max-w-7xl mx-auto border-b border-hairline reveal">
-        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-5">
-          <span class="font-serif italic text-2xl text-terracotta">Day 01 &middot; Cliffs to Spires</span>
-          <span class="text-[11px] uppercase tracking-[0.22em] text-stone">71 km &middot; ~1,600 m (89 km &middot; ~2,050 m w/ Bavella) &middot; T10 &rarr; D59 &rarr; D268</span>
-        </div>
-
-        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-ink leading-[1.05] mb-10 max-w-4xl">
-          Bonifacio to Zonza &amp; Optional <span class="italic">Col de Bavella</span>
-        </h2>
-
-        <!-- Wide Panorama Hero for Day 01 -->
-        <figure class="mb-10 sm:mb-14">
-          <div class="photo-frame aspect-[21/9]">
-            <img data-photo-key="colDeBavella" loading="lazy" referrerpolicy="no-referrer" alt="Panorama from Col de Bavella" class="w-full h-full object-cover" />
+          <div class="fact-row">
+            <span class="fact-label">Daily Cap</span>
+            <span class="fact-val">40–83 km/day (strictly ≤ 100 km)</span>
           </div>
-          <figcaption class="text-xs text-stone mt-3 tracking-wide">
-            Col de Bavella (1,218 m) &mdash; optional unladen afternoon out-and-back beneath the jagged Aiguilles de Bavella.
-          </figcaption>
-        </figure>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          <!-- Left: Two-Up Photos + Story -->
-          <div class="lg:col-span-7 space-y-8">
-            <p class="text-stone text-base leading-[1.85]">
-              We roll out from Bonifacio along the T10 and turn inland on the quiet D59 through Sotta, climbing Col de Bacinu and continuing via Levie on the D268 into Zonza (71&nbsp;km, ~1,600&nbsp;m). After dropping bags at the hotel, riders with fresh legs can add an unladen out-and-back up to the granite spires of <strong class="text-ink font-medium">Col de Bavella (1,218 m)</strong> for 89&nbsp;km total.
-            </p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <figure>
-                <div class="photo-frame aspect-[4/3]">
-                  <img data-photo-key="bonifacioPort" loading="lazy" referrerpolicy="no-referrer" alt="Bonifacio harbor and fortified upper town" class="w-full h-full object-cover" />
-                </div>
-                <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-                  Morning departure from Bonifacio&rsquo;s harbor.
-                </figcaption>
-              </figure>
-              <figure>
-                <div class="photo-frame aspect-[3/2] sm:aspect-[4/3]">
-                  <img data-photo-key="zonzaBavella" loading="lazy" referrerpolicy="no-referrer" alt="Village of Zonza beneath the Aiguilles de Bavella" class="w-full h-full object-cover" />
-                </div>
-                <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-                  Zonza resting beneath the Aiguilles de Bavella.
-                </figcaption>
-              </figure>
-            </div>
+          <div class="fact-row">
+            <span class="fact-label">Surface &amp; Grade</span>
+            <span class="fact-val">100% paved tarmac · 6–8% max</span>
           </div>
-
-          <!-- Right: Coffee & Croissant Tasting Notes -->
-          <aside class="lg:col-span-5 bg-sand p-8 sm:p-10 border border-hairline">
-            <p class="text-[11px] uppercase tracking-[0.24em] text-terracotta mb-6">Mandatory Caf&eacute; &amp; Croissant Stops</p>
-            <div class="space-y-6 divide-y divide-hairline">
-              <div>
-                <h3 class="font-serif text-2xl text-ink mb-1">1. Sotta <span class="text-base italic text-stone">(~18 km)</span></h3>
-                <p class="text-[11px] uppercase tracking-[0.16em] text-slate mb-2">Boulangerie Artisanale</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Our easy warm-up stop before the first climb &mdash; warm croissants and <em>pains au chocolat</em> fresh out of the oven before Col de Bacinu.
-                </p>
-              </div>
-              <div class="pt-6">
-                <h3 class="font-serif text-2xl text-ink mb-1">2. Levie <span class="text-base italic text-stone">(~56 km)</span></h3>
-                <p class="text-[11px] uppercase tracking-[0.16em] text-slate mb-2">La Boulangerie &middot; Alta Rocca Square</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Sunlit tables on the stone Alta Rocca square for flaky croissants and local lemon-<em>brocciu</em> tarts before rolling into Zonza.
-                </p>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </article>
-
-      <!-- ===================================================================== -->
-      <!-- DAY 02: Mountain Spine (Zonza -> Ghisoni)                             -->
-      <!-- ===================================================================== -->
-      <article id="day-2" class="py-20 sm:py-28 px-6 sm:px-10 max-w-7xl mx-auto border-b border-hairline reveal">
-        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-5">
-          <span class="font-serif italic text-2xl text-terracotta">Day 02 &middot; Mountain Spine</span>
-          <span class="text-[11px] uppercase tracking-[0.22em] text-stone">83 km &middot; ~1,800 m climbing &middot; D420 &rarr; D69</span>
-        </div>
-
-        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-ink leading-[1.05] mb-12 max-w-4xl">
-          Zonza to Ghisoni via <span class="italic">Col de la Vaccia &amp; Col de Verde</span>
-        </h2>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start mb-12">
-          <div class="lg:col-span-5 space-y-6">
-            <p class="text-stone text-base leading-[1.85]">
-              Our pure mountain-spine stage follows the D420 and D69 through Quenza and Aull&egrave;ne, cresting <strong class="text-ink font-medium">Col de la Vaccia</strong> before dropping into Zicavo. From there, a steady climb through silent beech and pine forests takes us over <strong class="text-ink font-medium">Col de Verde (1,289 m)</strong> and down into the granite amphitheater of Ghisoni.
-            </p>
-            <p class="text-sm text-stone leading-relaxed border-l-2 border-hairline pl-4">
-              Capping the day in Ghisoni keeps the stage at a crisp 83&nbsp;km instead of pushing all the way to Corte &mdash; leaving plenty of time for an unhurried evening in the mountains.
-            </p>
+          <div class="fact-row">
+            <span class="fact-label">Village Stops</span>
+            <span class="fact-val">2–3 boulangeries &amp; cafés daily</span>
           </div>
-          <div class="lg:col-span-7">
-            <figure>
-              <div class="photo-frame aspect-[16/10]">
-                <img data-photo-key="ghisoniVillage" loading="lazy" referrerpolicy="no-referrer" alt="Ghisoni mountain village in the Corsican interior" class="w-full h-full object-cover" />
-              </div>
-              <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-                Ghisoni &mdash; our mountain-spine finish tucked beneath granite spires.
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-
-        <!-- Horizontal Coffee & Croissant Band -->
-        <aside class="bg-sand p-8 sm:p-10 border border-hairline">
-          <p class="text-[11px] uppercase tracking-[0.24em] text-terracotta mb-6">Mandatory Caf&eacute; &amp; Croissant Stops</p>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div>
-              <h3 class="font-serif text-2xl text-ink mb-1">1. Aull&egrave;ne <span class="text-base italic text-stone">(~15 km)</span></h3>
-              <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-2">Granite Village Espresso</p>
-              <p class="text-sm text-stone leading-relaxed">
-                Quiet granite-village espresso stop right before we turn upward onto Col de la Vaccia.
-              </p>
-            </div>
-            <div>
-              <h3 class="font-serif text-2xl text-ink mb-1">2. Zicavo <span class="text-base italic text-stone">(~46 km)</span></h3>
-              <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-2">Quai de l&rsquo;&Eacute;glise &amp; Le Florida</p>
-              <p class="text-sm text-stone leading-relaxed">
-                Village bakery on Quai de l&rsquo;&Eacute;glise paired with Le Florida&rsquo;s sunny terrace before the long forest climb up Col de Verde.
-              </p>
-            </div>
-            <div>
-              <h3 class="font-serif text-2xl text-ink mb-1">3. Cozzano <span class="text-base italic text-stone">(~58 km)</span></h3>
-              <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-2">Mid-Climb Refuel</p>
-              <p class="text-sm text-stone leading-relaxed">
-                Quick coffee and bidon refill on the way up toward Col de Verde.
-              </p>
-            </div>
+          <div class="fact-row">
+            <span class="fact-label">Weather</span>
+            <span class="fact-val">21–23°C · Clear of French holidays</span>
           </div>
         </aside>
-      </article>
+      </div>
+    </div>
+  </section>
 
-      <!-- ===================================================================== -->
-      <!-- DAY 03: Flex & Gorge Day (Ghisoni -> Corte + optional Scala)          -->
-      <!-- ===================================================================== -->
-      <article id="day-3" class="py-20 sm:py-28 px-6 sm:px-10 max-w-7xl mx-auto border-b border-hairline reveal">
-        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-5">
-          <span class="font-serif italic text-2xl text-terracotta">Day 03 &middot; Flex &amp; Gorge Day</span>
-          <span class="text-[11px] uppercase tracking-[0.22em] text-stone">40&ndash;57 km &middot; ~1,050&ndash;1,400 m (~90 km w/ Scala di Santa Regina) &middot; D69 &rarr; T20 (+ D18/D84)</span>
-        </div>
-
-        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-ink leading-[1.05] mb-10 max-w-4xl">
-          Col de Sorba to Corte &amp; Optional <span class="italic">Scala di Santa Regina</span>
-        </h2>
-
-        <!-- Hero Feature Photo: Scala di Santa Regina -->
-        <figure class="mb-10 sm:mb-14">
-          <div class="photo-frame aspect-[16/9]">
-            <img data-photo-key="scalaDiSantaRegina" loading="lazy" referrerpolicy="no-referrer" alt="The raw granite gorge of Scala di Santa Regina on the D84" class="w-full h-full object-cover" />
-          </div>
-          <figcaption class="text-xs text-stone mt-3 tracking-wide">
-            The stark granite canyon of the Scala di Santa Regina (D84) &mdash; optional unladen afternoon spin from Corte.
-          </figcaption>
-        </figure>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12">
-          <figure class="lg:col-span-5">
-            <div class="photo-frame aspect-[4/3]">
-              <img data-photo-key="colDeSorba" loading="lazy" referrerpolicy="no-referrer" alt="High mountain pine forest near Col de Sorba" class="w-full h-full object-cover" />
-            </div>
-            <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-              High mountain pine forest near Col de Sorba (1,311 m).
-            </figcaption>
-          </figure>
-          <figure class="lg:col-span-4">
-            <div class="photo-frame aspect-[4/3]">
-              <img data-photo-key="corteCitadel" loading="lazy" referrerpolicy="no-referrer" alt="Hilltop Citadel of Corte in the mountain heart of Corsica" class="w-full h-full object-cover" />
-            </div>
-            <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-              Corte&rsquo;s hilltop Citadel &mdash; lunch arrival.
-            </figcaption>
-          </figure>
-          <figure class="lg:col-span-3">
-            <div class="photo-frame aspect-[4/3]">
-              <img data-photo-key="venacoVillage" loading="lazy" referrerpolicy="no-referrer" alt="Stone hillside village of Venaco" class="w-full h-full object-cover" />
-            </div>
-            <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-              Terraced rooftops in Venaco.
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          <div class="lg:col-span-5 space-y-5">
-            <p class="text-stone text-base leading-[1.85]">
-              Our built-in recovery &amp; social day. Riding Ghisoni &rarr; <strong class="text-ink font-medium">Col de Sorba (1,311 m)</strong> &rarr; Vivario &rarr; Venaco &rarr; Corte is just ~40&nbsp;km direct (or 57&nbsp;km on the official GT20 backroad loop), so everyone rolls into Corte by lunch.
-            </p>
-            <p class="text-stone text-base leading-[1.85]">
-              Riders with fresh legs can drop their bags and spin an unladen ~45&ndash;50&nbsp;km out-and-back into the dramatic granite gorge of <strong class="text-ink font-medium">Scala di Santa Regina</strong> (staying under 95&nbsp;km total), while others linger over lunch beneath the citadel.
-            </p>
-          </div>
-
-          <aside class="lg:col-span-7 bg-sand p-7 sm:p-9 border border-hairline">
-            <p class="text-[11px] uppercase tracking-[0.24em] text-terracotta mb-6">Mandatory Caf&eacute; &amp; Croissant Stops</p>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              <div>
-                <h3 class="font-serif text-2xl text-ink mb-1">1. Vivario <span class="text-base italic text-stone">(~19 km)</span></h3>
-                <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-1.5">Mountain Caf&eacute;</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Mountain caf&eacute; right off the Col de Sorba descent.
-                </p>
-              </div>
-              <div>
-                <h3 class="font-serif text-2xl text-ink mb-1">2. Venaco <span class="text-base italic text-stone">(~29 km)</span></h3>
-                <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-1.5">L&rsquo;Ami du Pain &amp; Bar de la Place</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Terraced hilltop village with warm pastries at L&rsquo;Ami du Pain and espresso at Bar de la Place.
-                </p>
-              </div>
-              <div>
-                <h3 class="font-serif text-2xl text-ink mb-1">Bonus: Corte</h3>
-                <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-1.5">Les Contes Infus&eacute;s &middot; Place Paoli</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Specialty espresso on Place Paoli for midday arrivals and pre-gorge fuel.
-                </p>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </article>
-
-      <!-- ===================================================================== -->
-      <!-- DAY 04: Perched Village & Agriates (Corte -> Saint-Florent)           -->
-      <!-- ===================================================================== -->
-      <article id="day-4" class="py-20 sm:py-28 px-6 sm:px-10 max-w-7xl mx-auto border-b border-hairline reveal">
-        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-5">
-          <span class="font-serif italic text-2xl text-terracotta">Day 04 &middot; Perched Village &amp; Agriates</span>
-          <span class="text-[11px] uppercase tracking-[0.22em] text-stone">~82 km &middot; ~1,250 m climbing &middot; D18/T20 &rarr; T30 &rarr; D81</span>
-        </div>
-
-        <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-ink leading-[1.05] mb-12 max-w-4xl">
-          Corte to Saint-Florent via <span class="italic">Lama &amp; the D&eacute;sert des Agriates</span>
-        </h2>
-
-        <!-- Two-Up Lead Spread: Agriates & Saint-Florent -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-12">
-          <figure class="md:col-span-7">
-            <div class="photo-frame aspect-[16/10]">
-              <img data-photo-key="desertDesAgriates" loading="lazy" referrerpolicy="no-referrer" alt="Wild maquis hills of the Desert des Agriates along the D81" class="w-full h-full object-cover" />
-            </div>
-            <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-              Smooth D81 tarmac winding across the wild maquis of the D&eacute;sert des Agriates.
-            </figcaption>
-          </figure>
-          <figure class="md:col-span-5">
-            <div class="photo-frame aspect-[4/3] md:aspect-[16/14.3]">
-              <img data-photo-key="saintFlorentPort" loading="lazy" referrerpolicy="no-referrer" alt="Marina and pastel waterfront of Saint-Florent" class="w-full h-full object-cover" />
-            </div>
-            <figcaption class="text-xs text-stone mt-2.5 tracking-wide">
-              Afternoon arrival at Saint-Florent&rsquo;s marina.
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          <div class="lg:col-span-5">
-            <p class="text-stone text-base leading-[1.85]">
-              Heading north from Corte on the D18/T20 toward Ponte-Leccia, we climb up to the medieval perched village of <strong class="text-ink font-medium">Lama</strong> before joining the T30 and sweeping across the sun-baked <strong class="text-ink font-medium">D&eacute;sert des Agriates</strong> on the smooth D81 &mdash; finishing with a fast descent into Saint-Florent&rsquo;s harbor.
-            </p>
-          </div>
-
-          <aside class="lg:col-span-7 bg-sand p-8 sm:p-9 border border-hairline">
-            <p class="text-[11px] uppercase tracking-[0.24em] text-terracotta mb-6">Mandatory Caf&eacute; &amp; Croissant Stops</p>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-8">
-              <div>
-                <h3 class="font-serif text-2xl text-ink mb-1">1. Ponte-Leccia <span class="text-base italic text-stone">(~22 km)</span></h3>
-                <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-2">Valley Bakery Stop</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Quick valley bakery stop for warm pastries and coffee before turning north into the hills.
-                </p>
-              </div>
-              <div>
-                <h3 class="font-serif text-2xl text-ink mb-1">2. Pietralba &amp; Lama <span class="text-base italic text-stone">(~36&ndash;41 km)</span></h3>
-                <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-2">Boulangerie Les Portes de la Balagne</p>
-                <p class="text-sm text-stone leading-relaxed">
-                  Pastries at Boulangerie Les Portes de la Balagne, followed by espresso in traffic-free medieval Lama overlooking the valley.
-                </p>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </article>
-
-      <!-- ===================================================================== -->
-      <!-- DAY 05: Cap Corse Finale (Saint-Florent -> Col de Santa Lucia -> Bastia) -->
-      <!-- ===================================================================== -->
-      <article id="day-5" class="pt-20 sm:pt-28 pb-20 sm:pb-28 reveal">
-        <div class="max-w-7xl mx-auto px-6 sm:px-10">
-          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-5">
-            <span class="font-serif italic text-2xl text-terracotta">Day 05 &middot; Cap Corse Finale</span>
-            <span class="text-[11px] uppercase tracking-[0.22em] text-stone">~78 km &middot; ~1,350 m climbing &middot; D80 &rarr; D180 &rarr; D80</span>
-          </div>
-
-          <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-ink leading-[1.05] mb-10 max-w-4xl">
-            Cap Corse via <span class="italic">Col de Santa Lucia</span> to Bastia&rsquo;s Vieux-Port
-          </h2>
-        </div>
-
-        <!-- Full-Bleed Ultra-Wide 3:1 Panorama Band (Cap Corse) -->
-        <figure class="w-full mb-12 sm:mb-16">
-          <div class="photo-frame aspect-[21/9] sm:aspect-[3/1] w-full">
-            <img data-photo-key="capCorsePanorama" loading="lazy" referrerpolicy="no-referrer" alt="Wide panorama of the wild Cap Corse peninsula" class="w-full h-full object-cover" />
-          </div>
-          <figcaption class="max-w-7xl mx-auto px-6 sm:px-10 text-xs text-stone mt-3 tracking-wide">
-            Cap Corse &mdash; dramatic west-coast cliffs before crossing the paved D180 ridge with views of both seas.
-          </figcaption>
-        </figure>
-
-        <div class="max-w-7xl mx-auto px-6 sm:px-10">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start mb-12">
-            <!-- Left: Story + Coffee Stops -->
-            <div class="lg:col-span-5 space-y-8">
-              <p class="text-stone text-base leading-[1.85]">
-                Instead of the 115&nbsp;km grind around the northern tip, our finale rides the dramatic cliff-carved west coast through Nonza and Pino, cuts east over the paved <strong class="text-ink font-medium">Col de Santa Lucia (D180)</strong> ridge with views of both seas, and rolls down through Luri and pastel Erbalunga into <strong class="text-ink font-medium">Bastia&rsquo;s Vieux-Port</strong> for the 50th birthday celebration dinner &mdash; a crisp ~78&nbsp;km.
-              </p>
-
-              <aside class="bg-sand p-7 sm:p-9 border border-hairline">
-                <p class="text-[11px] uppercase tracking-[0.24em] text-terracotta mb-6">Mandatory Caf&eacute; &amp; Croissant Stops</p>
-                <div class="space-y-5 divide-y divide-hairline">
-                  <div>
-                    <h3 class="font-serif text-2xl text-ink mb-1">1. Nonza <span class="text-base italic text-stone">(~19 km)</span></h3>
-                    <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-1.5">Paoline Tower Square</p>
-                    <p class="text-sm text-stone leading-relaxed">
-                      Cliffside terrace caf&eacute;s right beside the stone watchtower above the black-pebble beach.
-                    </p>
-                  </div>
-                  <div class="pt-5">
-                    <h3 class="font-serif text-2xl text-ink mb-1">2. Luri / Santa-Severa <span class="text-base italic text-stone">(~55 km)</span></h3>
-                    <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-1.5">East Coast Descent</p>
-                    <p class="text-sm text-stone leading-relaxed">
-                      Quiet espresso after cresting Col de Santa Lucia and dropping down to the Tyrrhenian coast.
-                    </p>
-                  </div>
-                  <div class="pt-5">
-                    <h3 class="font-serif text-2xl text-ink mb-1">3. Erbalunga <span class="text-base italic text-stone">(~68 km)</span></h3>
-                    <p class="text-[11px] uppercase tracking-[0.15em] text-slate mb-1.5">Straboni &amp; Fils Bakery</p>
-                    <p class="text-sm text-stone leading-relaxed">
-                      Pastel fishing harbor caf&eacute;s &amp; Straboni &amp; Fils bakery, just 10&nbsp;km before the Bastia finish.
-                    </p>
-                  </div>
-                </div>
-              </aside>
-            </div>
-
-            <!-- Right: Nonza Diptych + Erbalunga + Bastia Grand Finale -->
-            <div class="lg:col-span-7 space-y-5">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <figure>
-                  <div class="photo-frame aspect-[4/3]">
-                    <img data-photo-key="nonzaVillage" loading="lazy" referrerpolicy="no-referrer" alt="Cliff-perched village and Paoline Tower of Nonza" class="w-full h-full object-cover" />
-                  </div>
-                  <figcaption class="text-xs text-stone mt-2 tracking-wide">Nonza &amp; the Paoline Tower.</figcaption>
-                </figure>
-                <figure>
-                  <div class="photo-frame aspect-[4/3]">
-                    <img data-photo-key="nonzaBeachView" loading="lazy" referrerpolicy="no-referrer" alt="View from Nonza's tower down to its dark-pebble beach" class="w-full h-full object-cover" />
-                  </div>
-                  <figcaption class="text-xs text-stone mt-2 tracking-wide">View from Nonza&rsquo;s square to the beach below.</figcaption>
-                </figure>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-12 gap-5">
-                <figure class="sm:col-span-5">
-                  <div class="photo-frame aspect-[4/3] sm:aspect-[4/4.6]">
-                    <img data-photo-key="erbalungaHarbor" loading="lazy" referrerpolicy="no-referrer" alt="Erbalunga fishing harbor and Genoese tower on the east coast" class="w-full h-full object-cover" />
-                  </div>
-                  <figcaption class="text-xs text-stone mt-2 tracking-wide">Erbalunga&rsquo;s fishing harbor.</figcaption>
-                </figure>
-                <figure class="sm:col-span-7">
-                  <div class="photo-frame aspect-[4/3]">
-                    <img data-photo-key="bastiaOldPort" loading="lazy" referrerpolicy="no-referrer" alt="Bastia Vieux-Port finish line framed by twin bell towers" class="w-full h-full object-cover" />
-                  </div>
-                  <figcaption class="text-xs text-stone mt-2 tracking-wide">Bastia Vieux-Port &mdash; the 50th birthday finish line.</figcaption>
-                </figure>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 5. THE CAFÉ & ROAD RITUALS ("How We Ride")                              -->
-    <!-- ======================================================================= -->
-    <section id="rituals" class="bg-sand border-y border-hairline py-20 sm:py-28 px-6 sm:px-10">
-      <div class="max-w-7xl mx-auto reveal">
-        <div class="max-w-2xl mb-14">
-          <p class="text-xs uppercase tracking-[0.25em] text-terracotta mb-4">How We Ride</p>
-          <h2 class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-[1.08]">
-            Caf&eacute; Etiquette, Smooth Tarmac &amp; <span class="italic">Point-to-Point Ease</span>
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14">
-          <div class="border-t border-hairline pt-6">
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">The Two-Stop French Etiquette</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Small village <em>boulangeries</em> are often takeaway-only, while the neighboring <em>bar-tabac</em> has the espresso machine and sunny terrace. We buy warm pastries first, then sit next door for coffee. Always hit bakeries before 11:00 AM, and tuck a bag of crisp local <em>canistrelli</em> biscuits into your jersey pocket for the high cols.
-            </p>
-          </div>
-
-          <div class="border-t border-hairline pt-6">
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">100% Pure Road-Bike Tarmac</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Every stage stays strictly on paved D-roads &mdash; bypassing the crumbling D81B via smooth Col de Marsolino and skipping the sandy Agriates <em>pistes</em>. Bring <strong class="text-ink font-medium">28&ndash;30 mm road tires</strong> for coarse mountain chipseal and comfortable climbing gears (compact 50/34 with a 30&ndash;34T cassette).
-            </p>
-          </div>
-
-          <div class="border-t border-hairline pt-6">
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Point-to-Point Ease</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Fly into <strong class="text-ink font-medium">Figari (FSC)</strong> in the south (25 minutes from Bonifacio) and fly home from <strong class="text-ink font-medium">Bastia (BIA)</strong> in the north. Daily luggage transfers carry our suitcases and bike boxes between boutique village hotels so we climb completely light every day.
-            </p>
+  <!-- DAY 1 -->
+  <section class="chapter" id="day-1">
+    <div class="container">
+      <div class="chapter-head">
+        <div class="chapter-head-left">
+          <p class="kicker">Day One · Monday, May 24</p>
+          <h2>White Cliffs to the Alta Rocca Spires</h2>
+          <div class="day-meta-line">
+            <span>Bonifacio → Zonza</span>
+            <span class="dot">·</span>
+            <span>71 km / ~1,600 m (89 km w/ Bavella)</span>
+            <span class="dot">·</span>
+            <span>T10 → D59 → D268</span>
+            <span class="dot">·</span>
+            <a class="inline-gpx-link" data-gpx="stage-1-bonifacio-zonza.gpx" href="gpx/stage-1-bonifacio-zonza.gpx">↓ Stage 1 GPX</a>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ======================================================================= -->
-    <!-- 6. EXPECTED WEATHER IN MAY ("Coast to Col")                             -->
-    <!-- ======================================================================= -->
-    <section id="weather" class="bg-limestone border-b border-hairline py-20 sm:py-28 px-6 sm:px-10">
-      <div class="max-w-7xl mx-auto reveal">
-        <div class="max-w-2xl mb-14">
-          <p class="text-xs uppercase tracking-[0.25em] text-terracotta mb-4">Late-May Weather &middot; May 23&ndash;29</p>
-          <h2 class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-[1.08]">
-            Warm Sun on the Coast, <span class="italic">Crisp Granite Cols</span>
-          </h2>
+      <div class="chapter-narrative">
+        <p>We roll away from Bonifacio’s stratified limestone cliffs as the morning light hits the strait, trading sea air for fragrant maquis shrubland on the quiet D59. Col de Bacinu rises at an easy, conversational 4.9% average (keeping us cleanly off the steep 11% ramps of Col de l’Ospédale) before winding past granite Carbini into Zonza. Drop bags at the hotel and, for anyone still smiling, spin up an unladen 18 km round trip to Col de Bavella — 5.2% average, never over 7%, straight toward Corsica’s jagged granite pinnacles.</p>
+        <div class="cafe-card">
+          <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
+          <ul class="cafe-list">
+            <li><strong>Sotta (~18 km):</strong> Warm-up pastries at <em>Boulangerie Artisanale de Sotta</em> (open from 6:00 AM) before the opening climb.</li>
+            <li><strong>Levie (~56 km):</strong> Granite-square café terraces and <em>La Boulangerie</em> for fresh croissants and lemon-brocciu tarts.</li>
+          </ul>
         </div>
+      </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 pb-12 mb-12 border-b border-hairline">
-          <div>
-            <p class="text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Coastal Riding</p>
-            <p class="font-serif text-3xl sm:text-4xl text-ink">21&ndash;23&deg;C</p>
-            <p class="text-xs text-stone mt-1">70&ndash;73&deg;F &middot; Mornings 13&ndash;15&deg;C</p>
-          </div>
-          <div>
-            <p class="text-[11px] uppercase tracking-[0.2em] text-stone mb-2">High Cols (&gt;1,100 m)</p>
-            <p class="font-serif text-3xl sm:text-4xl text-ink">10&ndash;15&deg;C</p>
-            <p class="text-xs text-stone mt-1">50&ndash;59&deg;F &middot; Refreshing summit air</p>
-          </div>
-          <div>
-            <p class="text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Daily Sunshine</p>
-            <p class="font-serif text-3xl sm:text-4xl text-ink">9&ndash;10 hrs</p>
-            <p class="text-xs text-stone mt-1">Long, golden late-spring days</p>
-          </div>
-          <div>
-            <p class="text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Late-May Rain</p>
-            <p class="font-serif text-3xl sm:text-4xl text-ink">~40 mm</p>
-            <p class="text-xs text-stone mt-1">4&ndash;5 wet days &middot; Mostly dry tarmac</p>
-          </div>
-        </div>
+      <div class="layout-1">
+        <figure class="photo span-tall" data-photo="bonifacio_cliffs"><img alt="" /><figcaption><span class="loc">Falaises de Bonifacio</span><span>Start · 0 km</span></figcaption></figure>
+        <figure class="photo" data-photo="bavella_1"><img alt="" /><figcaption><span class="loc">Col de Bavella</span><span>Optional · 1,218 m</span></figcaption></figure>
+        <figure class="photo" data-photo="levie"><img alt="" /><figcaption><span class="loc">Levie · Alta Rocca</span><span>Coffee #2 · 56 km</span></figcaption></figure>
+      </div>
+      <div class="layout-strip-3">
+        <figure class="photo" data-photo="bonifacio_port"><img alt="" /><figcaption><span class="loc">Bonifacio Harbor</span><span>Night 0 Welcome</span></figcaption></figure>
+        <figure class="photo" data-photo="zonza"><img alt="" /><figcaption><span class="loc">Zonza Village</span><span>Finish · 71 km</span></figcaption></figure>
+        <figure class="photo" data-photo="bavella_pano"><img alt="" /><figcaption><span class="loc">Aiguilles de Bavella</span><span>D268 Panorama</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-14">
-          <div class="border-t border-hairline pt-6">
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">The Sweet-Spot Window</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Sunday, May 23 &ndash; Saturday, May 29 hits Corsica&rsquo;s prime riding weather: warm 21&ndash;23&deg;C coastal afternoons without summer heat, clear of France&rsquo;s early/mid-May holiday weekends and the Cannes Film Festival.
-            </p>
-          </div>
-
-          <div class="border-t border-hairline pt-6">
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">High Mountain Passes</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              By late May, snow is long gone from Col de Bavella (1,218&nbsp;m), Col de la Vaccia, Col de Verde (1,289&nbsp;m), and Col de Sorba (1,311&nbsp;m). Expect clean, dry tarmac and a refreshing 6&ndash;8&deg;C drop at the summits.
-            </p>
-          </div>
-
-          <div class="border-t border-hairline pt-6">
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">What to Pack</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Short sleeves and bibs all day on the coast, plus <strong class="text-ink font-medium">light arm warmers and a packable wind gilet</strong> for early 08:30 starts and long descents off Verde and Sorba.
-            </p>
+  <!-- DAY 2 -->
+  <section class="chapter" id="day-2">
+    <div class="container">
+      <div class="chapter-head">
+        <div class="chapter-head-left">
+          <p class="kicker">Day Two · Tuesday, May 25</p>
+          <h2>The Quiet Mountain Spine</h2>
+          <div class="day-meta-line">
+            <span>Zonza → Ghisoni</span>
+            <span class="dot">·</span>
+            <span>83 km / ~1,800 m</span>
+            <span class="dot">·</span>
+            <span>D420 → D69</span>
+            <span class="dot">·</span>
+            <a class="inline-gpx-link" data-gpx="stage-2-zonza-ghisoni.gpx" href="gpx/stage-2-zonza-ghisoni.gpx">↓ Stage 2 GPX</a>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ======================================================================= -->
-    <!-- 7. FLIGHTS, BIKES & SUPPORT LOGISTICS                                   -->
-    <!-- ======================================================================= -->
-    <section id="logistics" class="bg-sand border-b border-hairline py-20 sm:py-28 px-6 sm:px-10">
-      <div class="max-w-7xl mx-auto reveal">
-        <div class="max-w-2xl mb-14">
-          <p class="text-xs uppercase tracking-[0.25em] text-terracotta mb-4">Travel &amp; Bike Logistics</p>
-          <h2 class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-[1.08]">
-            Easy Arrivals from <span class="italic">Cape Town &amp; Northern Europe</span>
-          </h2>
+      <div class="chapter-narrative">
+        <p>Our Queen Stage threads deep through the forested interior along the D69 with virtually zero traffic. Both major passes — Col de la Vaccia (1,195 m, ~6.3% avg) and Col de Verde (1,289 m, 5.7% avg, 6.0% core max through the Marmanu beech forest) — reward steady cadence and conversation rather than grinding out of the saddle. A sweeping descent drops us into Ghisoni, tucked beneath dramatic granite peaks.</p>
+        <div class="cafe-card">
+          <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
+          <ul class="cafe-list">
+            <li><strong>Aullène (~15 km):</strong> Early stone-village espresso at the D420/D69 junction before Col de la Vaccia.</li>
+            <li><strong>Zicavo (~46 km):</strong> Village bakery on <em>Quai de l’Église</em> paired with sunlit tables at <em>Le Florida</em>.</li>
+            <li><strong>Cozzano (~58 km):</strong> Quick coffee and cold-fountain bottle refill before the forest climb to Col de Verde.</li>
+          </ul>
         </div>
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14">
-          <div class="border-t border-hairline pt-6">
-            <p class="text-[11px] uppercase tracking-[0.2em] text-slate mb-2">1. Cape Town &amp; International Guests</p>
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Via Nice (NCE) + Local Bike Rental</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Book a standard 1-stop round-trip into <strong class="text-ink font-medium">Nice (NCE)</strong> (Air France, Lufthansa, SWISS, KLM, or BA) plus an open-jaw Air Corsica hop: Nice &rarr; Figari (FSC) on Sunday (~55&nbsp;min) and Bastia (BIA) &rarr; Nice on Saturday (~45&nbsp;min). Skip bike boxes on the ATR-72 turboprop &mdash; rent high-end road bikes via <strong class="text-ink font-medium">Bcyclet Corse</strong> or <strong class="text-ink font-medium">CCT Bike Rental</strong> (5&nbsp;min from Bastia Airport), delivered straight to our Bonifacio hotel and collected in Bastia.
-            </p>
-          </div>
+      <div class="layout-2">
+        <figure class="photo" data-photo="quenza"><img alt="" /><figcaption><span class="loc">Quenza · D420</span><span>Morning Rollout</span></figcaption></figure>
+        <figure class="photo" data-photo="col_de_verde"><img alt="" /><figcaption><span class="loc">Col de Verde</span><span>1,289 m · Marmanu Forest</span></figcaption></figure>
+        <figure class="photo" data-photo="ghisoni"><img alt="" /><figcaption><span class="loc">Ghisoni</span><span>Finish · 83 km</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-          <div class="border-t border-hairline pt-6">
-            <p class="text-[11px] uppercase tracking-[0.2em] text-slate mb-2">2. Copenhagen &amp; Northern Europe</p>
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Direct Bastia &rarr; Copenhagen Home</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Fly in via Nice (or Paris/Marseille) on Sunday to join the group hop to Figari &mdash; then on Saturday, May 29, catch <strong class="text-ink font-medium">Norwegian&rsquo;s nonstop flight Bastia (BIA) &rarr; Copenhagen (CPH)</strong> (2h&nbsp;15m, operating every Saturday in May 2027).
-            </p>
-          </div>
-
-          <div class="border-t border-hairline pt-6">
-            <p class="text-[11px] uppercase tracking-[0.2em] text-slate mb-2">3. Mid-Trip Join / Leave Option</p>
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Long-Weekend Coastal Finale</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              Short on time? Fly into <strong class="text-ink font-medium">Bastia (BIA)</strong> on Wednesday, take a 1-hour transfer (or direct train) to Corte, and join for the final two stages (Days 4 &amp; 5: Agriates &rarr; Saint-Florent &rarr; Cap Corse &rarr; Bastia) plus the 50th birthday dinner in Bastia&rsquo;s Old Port.
-            </p>
-          </div>
-
-          <div class="border-t border-hairline pt-6">
-            <p class="text-[11px] uppercase tracking-[0.2em] text-slate mb-2">4. Shared Support &amp; Luggage Van</p>
-            <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-4">Point-to-Point Peace of Mind</h3>
-            <p class="text-sm sm:text-[15px] text-stone leading-[1.85]">
-              We&rsquo;ll split one local luggage van across the group: it moves suitcases (and any empty bike boxes from Figari straight to Bastia), acts as a backup vehicle on Col de Verde and Col de Sorba, and handles the Figari &rarr; Bonifacio and Bastia &rarr; Airport transfers effortlessly.
-            </p>
+  <!-- DAY 3 -->
+  <section class="chapter" id="day-3">
+    <div class="container">
+      <div class="chapter-head">
+        <div class="chapter-head-left">
+          <p class="kicker">Day Three · Wednesday, May 26</p>
+          <h2>Forest Hairpins, Citadel &amp; Canyon</h2>
+          <div class="day-meta-line">
+            <span>Ghisoni → Corte</span>
+            <span class="dot">·</span>
+            <span>40–57 km / ~1,050 m (~90 km w/ Gorge)</span>
+            <span class="dot">·</span>
+            <span>D69 → T20 (+ D84)</span>
+            <span class="dot">·</span>
+            <a class="inline-gpx-link" data-gpx="stage-3-ghisoni-corte.gpx" href="gpx/stage-3-ghisoni-corte.gpx">↓ Stage 3 GPX</a>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ======================================================================= -->
-    <!-- 7. CLEAN, STATIC-FRIENDLY RSVP ("Count Me In")                          -->
-    <!-- ======================================================================= -->
-    <section id="rsvp" class="py-20 sm:py-32 px-6 sm:px-10 bg-limestone">
-      <div class="max-w-3xl mx-auto reveal">
-        <div class="text-center mb-12">
-          <p class="text-xs uppercase tracking-[0.25em] text-terracotta mb-4">May 23&ndash;29, 2027</p>
-          <h2 class="font-serif text-4xl sm:text-6xl font-normal text-ink mb-4">
-            Count Me <span class="italic">In</span>
-          </h2>
-          <p class="text-stone text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
-            Let me know if you&rsquo;re keen to join for May 23&ndash;29, 2027. Fill in a few quick details below to generate a tidy note you can copy straight into WhatsApp or open in your email app.
-          </p>
+      <div class="chapter-narrative">
+        <p>Our built-in mid-week breather — and the day short-stay friends can join us in Corte. Climbing Col de Sorba from the south puts us on its kinder side: 10.1 km of silky forested switchbacks at 6.35% average (6.9% max). After coasting through Vivario and hilltop Venaco, we roll into Corte by lunchtime. Spend the afternoon lingering on Place Paoli, or spin out unladen into the stark lunar granite canyon of the Scala di Santa Regina on a gentle 3–5% grade.</p>
+        <div class="cafe-card">
+          <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
+          <ul class="cafe-list">
+            <li><strong>Vivario (~19 km):</strong> Mountain café right off the Col de Sorba descent.</li>
+            <li><strong>Venaco (~29 km):</strong> Terraced hilltop pastries at <em>L’Ami du Pain</em> and espresso at <em>Bar de la Place</em>.</li>
+            <li><strong>Corte (Finish):</strong> Specialty Corsican-roasted coffee at <em>Les Contes Infusés</em> on Place Paoli.</li>
+          </ul>
         </div>
+      </div>
 
-        <form id="rsvp-form" class="bg-sand/70 border border-hairline p-8 sm:p-12 space-y-6">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <div>
-              <label for="rsvp-name" class="block text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Your Name</label>
-              <input
-                type="text"
-                id="rsvp-name"
-                required
-                placeholder="e.g. Anders"
-                class="w-full bg-transparent border-b border-hairline py-2.5 text-ink placeholder:text-stone/45 focus:outline-none focus:border-terracotta transition-colors"
-              />
+      <div class="layout-3-top">
+        <figure class="photo" data-photo="corte_citadel"><img alt="" /><figcaption><span class="loc">Citadelle de Corte</span><span>Mid-Trip Capital</span></figcaption></figure>
+        <figure class="photo" data-photo="col_de_sorba"><img alt="" /><figcaption><span class="loc">Col de Sorba · D69</span><span>1,311 m · Max 6.9%</span></figcaption></figure>
+      </div>
+      <div class="layout-3-bot">
+        <figure class="photo" data-photo="sorba_road"><img alt="" /><figcaption><span class="loc">Sorba Descent</span><span>GT20 Tarmac</span></figcaption></figure>
+        <figure class="photo" data-photo="venaco"><img alt="" /><figcaption><span class="loc">Venaco</span><span>Coffee #2 · 29 km</span></figcaption></figure>
+        <figure class="photo" data-photo="corte_paoli"><img alt="" /><figcaption><span class="loc">Place Paoli</span><span>Specialty Espresso</span></figcaption></figure>
+        <figure class="photo" data-photo="scala_regina"><img alt="" /><figcaption><span class="loc">Scala di Santa Regina</span><span>Optional D84 Gorge</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAFE RHYTHM INTERLUDE -->
+  <section class="interlude" id="cafes">
+    <div class="container">
+      <p class="kicker">The Corsican Café Rhythm</p>
+      <h2>Four small rules for better mornings on the island.</h2>
+      <div class="interlude-grid">
+        <div class="interlude-item">
+          <div class="interlude-num">01</div>
+          <h3>The Two-Stop Etiquette</h3>
+          <p>Tiny Corsican <em>boulangeries</em> bake sublime croissants but rarely pull great espresso; the <em>bar-tabac</em> next door has the sunlit terrace and coffee machine. Buy pastries first, then sit at the café — owners happily welcome outside pastries when you order coffee.</p>
+        </div>
+        <div class="interlude-item">
+          <div class="interlude-num">02</div>
+          <h3>Arrive Before 11:00 AM</h3>
+          <p>Mountain bakeries in villages like Levie and Pietralba sell out of warm viennoiserie mid-morning and often close around 12:30 PM. Rolling out around 8:00 AM puts our first café terrace right in the golden window.</p>
+        </div>
+        <div class="interlude-item">
+          <div class="interlude-num">03</div>
+          <h3>Pocket Fuel: Canistrelli</h3>
+          <p>Croissants belong at the table; for jersey pockets over the cols, grab a bag of crisp local <em>canistrelli</em> biscuits (baked with white wine or chestnut flour) alongside a slice of lemon-scented <em>fiadone</em>.</p>
+        </div>
+        <div class="interlude-item">
+          <div class="interlude-num">04</div>
+          <h3>Late May Sweet Spot</h3>
+          <p>May 23–29 sits right after France’s early-May holiday weekends and the Cannes Film Festival — warm 21–23°C short-sleeve days, blooming yellow maquis, quiet roads, and sunsets past 20:45.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAY 4 -->
+  <section class="chapter" id="day-4">
+    <div class="container">
+      <div class="chapter-head">
+        <div class="chapter-head-left">
+          <p class="kicker">Day Four · Thursday, May 27</p>
+          <h2>Across the Wild Agriates to the Sea</h2>
+          <div class="day-meta-line">
+            <span>Corte → Saint-Florent</span>
+            <span class="dot">·</span>
+            <span>~78 km / ~1,100 m</span>
+            <span class="dot">·</span>
+            <span>T20 → T30 → D81</span>
+            <span class="dot">·</span>
+            <a class="inline-gpx-link" data-gpx="stage-4-corte-saint-florent.gpx" href="gpx/stage-4-corte-saint-florent.gpx">↓ Stage 4 GPX</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter-narrative">
+        <p>Leaving the mountain heartland behind, we follow smooth valley tarmac north via Ponte-Leccia and Pietralba — staying cleanly on the T30 to skip the steep village ramps up into Lama — before swinging onto the D81 across the uninhabited Désert des Agriates. Bocca di Vezzu crests at an effortless 4.1% average (6.0% max) before a fast, fragrant descent straight into the marina town of Saint-Florent.</p>
+        <div class="cafe-card">
+          <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
+          <ul class="cafe-list">
+            <li><strong>Ponte-Leccia (~22 km):</strong> Easy valley bakery warm-up before turning north toward the Balagne hills.</li>
+            <li><strong>Pietralba (~36 km):</strong> <em>Boulangerie Les Portes de la Balagne</em> directly on the smooth T30 line — fill both bottles before the sun-baked Agriates.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="layout-4">
+        <figure class="photo" data-photo="st_florent_port"><img alt="" /><figcaption><span class="loc">Port de Saint-Florent</span><span>Harbor Finish · 78 km</span></figcaption></figure>
+        <figure class="photo" data-photo="agriates_1"><img alt="" /><figcaption><span class="loc">Désert des Agriates</span><span>Bocca di Vezzu · Max 6.0%</span></figcaption></figure>
+      </div>
+      <div class="layout-4-sub">
+        <figure class="photo" data-photo="pietralba"><img alt="" /><figcaption><span class="loc">Pietralba</span><span>Coffee #2 · 36 km</span></figcaption></figure>
+        <figure class="photo" data-photo="agriates_2"><img alt="" /><figcaption><span class="loc">Agriates D81</span><span>Wild Maquis</span></figcaption></figure>
+        <figure class="photo" data-photo="st_florent_citadel"><img alt="" /><figcaption><span class="loc">Saint-Florent Citadel</span><span>Evening Aperitif</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAY 5 -->
+  <section class="chapter" id="day-5">
+    <div class="container">
+      <div class="chapter-head">
+        <div class="chapter-head-left">
+          <p class="kicker">Day Five · Friday, May 28</p>
+          <h2>Cap Corse Cliffs &amp; Bastia Old Port</h2>
+          <div class="day-meta-line">
+            <span>Saint-Florent → Bastia</span>
+            <span class="dot">·</span>
+            <span>~76 km / ~1,250 m (~96 km w/ Erbalunga)</span>
+            <span class="dot">·</span>
+            <span>D80 → D81 (+ flat D80)</span>
+            <span class="dot">·</span>
+            <a class="inline-gpx-link" data-gpx="stage-5-saint-florent-bastia.gpx" href="gpx/stage-5-saint-florent-bastia.gpx">↓ Stage 5 GPX</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter-narrative">
+        <p>Our finale delivers Cap Corse’s dramatic cliff-carved west coast without punishing the legs. We roll north on the undulating D80 (under 8% throughout) to Nonza and Canari — turning back cleanly before the steep 10–12% northern passes — then sip espresso among Patrimonio’s vineyards before climbing the gentler 14.3 km D81 via Barbaggio up Col de Teghime (3.7% avg, 6.5% max, skipping the 9.9% direct shortcut). From the pass, both coasts sparkle before we sweep down into Bastia’s Vieux-Port — with an optional flat 20 km spin to pastel Erbalunga before our 50th birthday dinner.</p>
+        <div class="cafe-card">
+          <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
+          <ul class="cafe-list">
+            <li><strong>Nonza (~19 km):</strong> Shaded square terraces beside the Paoline watchtower overlooking the black-pebble beach.</li>
+            <li><strong>Patrimonio (~52 km):</strong> Wine-village espresso before the steady climb up Col de Teghime.</li>
+            <li><strong>Erbalunga (Optional flat bonus):</strong> Pastel harbor cafés &amp; <em>Straboni &amp; Fils</em> bakery, 10 km north of Bastia.</li>
+          </ul>
+        </div>
+      </div>
+
+      <figure class="photo layout-5-hero" data-photo="bastia_port"><img alt="" /><figcaption><span class="loc">Bastia Vieux-Port</span><span>Grand Finale &amp; 50th Birthday Dinner</span></figcaption></figure>
+      <div class="layout-5-grid">
+        <figure class="photo" data-photo="cap_corse_west"><img alt="" /><figcaption><span class="loc">Cap Corse · D80</span><span>Cliffside Rollers</span></figcaption></figure>
+        <figure class="photo" data-photo="nonza_village"><img alt="" /><figcaption><span class="loc">Nonza</span><span>Coffee #1 · 19 km</span></figcaption></figure>
+        <figure class="photo" data-photo="nonza_beach"><img alt="" /><figcaption><span class="loc">Plage de Nonza</span><span>View from the Tower</span></figcaption></figure>
+      </div>
+      <div class="layout-5-duo">
+        <figure class="photo" data-photo="canari"><img alt="" /><figcaption><span class="loc">Canari Coast</span><span>D80 Turnaround</span></figcaption></figure>
+        <figure class="photo" data-photo="col_teghime"><img alt="" /><figcaption><span class="loc">Col de Teghime (536 m)</span><span>D81 · Max 6.5% over Patrimonio</span></figcaption></figure>
+      </div>
+      <div class="layout-4" style="margin-top: 1rem; margin-bottom: 0;">
+        <figure class="photo" data-photo="patrimonio"><img alt="" /><figcaption><span class="loc">Patrimonio Vineyards</span><span>Coffee #2 · 52 km</span></figcaption></figure>
+        <figure class="photo" data-photo="erbalunga"><img alt="" /><figcaption><span class="loc">Erbalunga Harbor</span><span>Optional Flat Finale Coffee</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- GETTING THERE & BIKE RENTALS -->
+  <section class="section" id="travel">
+    <div class="container">
+      <p class="kicker">Effortless Logistics</p>
+      <h2>Getting to Corsica &amp; Riding Light</h2>
+      <p class="lead" style="max-width: 720px;">Arrival in the south via Figari (21 min from Bonifacio), departure from the north via Bastia (25 min from Old Port) — arranged so friends from Cape Town and Northern Europe meet seamlessly.</p>
+
+      <div class="travel-grid">
+        <article class="travel-card">
+          <span class="travel-tag">South Africa &amp; Long-Haul</span>
+          <h3>Cape Town &amp; International Guests</h3>
+          <p>Book a single standard 1-stop round-trip ticket into <strong>Nice Côte d’Azur (NCE)</strong> (Air France, Lufthansa, SWISS, KLM, or BA), paired with one open-jaw <strong>Air Corsica</strong> hop: <strong>Nice → Figari (FSC)</strong> on Sunday May 23 (~55 min) and <strong>Bastia (BIA) → Nice</strong> on Saturday May 29 (~45 min).</p>
+          <p><strong>Skip the bike box:</strong> Nice–Figari runs on ATR-72 turboprops. Rent a carbon road bike locally (<em>Bcyclet Corse</em> or <em>CCT Bike Rental</em>) — delivered to our Bonifacio hotel and collected at the finish in Bastia. Just pack your pedals, shoes, and saddle.</p>
+        </article>
+
+        <article class="travel-card">
+          <span class="travel-tag">Scandinavia &amp; Europe</span>
+          <h3>Copenhagen &amp; European Guests</h3>
+          <p>Fly into <strong>Figari (FSC)</strong> on Sunday via Nice, Paris, or Marseille to meet the crew for welcome drinks in Bonifacio.</p>
+          <p><strong>Easy nonstop home:</strong> On Saturday May 29, <strong>Norwegian</strong> operates a direct 2h 15m flight from <strong>Bastia (BIA) → Copenhagen (CPH)</strong> — zero connections on the way back after our birthday dinner.</p>
+        </article>
+
+        <article class="travel-card">
+          <span class="travel-tag">Long-Weekend Option</span>
+          <h3>Can Only Spare 3 Days?</h3>
+          <p>Fly into <strong>Bastia (BIA)</strong> on Wednesday May 26, take a 1-hour transfer (or direct scenic train) to <strong>Corte</strong>, and join us for the final two coastal stages — Désert des Agriates, Saint-Florent, Nonza cliffs, Col de Teghime, and Friday night’s 50th celebration in Bastia.</p>
+        </article>
+
+        <article class="travel-card">
+          <span class="travel-tag">Zero-Stress Support</span>
+          <h3>Shared Luggage Van &amp; Equipment</h3>
+          <p>We’ll split one local luggage van across the group to transfer suitcases (and any empty bike boxes from Figari straight to Bastia) each morning, and keep spare wheels, water, and rain jackets handy over the mountain spine.</p>
+          <p><strong>Recommended setup:</strong> 28–30 mm tubeless road tires for Corsica’s lively secondary tarmac, and compact gearing (50/34 with 30–34T) for relaxed spinning.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTE FILES & GARMIN GPX -->
+  <section class="gpx-section" id="gpx">
+    <div class="container">
+      <p class="kicker">Navigation &amp; Bike Computers</p>
+      <h2>Route Files &amp; Garmin GPX</h2>
+      <p style="color: var(--muted); max-width: 680px; font-size: 0.96rem;">Every stage file is pre-loaded with verified coordinates, mountain passes, village bakery &amp; coffee stop POIs, and the exact gradient road locks (D59 Bacinu, T30 Pietralba, Canari turnaround, and the gentler 14.3 km D81 up Col de Teghime).</p>
+
+      <div class="gpx-grid">
+        <a class="gpx-card" data-gpx="stage-1-bonifacio-zonza.gpx" href="gpx/stage-1-bonifacio-zonza.gpx">
+          <div>
+            <div class="gpx-eyebrow">Stage 1 · C50 D1 Zonza</div>
+            <div class="gpx-title">Bonifacio → Zonza</div>
+            <div class="gpx-sub">71 km · ~1,600 m · Sotta &amp; Levie cafés + Bavella POI</div>
+          </div>
+          <span class="gpx-dl-label">↓ Download GPX</span>
+        </a>
+
+        <a class="gpx-card" data-gpx="stage-2-zonza-ghisoni.gpx" href="gpx/stage-2-zonza-ghisoni.gpx">
+          <div>
+            <div class="gpx-eyebrow">Stage 2 · C50 D2 Ghisoni</div>
+            <div class="gpx-title">Zonza → Ghisoni</div>
+            <div class="gpx-sub">83 km · ~1,800 m · Vaccia &amp; Col de Verde · 3 cafés</div>
+          </div>
+          <span class="gpx-dl-label">↓ Download GPX</span>
+        </a>
+
+        <a class="gpx-card" data-gpx="stage-3-ghisoni-corte.gpx" href="gpx/stage-3-ghisoni-corte.gpx">
+          <div>
+            <div class="gpx-eyebrow">Stage 3 · C50 D3 Corte</div>
+            <div class="gpx-title">Ghisoni → Corte</div>
+            <div class="gpx-sub">40–57 km · ~1,050 m · Col de Sorba + Santa Regina POIs</div>
+          </div>
+          <span class="gpx-dl-label">↓ Download GPX</span>
+        </a>
+
+        <a class="gpx-card" data-gpx="stage-4-corte-saint-florent.gpx" href="gpx/stage-4-corte-saint-florent.gpx">
+          <div>
+            <div class="gpx-eyebrow">Stage 4 · C50 D4 StFlort</div>
+            <div class="gpx-title">Corte → Saint-Florent</div>
+            <div class="gpx-sub">~78 km · ~1,100 m · Pietralba &amp; Bocca di Vezzu (6% max)</div>
+          </div>
+          <span class="gpx-dl-label">↓ Download GPX</span>
+        </a>
+
+        <a class="gpx-card" data-gpx="stage-5-saint-florent-bastia.gpx" href="gpx/stage-5-saint-florent-bastia.gpx">
+          <div>
+            <div class="gpx-eyebrow">Stage 5 · C50 D5 Bastia</div>
+            <div class="gpx-title">Saint-Florent → Bastia</div>
+            <div class="gpx-sub">~76 km · ~1,250 m · Nonza, Patrimonio &amp; Teghime D81</div>
+          </div>
+          <span class="gpx-dl-label">↓ Download GPX</span>
+        </a>
+
+        <a class="gpx-card featured" data-gpx="corsica-50-all-stages.gpx" href="gpx/corsica-50-all-stages.gpx">
+          <div>
+            <div class="gpx-eyebrow">Complete Traverse · C50 Full 5Days</div>
+            <div class="gpx-title">All 5 Stages Combined</div>
+            <div class="gpx-sub">Bonifacio → Bastia · ~350 km · All 36 Café, Col &amp; Road-Lock POIs</div>
+          </div>
+          <span class="gpx-dl-label">↓ Download Full Route GPX</span>
+        </a>
+      </div>
+
+      <details class="gpx-help">
+        <summary>Quick guide: loading onto Garmin Edge, Wahoo, or Komoot</summary>
+        <ol>
+          <li><strong>Garmin Connect / Edge:</strong> Open Garmin Connect → Training &amp; Planning → Courses → Import, drop in the GPX file, choose <em>Road Cycling</em>, and click <em>Send to Device</em>.</li>
+          <li><strong>Wahoo ELEMNT:</strong> Open the downloaded <code>.gpx</code> directly in the Wahoo ELEMNT companion app and tap <em>Sync</em>.</li>
+          <li><strong>Komoot / RideWithGPS:</strong> Drag any file into the route planner (set to <em>Road Cycling</em>) to inspect every café pin and elevation profile before syncing.</li>
+        </ol>
+      </details>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="section" id="rsvp">
+    <div class="container">
+      <div class="rsvp-wrap">
+        <p class="kicker">Count Me In</p>
+        <h2>Are you on the start line?</h2>
+        <p style="color: var(--muted); font-size: 0.96rem;">No commitment needed today — just let me know you’re interested so I can size the hotels, luggage van, and bike rentals early.</p>
+
+        <form class="rsvp-form" id="rsvpForm">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="rName">Your Name</label>
+              <input id="rName" type="text" placeholder="e.g. Nick" required />
             </div>
-
-            <div>
-              <label for="rsvp-stages" class="block text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Trip Length</label>
-              <select
-                id="rsvp-stages"
-                class="w-full bg-transparent border-b border-hairline py-2.5 text-ink focus:outline-none focus:border-terracotta transition-colors"
-              >
-                <option value="Full 5 days (Bonifacio to Bastia, May 23–29)">Full 5 days (Bonifacio to Bastia)</option>
-                <option value="Mid-trip join in Corte (Wed–Sat: Days 4 &amp; 5 + Bastia dinner)">Mid-trip join in Corte (Days 4 &amp; 5 + dinner)</option>
-                <option value="Interested — checking May 23–29, 2027 dates">Interested &mdash; checking May 2027 dates</option>
+            <div class="form-field">
+              <label for="rFrom">Flying From</label>
+              <select id="rFrom">
+                <option value="Cape Town">Cape Town (via Nice)</option>
+                <option value="Copenhagen">Copenhagen / Denmark</option>
+                <option value="Europe">Rest of Europe</option>
+                <option value="Other">Elsewhere</option>
               </select>
             </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <div>
-              <label for="rsvp-pace" class="block text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Pace Preference</label>
-              <select
-                id="rsvp-pace"
-                class="w-full bg-transparent border-b border-hairline py-2.5 text-ink focus:outline-none focus:border-terracotta transition-colors"
-              >
-                <option value="Steady tempo climbs, social regrouping at the top">Steady tempo climbs, regroup at the top</option>
-                <option value="Relaxed scenic pace &amp; longer café stops">Relaxed scenic pace &amp; longer caf&eacute; stops</option>
-                <option value="Happy to push on the cols">Happy to push on the cols</option>
+            <div class="form-field">
+              <label for="rJoin">Joining For</label>
+              <select id="rJoin">
+                <option value="All 5 riding days (Bonifacio → Bastia)">All 5 riding days (May 23–29)</option>
+                <option value="Final 2 stages from Corte + Birthday Dinner">Final 2 stages from Corte (May 26–29)</option>
+                <option value="Interested — checking dates">Interested — checking dates</option>
               </select>
             </div>
-
-            <div>
-              <label for="rsvp-bike" class="block text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Bike Plan</label>
-              <select
-                id="rsvp-bike"
-                class="w-full bg-transparent border-b border-hairline py-2.5 text-ink focus:outline-none focus:border-terracotta transition-colors"
-              >
-                <option value="Renting a road bike in Corsica (Bcyclet / CCT)">Renting a road bike in Corsica (Bcyclet / CCT)</option>
+            <div class="form-field">
+              <label for="rBike">Bike Plan</label>
+              <select id="rBike">
+                <option value="Renting a carbon road bike on Corsica">Renting a road bike on Corsica</option>
                 <option value="Bringing my own road bike">Bringing my own road bike</option>
-                <option value="Undecided yet">Undecided yet</option>
+                <option value="Not sure yet">Not sure yet</option>
               </select>
             </div>
-          </div>
-
-          <div>
-            <label for="rsvp-coffee" class="block text-[11px] uppercase tracking-[0.2em] text-stone mb-2">Espresso &amp; Dietary Note</label>
-            <input
-              type="text"
-              id="rsvp-coffee"
-              placeholder="e.g. Double espresso, warm croissant, no allergies"
-              class="w-full bg-transparent border-b border-hairline py-2.5 text-ink placeholder:text-stone/45 focus:outline-none focus:border-terracotta transition-colors"
-            />
-          </div>
-
-          <div class="pt-3">
-            <button
-              type="submit"
-              class="w-full sm:w-auto px-9 py-3.5 bg-ink text-limestone text-xs uppercase tracking-[0.22em] hover:bg-terracotta transition-colors"
-            >
-              Generate RSVP Note
-            </button>
-          </div>
-
-          <!-- Generated Static Plain-Text RSVP -->
-          <div id="rsvp-output" class="hidden pt-8 mt-8 border-t border-hairline space-y-5">
-            <p class="text-[11px] uppercase tracking-[0.22em] text-slate">Ready to send to Simon</p>
-            <pre id="rsvp-preview" class="whitespace-pre-wrap font-sans text-sm text-ink bg-limestone p-5 border border-hairline leading-relaxed"></pre>
-
-            <div class="flex flex-wrap gap-3">
-              <button
-                id="btn-copy"
-                type="button"
-                class="px-6 py-3 bg-terracotta text-limestone text-xs uppercase tracking-[0.18em] hover:opacity-90 transition-opacity"
-              >
-                Copy RSVP for WhatsApp / Message
-              </button>
-              <a
-                id="btn-email"
-                href="#"
-                class="px-6 py-3 border border-ink text-ink text-xs uppercase tracking-[0.18em] hover:bg-ink hover:text-limestone transition-colors"
-              >
-                Open in Email
-              </a>
+            <div class="form-field full">
+              <label for="rNotes">Anything Else (Room sharing, dietary, pastry preferences)</label>
+              <textarea id="rNotes" rows="3" placeholder="e.g. Happy to share a room, definitely in for Col de Bavella and double espresso in Nonza."></textarea>
             </div>
           </div>
+
+          <div class="rsvp-actions">
+            <button type="button" class="btn" id="btnCopy">Copy RSVP Message</button>
+            <button type="button" class="btn btn-ghost" id="btnWhatsApp">Send via WhatsApp</button>
+            <button type="button" class="btn btn-ghost" id="btnEmail">Send via Email</button>
+          </div>
+          <div class="rsvp-preview" id="rsvpPreview"></div>
         </form>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <!-- ======================================================================= -->
-  <!-- 7. EDITORIAL FOOTER & COLLAPSIBLE PHOTO CREDITS                         -->
-  <!-- ======================================================================= -->
-  <footer class="bg-sand border-t border-hairline py-12 px-6 sm:px-10">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 border-b border-hairline">
-        <div>
-          <p class="font-serif text-xl text-ink">Corsica at Fifty &middot; May 23&ndash;29, 2027</p>
-          <p class="text-xs text-stone mt-1">
-            All 25 photographs depict authentic locations along our Bonifacio&ndash;Bastia route, sourced from Wikimedia Commons (CC-BY / CC-BY-SA).
-          </p>
-        </div>
-        <button
-          id="credits-toggle"
-          type="button"
-          aria-expanded="false"
-          class="text-xs uppercase tracking-[0.2em] text-slate hover:text-terracotta transition-colors border-b border-current pb-0.5 shrink-0"
-        >
-          Photo Credits (25)
-        </button>
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <span style="font-family: var(--serif); font-size: 1.25rem; color: var(--ink);">Corsica at Fifty · May 23–29, 2027</span>
+        <span>Bonifacio → Zonza → Ghisoni → Corte → Saint-Florent → Bastia</span>
       </div>
-
-      <!-- Collapsible Attribution Drawer -->
-      <div id="credits-drawer" class="hidden pt-6">
-        <ul id="credits-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2 text-xs text-stone"></ul>
-      </div>
+      <details class="credits-drawer">
+        <summary>Photography Credits (29 Verified Corsica Route Photographs · Wikimedia Commons)</summary>
+        <ul class="credits-list" id="creditsList"></ul>
+      </details>
     </div>
   </footer>
 
-  <!-- ======================================================================= -->
-  <!-- FULL-SCREEN EDITORIAL LIGHTBOX                                          -->
-  <!-- ======================================================================= -->
-  <div id="lightbox" class="fixed inset-0 z-50 hidden opacity-0 bg-ink/95 backdrop-blur-sm flex items-center justify-center p-4 sm:p-10" role="dialog" aria-modal="true" aria-label="Photograph viewer">
-    <button id="lb-close" aria-label="Close lightbox" class="absolute top-6 right-6 text-limestone/80 hover:text-limestone text-xs uppercase tracking-[0.22em] py-2 px-3">
-      Close &times;
-    </button>
-
-    <button id="lb-prev" aria-label="Previous photograph" class="absolute left-2 sm:left-8 top-1/2 -translate-y-1/2 text-limestone/70 hover:text-limestone font-serif text-4xl sm:text-5xl px-3 py-2 select-none">
-      &lsaquo;
-    </button>
-
-    <figure class="max-w-5xl max-h-[88vh] flex flex-col items-center">
-      <img id="lb-img" src="" alt="" referrerpolicy="no-referrer" class="max-h-[72vh] max-w-full object-contain shadow-2xl" />
-      <figcaption class="mt-5 text-center max-w-2xl px-4">
-        <p id="lb-location" class="text-[11px] uppercase tracking-[0.24em] text-terracotta mb-1"></p>
-        <p id="lb-caption" class="font-serif italic text-lg sm:text-xl text-limestone/90"></p>
-        <p id="lb-credit" class="text-[11px] text-limestone/50 mt-2 tracking-wide"></p>
-      </figcaption>
-    </figure>
-
-    <button id="lb-next" aria-label="Next photograph" class="absolute right-2 sm:right-8 top-1/2 -translate-y-1/2 text-limestone/70 hover:text-limestone font-serif text-4xl sm:text-5xl px-3 py-2 select-none">
-      &rsaquo;
-    </button>
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox-btn lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lightbox-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+    <button class="lightbox-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
+    <div class="lightbox-img-wrap">
+      <img id="lbImg" alt="" />
+    </div>
+    <div class="lightbox-meta">
+      <div class="lightbox-title" id="lbTitle"></div>
+      <div class="lightbox-caption" id="lbCaption"></div>
+      <div class="lightbox-credit" id="lbCredit"></div>
+    </div>
   </div>
 
-  <!-- ======================================================================= -->
-  <!-- VERIFIED CORSICA PHOTOGRAPH MANIFEST & EDITORIAL INTERACTIONS           -->
-  <!-- ======================================================================= -->
   <script>
-    (function () {
-      'use strict';
+    // Single curated manifest of verified Corsica Wikimedia Commons photographs
+    const PHOTOS = {
+  "hero": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Bonifacio.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Bonifacio.jpg?width=1100",
+    "title": "Bonifacio Citadel",
+    "caption": "Morning light across Bonifacio’s stratified white limestone cliffs before rolling north.",
+    "credit": "Christian David (Espandero)",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Bonifacio.jpg"
+  },
+  "bonifacio_cliffs": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio_les_falaises.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio_les_falaises.jpg?width=1100",
+    "title": "Falaises de Bonifacio",
+    "caption": "The dramatic limestone headland where five days of Corsican tarmac begin.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bonifacio_les_falaises.jpg"
+  },
+  "bonifacio_port": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio_port.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio_port.jpg?width=1100",
+    "title": "Bonifacio Harbor",
+    "caption": "Welcome drinks at the southern fjord before the morning departure.",
+    "credit": "Matthieu Faure",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bonifacio_port.jpg"
+  },
+  "levie": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Levie_VI1JPG.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Levie_VI1JPG.jpg?width=1100",
+    "title": "Levie · Alta Rocca",
+    "caption": "Mid-morning croissants, espresso, and lemon-brocciu tarts on Levie’s granite square.",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Levie_VI1JPG.jpg"
+  },
+  "zonza": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_Korsika.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_Korsika.jpg?width=1100",
+    "title": "Zonza",
+    "caption": "Granite mountain village at 762 m — Stage 1 base camp beneath the Bavella needles.",
+    "credit": "Herbert wie",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zonza_Korsika.jpg"
+  },
+  "bavella_1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Bavella_1.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Bavella_1.jpg?width=1100",
+    "title": "Col de Bavella (1,218 m)",
+    "caption": "Optional unladen afternoon spin up the D268 (5.2% avg, 7.0% max) to the jagged granite spires.",
+    "credit": "goooder",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Col_de_Bavella_1.jpg"
+  },
+  "bavella_pano": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bavella_col_(panorama).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bavella_col_(panorama).jpg?width=1100",
+    "title": "Aiguilles de Bavella",
+    "caption": "Wind-sculpted pines and wide-open alpine panoramas above Zonza.",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bavella_col_(panorama).jpg"
+  },
+  "quenza": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Quenza_monument_et_mairie.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Quenza_monument_et_mairie.jpg?width=1100",
+    "title": "Quenza · D420",
+    "caption": "Quiet granite lanes leaving Zonza toward morning espresso in Aullène.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quenza_monument_et_mairie.jpg"
+  },
+  "col_de_verde": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Verde_Punta_di_l'Usciolu.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Verde_Punta_di_l'Usciolu.jpg?width=1100",
+    "title": "Col de Verde (1,289 m)",
+    "caption": "Rhythmic 5.7% forest tarmac climbing through the Marmanu beech and pine canopy.",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Col_de_Verde_Punta_di_l'Usciolu.jpg"
+  },
+  "ghisoni": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghisoni_Corse.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghisoni_Corse.jpg?width=1100",
+    "title": "Ghisoni",
+    "caption": "Stage 2 finish tucked beneath the towering granite spires of central Corsica.",
+    "credit": "Herzi Pinki",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ghisoni_Corse.jpg"
+  },
+  "col_de_sorba": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Muracciole_col_de_Sorba.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Muracciole_col_de_Sorba.jpg?width=1100",
+    "title": "Col de Sorba (1,311 m)",
+    "caption": "Clean, traffic-free D69 switchbacks (6.35% avg, 6.9% max) above Ghisoni.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Muracciole_col_de_Sorba.jpg"
+  },
+  "sorba_road": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/GT20_-_Route_en_bas_du_Col_de_Sorba.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/GT20_-_Route_en_bas_du_Col_de_Sorba.jpg?width=1100",
+    "title": "Descent off Col de Sorba",
+    "caption": "Sweeping mountain tarmac dropping straight to a morning café stop in Vivario.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GT20_-_Route_en_bas_du_Col_de_Sorba.jpg"
+  },
+  "venaco": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Venaco-village.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Venaco-village.jpg?width=1100",
+    "title": "Venaco",
+    "caption": "Terraced hilltop village stop for L’Ami du Pain pastries and Bar de la Place espresso.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Venaco-village.jpg"
+  },
+  "corte_citadel": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg?width=1100",
+    "title": "Citadelle de Corte",
+    "caption": "Corsica’s historic mountain capital — Stage 3 base camp with an easy lunch rollout.",
+    "credit": "Bj.schoenmakers",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg"
+  },
+  "corte_paoli": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_Paoli_-_Corte_(FR2B)_-_2021-09-08_-_3.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_Paoli_-_Corte_(FR2B)_-_2021-09-08_-_3.jpg?width=1100",
+    "title": "Place Paoli · Corte",
+    "caption": "Afternoon specialty espresso at Les Contes Infusés beneath the plane trees.",
+    "credit": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_Paoli_-_Corte_(FR2B)_-_2021-09-08_-_3.jpg"
+  },
+  "scala_regina": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corscia_dans_le_d%C3%A9fil%C3%A9_de_la_Scala_di_Santa_Regina_route_D84.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corscia_dans_le_d%C3%A9fil%C3%A9_de_la_Scala_di_Santa_Regina_route_D84.jpg?width=1100",
+    "title": "Scala di Santa Regina",
+    "caption": "Optional unladen afternoon spin into the stark D84 granite gorge (3–5% steady grade).",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corscia_dans_le_d%C3%A9fil%C3%A9_de_la_Scala_di_Santa_Regina_route_D84.jpg"
+  },
+  "pietralba": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietralba_Clocher_de_Santa_Maria_Assunta.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietralba_Clocher_de_Santa_Maria_Assunta.jpg?width=1100",
+    "title": "Pietralba · Balagne Gate",
+    "caption": "Fresh pastries at Boulangerie Les Portes de la Balagne right on the smooth T30 line.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pietralba_Clocher_de_Santa_Maria_Assunta.jpg"
+  },
+  "agriates_1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paysage_(d%C3%A9sert_des_Agriates)_(5).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Paysage_(d%C3%A9sert_des_Agriates)_(5).jpg?width=1100",
+    "title": "Désert des Agriates",
+    "caption": "Sun-drenched wild maquis crossing over smooth Bocca di Vezzu (4.1% avg, 6.0% max).",
+    "credit": "Gzen92",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paysage_(d%C3%A9sert_des_Agriates)_(5).jpg"
+  },
+  "agriates_2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04713-D%C3%A9sert_des_Agriates.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04713-D%C3%A9sert_des_Agriates.jpg?width=1100",
+    "title": "Agriates Ridges · D81",
+    "caption": "Wide open coastal hills descending toward the turquoise Gulf of Saint-Florent.",
+    "credit": "Pinpin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corse-04713-D%C3%A9sert_des_Agriates.jpg"
+  },
+  "st_florent_port": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1100",
+    "title": "Port de Saint-Florent",
+    "caption": "Stage 4 harbor finish — waterfront aperitifs after crossing the Agriates.",
+    "credit": "Gzen92",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Port_(Saint-Florent).jpg"
+  },
+  "st_florent_citadel": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Florent_la_citadelle.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Florent_la_citadelle.jpg?width=1100",
+    "title": "Citadelle de Saint-Florent",
+    "caption": "Golden hour above Saint-Florent bay looking out toward Cap Corse.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saint-Florent_la_citadelle.jpg"
+  },
+  "cap_corse_west": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%B4te_Ouest_du_Cap_Corse_-_panoramio_(1).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%B4te_Ouest_du_Cap_Corse_-_panoramio_(1).jpg?width=1100",
+    "title": "Cap Corse West Coast · D80",
+    "caption": "Rolling cliffside tarmac north of Saint-Florent with uninterrupted drops to the sea.",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%B4te_Ouest_du_Cap_Corse_-_panoramio_(1).jpg"
+  },
+  "nonza_village": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Village_(Nonza).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Village_(Nonza).jpg?width=1100",
+    "title": "Nonza",
+    "caption": "Morning coffee and croissants on Nonza’s shaded cliffside square beside the Paoline tower.",
+    "credit": "Gzen92",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Village_(Nonza).jpg"
+  },
+  "nonza_beach": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Plage_depuis_la_tour_de_Nonza.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Plage_depuis_la_tour_de_Nonza.jpg?width=1100",
+    "title": "Nonza Black-Pebble Beach",
+    "caption": "Looking straight down from the watchtower café terrace above the Mediterranean.",
+    "credit": "Gzen92",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Plage_depuis_la_tour_de_Nonza.jpg"
+  },
+  "canari": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04642-marine_de_Giottani-_cap_Corse.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04642-marine_de_Giottani-_cap_Corse.jpg?width=1100",
+    "title": "Canari Coast · Turnaround",
+    "caption": "Our scenic D80 turnaround along the west coast — skipping the steep 10–12% northern cols.",
+    "credit": "Pinpin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corse-04642-marine_de_Giottani-_cap_Corse.jpg"
+  },
+  "patrimonio": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrimonio_village.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrimonio_village.jpg?width=1100",
+    "title": "Patrimonio Vineyards",
+    "caption": "Second coffee stop among Corsica’s famed hillside vineyards before Col de Teghime.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patrimonio_village.jpg"
+  },
+  "col_teghime": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_depuis_Col_Teghime_-_Patrimonio_(FR2B)_-_2021-09-12_-_1.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_depuis_Col_Teghime_-_Patrimonio_(FR2B)_-_2021-09-12_-_1.jpg?width=1100",
+    "title": "Col de Teghime (536 m)",
+    "caption": "Panoramic crest on the gentler 14.3 km D81 climb (3.7% avg, 6.5% max) overlooking both seas.",
+    "credit": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vue_depuis_Col_Teghime_-_Patrimonio_(FR2B)_-_2021-09-12_-_1.jpg"
+  },
+  "erbalunga": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04595-Erbalunga-port.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04595-Erbalunga-port.jpg?width=1100",
+    "title": "Erbalunga · Optional Spin",
+    "caption": "Pastel fishing harbor and Straboni & Fils bakery — an easy flat coastal bonus north of Bastia.",
+    "credit": "Pinpin",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corse-04595-Erbalunga-port.jpg"
+  },
+  "bastia_port": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastia-le-vieux-port.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastia-le-vieux-port.jpg?width=1100",
+    "title": "Bastia Vieux-Port · Finish",
+    "caption": "Grand finale and 50th birthday dinner at Bastia’s Old Port, 25 minutes from the airport.",
+    "credit": "Pasteur",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bastia-le-vieux-port.jpg"
+  }
+};
 
-      // =====================================================================
-      // VERIFIED WIKIMEDIA COMMONS CORSICA ROUTE PHOTOGRAPHS (25 LOCATIONS)
-      // =====================================================================
-      const PHOTOS = {
-        heroBonifacio: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/0_Bonifacio_-_Falaises_et_Escalier_du_roi_d%27Aragon_(1).JPG?width=1600",
-          location: "Bonifacio",
-          caption: "Bonifacio white limestone cliffs & Escalier du roi d'Aragon",
-          credit: "Jean-Pol Grandmont / Wikimedia Commons"
-        },
-        bonifacioCliffsPortrait: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/The_cliffs_of_Bonifacio_(2580327787).jpg?width=1200",
-          location: "Bonifacio",
-          caption: "The dramatic vertical limestone cliffs of Bonifacio",
-          credit: "Antony Stanley / Wikimedia Commons"
-        },
-        bonifacioPort: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifaccio_Port2JPG.jpg?width=1400",
-          location: "Bonifacio Harbor",
-          caption: "Bonifacio harbor and fortified upper town",
-          credit: "Jean-Pol Grandmont / Wikimedia Commons"
-        },
-        zonzaBavella: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_-_Aiguilles_Bavella.jpg?width=1400",
-          location: "Zonza",
-          caption: "Village of Zonza beneath the Aiguilles de Bavella",
-          credit: "Philippe Doll\u00e9 / Wikimedia Commons"
-        },
-        colDeBavella: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Bavella_col_(panorama).jpg?width=1600",
-          location: "Col de Bavella (1,218 m)",
-          caption: "Panorama from Col de Bavella, 1,218 m",
-          credit: "Wikimedia Commons"
-        },
-        colDeSorba: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Near_Col_de_Sorba_(35511097911).jpg?width=1400",
-          location: "Col de Sorba (1,311 m)",
-          caption: "High mountain pine forest near Col de Sorba in April",
-          credit: "Mike Prince / Wikimedia Commons"
-        },
-        ghisoniVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/L%27%C3%A8glise_Santa-Maria.jpg?width=1200",
-          location: "Ghisoni",
-          caption: "Ghisoni mountain village in the Corsican interior",
-          credit: "Bonachera jf / Wikimedia Commons"
-        },
-        venacoVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Casanova_(Venaco).jpg?width=1400",
-          location: "Venaco",
-          caption: "Stone hillside village in the Venacais valley",
-          credit: "Pierre Bona / Wikimedia Commons"
-        },
-        corteCitadel: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte,_Corte,_Corsica,_France.jpg?width=1400",
-          location: "Corte",
-          caption: "Hilltop Citadel of Corte in the mountain heart of Corsica",
-          credit: "Bj.schoenmakers / Wikimedia Commons"
-        },
-        scalaDiSantaRegina: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Scala_di_Santa_Regina_(8132729539).jpg?width=1600",
-          location: "Scala di Santa Regina",
-          caption: "The raw granite gorge of Scala di Santa Regina on the D84",
-          credit: "Michal Osmenda / Wikimedia Commons"
-        },
-        evisaVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-du-Sud_Evisa.jpg?width=1400",
-          location: "\u00c9visa",
-          caption: "Chestnut-forested village of \u00c9visa beneath Capu d'Ortu",
-          credit: "Wikimedia Commons"
-        },
-        portoTower: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/0_Ota_(Corse-du-Sud)_-_La_tour_de_Porto_et_le_port_(1).JPG?width=1400",
-          location: "Porto",
-          caption: "Genoese watchtower and harbor at Porto",
-          credit: "Jean-Pol Grandmont / Wikimedia Commons"
-        },
-        calanquesDePiana: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Calanques_de_Piana,_Corsica_(8132754373).jpg?width=1600",
-          location: "Calanques de Piana",
-          caption: "Red-granite cliffs of the Calanques de Piana on the D81",
-          credit: "Michal Osmenda / Wikimedia Commons"
-        },
-        pianaVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Piana_village.jpg?width=1400",
-          location: "Piana",
-          caption: "Piana, one of Les Plus Beaux Villages de France",
-          credit: "Pierre Bona / Wikimedia Commons"
-        },
-        scandolaCoast: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-Du-Sud_Golfe_De_Porto_Scandola_-_panoramio_(1).jpg?width=1400",
-          location: "Golfe de Porto & Scandola",
-          caption: "Golfe de Porto & Scandola coastline along the D81",
-          credit: "Wikimedia Commons"
-        },
-        calviCitadel: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Calvi_citadelle.JPG?width=1400",
-          location: "Calvi",
-          caption: "Genoese Citadel of Calvi rising over the bay",
-          credit: "Rikouman / Wikimedia Commons"
-        },
-        calenzanaVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Vu_sur_Calenzana_(Corse).jpg?width=1400",
-          location: "Calenzana",
-          caption: "Hilltop Balagne village of Calenzana in late April",
-          credit: "Prior86 / Wikimedia Commons"
-        },
-        pignaVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Pigna-village.jpg?width=1400",
-          location: "Pigna",
-          caption: "Perched artisan village of Pigna in the Balagne hills",
-          credit: "Wikimedia Commons"
-        },
-        desertDesAgriates: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Paysage_(d%C3%A9sert_des_Agriates)_(5).jpg?width=1400",
-          location: "D\u00e9sert des Agriates",
-          caption: "Wild maquis hills of the D\u00e9sert des Agriates along the D81",
-          credit: "Gzen92 / Wikimedia Commons"
-        },
-        saintFlorentPort: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1400",
-          location: "Saint-Florent",
-          caption: "Marina and pastel waterfront of Saint-Florent",
-          credit: "Gzen92 / Wikimedia Commons"
-        },
-        nonzaVillage: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Village_-_Tour_(Nonza)_(1).jpg?width=1400",
-          location: "Nonza",
-          caption: "Cliff-perched village and Paoline Tower of Nonza",
-          credit: "Gzen92 / Wikimedia Commons"
-        },
-        nonzaBeachView: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Plage_et_paysage_depuis_la_tour_de_Nonza.jpg?width=1400",
-          location: "Nonza Beach",
-          caption: "View from Nonza's tower down to its dark-pebble beach",
-          credit: "Gzen92 / Wikimedia Commons"
-        },
-        capCorsePanorama: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Cap_Corse_(5718843242).jpg?width=1600",
-          location: "Cap Corse",
-          caption: "Wide panorama of the wild Cap Corse peninsula",
-          credit: "Maxim Massalitin / Wikimedia Commons"
-        },
-        erbalungaHarbor: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04599-Erbalunga-tour_gnoise.jpg?width=1400",
-          location: "Erbalunga",
-          caption: "Erbalunga fishing harbor and Genoese tower on the east coast",
-          credit: "Pinpin / Wikimedia Commons"
-        },
-        bastiaOldPort: {
-          url: "https://commons.wikimedia.org/wiki/Special:FilePath/Vieux_port_(Bastia)_(5).jpg?width=1600",
-          location: "Bastia Vieux-Port",
-          caption: "Bastia Vieux-Port finish line framed by twin bell towers",
-          credit: "Gzen92 / Wikimedia Commons"
+    // Embedded GPX 1.1 fallback for standalone local preview (file://)
+    const GPX_FALLBACK = {"stage-1-bonifacio-zonza.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 1: Bonifacio to Zonza (71 km | ~1,600 m)</name>\n    <desc>Pure tarmac South-to-North Stage 1: T10 -&gt; D59 (Sotta, Col de Bacinu 809m, Carbini, Levie) -&gt; D268 (Zonza). Optional +18 km RT out-and-back to Col de Bavella (1,218m, max 7.0%) included as POI.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"41.386944\" lon=\"9.156944\">\n    <ele>20.0</ele>\n    <name>Bonifacio Start</name>\n    <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.545556\" lon=\"9.195556\">\n    <ele>100.0</ele>\n    <name>Sotta - Boulangerie Artisanale</name>\n    <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.631458\" lon=\"9.152136\">\n    <ele>809.0</ele>\n    <name>Col de Bacinu (809m)</name>\n    <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.679722\" lon=\"9.147222\">\n    <ele>600.0</ele>\n    <name>Carbini (D59)</name>\n    <desc>Quiet Alta Rocca granite village on D59.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.704722\" lon=\"9.123611\">\n    <ele>656.0</ele>\n    <name>Levie - La Boulangerie</name>\n    <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.750278\" lon=\"9.171111\">\n    <ele>762.0</ele>\n    <name>Zonza Finish</name>\n    <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.795833\" lon=\"9.224722\">\n    <ele>1218.0</ele>\n    <name>Col de Bavella (Optional +18km RT)</name>\n    <desc>Optional unladen afternoon climb from Zonza on D268 (8.9 km, 5.2% avg, 7.0% max).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D1 Zonza</name>\n    <desc>Pure tarmac South-to-North Stage 1: T10 -&gt; D59 (Sotta, Col de Bacinu 809m, Carbini, Levie) -&gt; D268 (Zonza). Optional +18 km RT out-and-back to Col de Bavella (1,218m, max 7.0%) included as POI.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.386944\" lon=\"9.156944\">\n      <ele>20.0</ele>\n      <name>Bonifacio Start</name>\n      <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.545556\" lon=\"9.195556\">\n      <ele>100.0</ele>\n      <name>Sotta - Boulangerie Artisanale</name>\n      <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.631458\" lon=\"9.152136\">\n      <ele>809.0</ele>\n      <name>Col de Bacinu (809m)</name>\n      <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.679722\" lon=\"9.147222\">\n      <ele>600.0</ele>\n      <name>Carbini (D59)</name>\n      <desc>Quiet Alta Rocca granite village on D59.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.704722\" lon=\"9.123611\">\n      <ele>656.0</ele>\n      <name>Levie - La Boulangerie</name>\n      <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.750278\" lon=\"9.171111\">\n      <ele>762.0</ele>\n      <name>Zonza Finish</name>\n      <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-2-zonza-ghisoni.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 2: Zonza to Ghisoni (83 km | ~1,800 m)</name>\n    <desc>Pure tarmac mountain spine: D420 (Quenza, Aullene) -&gt; D69 (Col de la Vaccia 1,195m, Zicavo, Cozzano, Col de Verde 1,289m, Ghisoni). All climbs steady 5.5-6.5% avg.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"41.750278\" lon=\"9.171111\">\n    <ele>762.0</ele>\n    <name>Zonza Start</name>\n    <desc>Stage 2 departure west on D420.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.766667\" lon=\"9.139444\">\n    <ele>800.0</ele>\n    <name>Quenza (D420)</name>\n    <desc>Granite village along D420.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.773056\" lon=\"9.081667\">\n    <ele>850.0</ele>\n    <name>Aullene - Village Espresso</name>\n    <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.821944\" lon=\"9.084444\">\n    <ele>1195.0</ele>\n    <name>Col de la Vaccia (1195m)</name>\n    <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.908056\" lon=\"9.130833\">\n    <ele>735.0</ele>\n    <name>Zicavo - Bakery &amp; Le Florida</name>\n    <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.935278\" lon=\"9.155278\">\n    <ele>700.0</ele>\n    <name>Cozzano - Coffee &amp; Water</name>\n    <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.028333\" lon=\"9.194722\">\n    <ele>1289.0</ele>\n    <name>Col de Verde (1289m)</name>\n    <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Finish</name>\n    <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <rte>\n    <name>C50 D2 Ghisoni</name>\n    <desc>Pure tarmac mountain spine: D420 (Quenza, Aullene) -&gt; D69 (Col de la Vaccia 1,195m, Zicavo, Cozzano, Col de Verde 1,289m, Ghisoni). All climbs steady 5.5-6.5% avg.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.750278\" lon=\"9.171111\">\n      <ele>762.0</ele>\n      <name>Zonza Start</name>\n      <desc>Stage 2 departure west on D420.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.766667\" lon=\"9.139444\">\n      <ele>800.0</ele>\n      <name>Quenza (D420)</name>\n      <desc>Granite village along D420.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.773056\" lon=\"9.081667\">\n      <ele>850.0</ele>\n      <name>Aullene - Village Espresso</name>\n      <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.821944\" lon=\"9.084444\">\n      <ele>1195.0</ele>\n      <name>Col de la Vaccia (1195m)</name>\n      <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.908056\" lon=\"9.130833\">\n      <ele>735.0</ele>\n      <name>Zicavo - Bakery &amp; Le Florida</name>\n      <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.935278\" lon=\"9.155278\">\n      <ele>700.0</ele>\n      <name>Cozzano - Coffee &amp; Water</name>\n      <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.028333\" lon=\"9.194722\">\n      <ele>1289.0</ele>\n      <name>Col de Verde (1289m)</name>\n      <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Finish</name>\n      <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-3-ghisoni-corte.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 3: Ghisoni to Corte (40–57 km | ~1,050 m)</name>\n    <desc>Built-in recovery &amp; social stage: D69 over Col de Sorba (1,311m, max 6.9%) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional Scala di Santa Regina granite gorge spin included as POIs.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Start</name>\n    <desc>Stage 3 start northbound on D69 climbing straight onto Col de Sorba.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.144167\" lon=\"9.190278\">\n    <ele>1311.0</ele>\n    <name>Col de Sorba (1311m)</name>\n    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.171944\" lon=\"9.170278\">\n    <ele>760.0</ele>\n    <name>Vivario - Mountain Cafe</name>\n    <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.217500\" lon=\"9.173333\">\n    <ele>600.0</ele>\n    <name>Venaco - L'Ami du Pain</name>\n    <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte - Place Paoli Finish</name>\n    <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.373333\" lon=\"9.144722\">\n    <ele>340.0</ele>\n    <name>Ponte Castirla (D18/D84 Gorge Entry)</name>\n    <desc>Junction north of Corte entering the Scala di Santa Regina gorge on D84.</desc>\n    <sym>Waypoint</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.343610\" lon=\"9.047220\">\n    <ele>673.0</ele>\n    <name>Scala di Santa Regina Turnaround</name>\n    <desc>Barrage de Corscia / upper Scala di Santa Regina (optional unladen +45-50 km RT spin from Corte, 3-5% avg).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D3 Corte</name>\n    <desc>Built-in recovery &amp; social stage: D69 over Col de Sorba (1,311m, max 6.9%) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional Scala di Santa Regina granite gorge spin included as POIs.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Start</name>\n      <desc>Stage 3 start northbound on D69 climbing straight onto Col de Sorba.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.144167\" lon=\"9.190278\">\n      <ele>1311.0</ele>\n      <name>Col de Sorba (1311m)</name>\n      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.171944\" lon=\"9.170278\">\n      <ele>760.0</ele>\n      <name>Vivario - Mountain Cafe</name>\n      <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.217500\" lon=\"9.173333\">\n      <ele>600.0</ele>\n      <name>Venaco - L'Ami du Pain</name>\n      <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte - Place Paoli Finish</name>\n      <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-4-corte-saint-florent.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 4: Corte to Saint-Florent (~78 km | ~1,100 m)</name>\n    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte Start</name>\n    <desc>Stage 4 departure north toward Ponte-Leccia.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.465278\" lon=\"9.203889\">\n    <ele>195.0</ele>\n    <name>Ponte-Leccia - Valley Bakery</name>\n    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.547500\" lon=\"9.186389\">\n    <ele>450.0</ele>\n    <name>Pietralba - Les Portes de la Balagne</name>\n    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.659444\" lon=\"9.058056\">\n    <ele>35.0</ele>\n    <name>Ostriconi Junction (T30 to D81 Lock)</name>\n    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.666139\" lon=\"9.141583\">\n    <ele>311.0</ele>\n    <name>Bocca di Vezzu (311m)</name>\n    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.664167\" lon=\"9.229167\">\n    <ele>265.0</ele>\n    <name>Casta (D81)</name>\n    <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Finish</name>\n    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <rte>\n    <name>C50 D4 StFlort</name>\n    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte Start</name>\n      <desc>Stage 4 departure north toward Ponte-Leccia.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.465278\" lon=\"9.203889\">\n      <ele>195.0</ele>\n      <name>Ponte-Leccia - Valley Bakery</name>\n      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.547500\" lon=\"9.186389\">\n      <ele>450.0</ele>\n      <name>Pietralba - Les Portes de la Balagne</name>\n      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.659444\" lon=\"9.058056\">\n      <ele>35.0</ele>\n      <name>Ostriconi Junction (T30 to D81 Lock)</name>\n      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.666139\" lon=\"9.141583\">\n      <ele>311.0</ele>\n      <name>Bocca di Vezzu (311m)</name>\n      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.664167\" lon=\"9.229167\">\n      <ele>265.0</ele>\n      <name>Casta (D81)</name>\n      <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Finish</name>\n      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-5-saint-florent-bastia.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 5: Saint-Florent to Bastia (~76 km | ~1,250 m)</name>\n    <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Start</name>\n    <desc>Stage 5 departure east/north toward Patrimonio and Cap Corse D80.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio (Outbound D80)</name>\n    <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.732778\" lon=\"9.366111\">\n    <ele>200.0</ele>\n    <name>Farinole (D80)</name>\n    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza - Cliffside Terrace Cafes</name>\n    <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.846389\" lon=\"9.330833\">\n    <ele>360.0</ele>\n    <name>Canari (D80 Turnaround)</name>\n    <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n    <sym>Scenic Area</sym>\n    <type>Turnaround</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza (Return South D80)</name>\n    <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio - Wine Village Espresso</name>\n    <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.684722\" lon=\"9.373611\">\n    <ele>300.0</ele>\n    <name>Barbaggio (D81 Climb Lock)</name>\n    <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.676944\" lon=\"9.382778\">\n    <ele>536.0</ele>\n    <name>Col de Teghime (536m)</name>\n    <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.700833\" lon=\"9.450278\">\n    <ele>15.0</ele>\n    <name>Bastia - Vieux-Port Finish</name>\n    <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.773611\" lon=\"9.476944\">\n    <ele>10.0</ele>\n    <name>Erbalunga - Optional Flat Coffee (+20km RT)</name>\n    <desc>Optional flat east-coast spin north from Bastia on D80 to Erbalunga's pastel fishing harbor and Straboni &amp; Fils bakery.</desc>\n    <sym>Cafe</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D5 Bastia</name>\n    <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Start</name>\n      <desc>Stage 5 departure east/north toward Patrimonio and Cap Corse D80.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio (Outbound D80)</name>\n      <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.732778\" lon=\"9.366111\">\n      <ele>200.0</ele>\n      <name>Farinole (D80)</name>\n      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza - Cliffside Terrace Cafes</name>\n      <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.846389\" lon=\"9.330833\">\n      <ele>360.0</ele>\n      <name>Canari (D80 Turnaround)</name>\n      <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza (Return South D80)</name>\n      <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio - Wine Village Espresso</name>\n      <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.684722\" lon=\"9.373611\">\n      <ele>300.0</ele>\n      <name>Barbaggio (D81 Climb Lock)</name>\n      <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.676944\" lon=\"9.382778\">\n      <ele>536.0</ele>\n      <name>Col de Teghime (536m)</name>\n      <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.700833\" lon=\"9.450278\">\n      <ele>15.0</ele>\n      <name>Bastia - Vieux-Port Finish</name>\n      <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "corsica-50-all-stages.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Full 5-Day South-to-North Route (Bonifacio to Bastia, ~350 km)</name>\n    <desc>Complete 5-day pure-tarmac Corsica road cycling traverse (May 23-29, 2027), every stage under 100 km and climbs capped at 6-8%. Includes all village bakery/coffee stops and optional scenic extensions.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"41.386944\" lon=\"9.156944\">\n    <ele>20.0</ele>\n    <name>Bonifacio Start</name>\n    <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.545556\" lon=\"9.195556\">\n    <ele>100.0</ele>\n    <name>Sotta - Boulangerie Artisanale</name>\n    <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.631458\" lon=\"9.152136\">\n    <ele>809.0</ele>\n    <name>Col de Bacinu (809m)</name>\n    <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.679722\" lon=\"9.147222\">\n    <ele>600.0</ele>\n    <name>Carbini (D59)</name>\n    <desc>Quiet Alta Rocca granite village on D59.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.704722\" lon=\"9.123611\">\n    <ele>656.0</ele>\n    <name>Levie - La Boulangerie</name>\n    <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.750278\" lon=\"9.171111\">\n    <ele>762.0</ele>\n    <name>Zonza Finish</name>\n    <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.766667\" lon=\"9.139444\">\n    <ele>800.0</ele>\n    <name>Quenza (D420)</name>\n    <desc>Granite village along D420.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.773056\" lon=\"9.081667\">\n    <ele>850.0</ele>\n    <name>Aullene - Village Espresso</name>\n    <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.821944\" lon=\"9.084444\">\n    <ele>1195.0</ele>\n    <name>Col de la Vaccia (1195m)</name>\n    <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.908056\" lon=\"9.130833\">\n    <ele>735.0</ele>\n    <name>Zicavo - Bakery &amp; Le Florida</name>\n    <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.935278\" lon=\"9.155278\">\n    <ele>700.0</ele>\n    <name>Cozzano - Coffee &amp; Water</name>\n    <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.028333\" lon=\"9.194722\">\n    <ele>1289.0</ele>\n    <name>Col de Verde (1289m)</name>\n    <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Finish</name>\n    <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.144167\" lon=\"9.190278\">\n    <ele>1311.0</ele>\n    <name>Col de Sorba (1311m)</name>\n    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.171944\" lon=\"9.170278\">\n    <ele>760.0</ele>\n    <name>Vivario - Mountain Cafe</name>\n    <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.217500\" lon=\"9.173333\">\n    <ele>600.0</ele>\n    <name>Venaco - L'Ami du Pain</name>\n    <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte - Place Paoli Finish</name>\n    <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.465278\" lon=\"9.203889\">\n    <ele>195.0</ele>\n    <name>Ponte-Leccia - Valley Bakery</name>\n    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.547500\" lon=\"9.186389\">\n    <ele>450.0</ele>\n    <name>Pietralba - Les Portes de la Balagne</name>\n    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.659444\" lon=\"9.058056\">\n    <ele>35.0</ele>\n    <name>Ostriconi Junction (T30 to D81 Lock)</name>\n    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.666139\" lon=\"9.141583\">\n    <ele>311.0</ele>\n    <name>Bocca di Vezzu (311m)</name>\n    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.664167\" lon=\"9.229167\">\n    <ele>265.0</ele>\n    <name>Casta (D81)</name>\n    <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Finish</name>\n    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio (Outbound D80)</name>\n    <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.732778\" lon=\"9.366111\">\n    <ele>200.0</ele>\n    <name>Farinole (D80)</name>\n    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza - Cliffside Terrace Cafes</name>\n    <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.846389\" lon=\"9.330833\">\n    <ele>360.0</ele>\n    <name>Canari (D80 Turnaround)</name>\n    <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n    <sym>Scenic Area</sym>\n    <type>Turnaround</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza (Return South D80)</name>\n    <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio - Wine Village Espresso</name>\n    <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.684722\" lon=\"9.373611\">\n    <ele>300.0</ele>\n    <name>Barbaggio (D81 Climb Lock)</name>\n    <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.676944\" lon=\"9.382778\">\n    <ele>536.0</ele>\n    <name>Col de Teghime (536m)</name>\n    <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.700833\" lon=\"9.450278\">\n    <ele>15.0</ele>\n    <name>Bastia - Vieux-Port Finish</name>\n    <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.795833\" lon=\"9.224722\">\n    <ele>1218.0</ele>\n    <name>Col de Bavella (Optional +18km RT)</name>\n    <desc>Optional unladen afternoon climb from Zonza on D268 (8.9 km, 5.2% avg, 7.0% max).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.373333\" lon=\"9.144722\">\n    <ele>340.0</ele>\n    <name>Ponte Castirla (D18/D84 Gorge Entry)</name>\n    <desc>Junction north of Corte entering the Scala di Santa Regina gorge on D84.</desc>\n    <sym>Waypoint</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.343610\" lon=\"9.047220\">\n    <ele>673.0</ele>\n    <name>Scala di Santa Regina Turnaround</name>\n    <desc>Barrage de Corscia / upper Scala di Santa Regina (optional unladen +45-50 km RT spin from Corte, 3-5% avg).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.773611\" lon=\"9.476944\">\n    <ele>10.0</ele>\n    <name>Erbalunga - Optional Flat Coffee (+20km RT)</name>\n    <desc>Optional flat east-coast spin north from Bastia on D80 to Erbalunga's pastel fishing harbor and Straboni &amp; Fils bakery.</desc>\n    <sym>Cafe</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 Full 5Days</name>\n    <desc>Complete 5-day pure-tarmac Corsica road cycling traverse (May 23-29, 2027), every stage under 100 km and climbs capped at 6-8%. Includes all village bakery/coffee stops and optional scenic extensions.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.386944\" lon=\"9.156944\">\n      <ele>20.0</ele>\n      <name>Bonifacio Start</name>\n      <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.545556\" lon=\"9.195556\">\n      <ele>100.0</ele>\n      <name>Sotta - Boulangerie Artisanale</name>\n      <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.631458\" lon=\"9.152136\">\n      <ele>809.0</ele>\n      <name>Col de Bacinu (809m)</name>\n      <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.679722\" lon=\"9.147222\">\n      <ele>600.0</ele>\n      <name>Carbini (D59)</name>\n      <desc>Quiet Alta Rocca granite village on D59.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.704722\" lon=\"9.123611\">\n      <ele>656.0</ele>\n      <name>Levie - La Boulangerie</name>\n      <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.750278\" lon=\"9.171111\">\n      <ele>762.0</ele>\n      <name>Zonza Finish</name>\n      <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"41.766667\" lon=\"9.139444\">\n      <ele>800.0</ele>\n      <name>Quenza (D420)</name>\n      <desc>Granite village along D420.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.773056\" lon=\"9.081667\">\n      <ele>850.0</ele>\n      <name>Aullene - Village Espresso</name>\n      <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.821944\" lon=\"9.084444\">\n      <ele>1195.0</ele>\n      <name>Col de la Vaccia (1195m)</name>\n      <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.908056\" lon=\"9.130833\">\n      <ele>735.0</ele>\n      <name>Zicavo - Bakery &amp; Le Florida</name>\n      <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.935278\" lon=\"9.155278\">\n      <ele>700.0</ele>\n      <name>Cozzano - Coffee &amp; Water</name>\n      <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.028333\" lon=\"9.194722\">\n      <ele>1289.0</ele>\n      <name>Col de Verde (1289m)</name>\n      <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Finish</name>\n      <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.144167\" lon=\"9.190278\">\n      <ele>1311.0</ele>\n      <name>Col de Sorba (1311m)</name>\n      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.171944\" lon=\"9.170278\">\n      <ele>760.0</ele>\n      <name>Vivario - Mountain Cafe</name>\n      <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.217500\" lon=\"9.173333\">\n      <ele>600.0</ele>\n      <name>Venaco - L'Ami du Pain</name>\n      <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte - Place Paoli Finish</name>\n      <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.465278\" lon=\"9.203889\">\n      <ele>195.0</ele>\n      <name>Ponte-Leccia - Valley Bakery</name>\n      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.547500\" lon=\"9.186389\">\n      <ele>450.0</ele>\n      <name>Pietralba - Les Portes de la Balagne</name>\n      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.659444\" lon=\"9.058056\">\n      <ele>35.0</ele>\n      <name>Ostriconi Junction (T30 to D81 Lock)</name>\n      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.666139\" lon=\"9.141583\">\n      <ele>311.0</ele>\n      <name>Bocca di Vezzu (311m)</name>\n      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.664167\" lon=\"9.229167\">\n      <ele>265.0</ele>\n      <name>Casta (D81)</name>\n      <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Finish</name>\n      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio (Outbound D80)</name>\n      <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.732778\" lon=\"9.366111\">\n      <ele>200.0</ele>\n      <name>Farinole (D80)</name>\n      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza - Cliffside Terrace Cafes</name>\n      <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.846389\" lon=\"9.330833\">\n      <ele>360.0</ele>\n      <name>Canari (D80 Turnaround)</name>\n      <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza (Return South D80)</name>\n      <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio - Wine Village Espresso</name>\n      <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.684722\" lon=\"9.373611\">\n      <ele>300.0</ele>\n      <name>Barbaggio (D81 Climb Lock)</name>\n      <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.676944\" lon=\"9.382778\">\n      <ele>536.0</ele>\n      <name>Col de Teghime (536m)</name>\n      <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.700833\" lon=\"9.450278\">\n      <ele>15.0</ele>\n      <name>Bastia - Vieux-Port Finish</name>\n      <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n"};
+
+    // Hydrate all images and build ordered lightbox list
+    const photoOrder = [];
+    document.querySelectorAll('[data-photo]').forEach((el) => {
+      const key = el.getAttribute('data-photo');
+      const item = PHOTOS[key];
+      if (!item) return;
+      const img = el.querySelector('img');
+      if (img) {
+        img.src = key === 'hero' ? item.src : item.thumb;
+        img.alt = item.title + ' — ' + item.caption;
+        if (key !== 'hero') img.loading = 'lazy';
+      }
+      const idx = photoOrder.length;
+      photoOrder.push(key);
+      el.addEventListener('click', () => openLightbox(idx));
+    });
+
+    // Populate collapsible credits drawer
+    const creditsList = document.getElementById('creditsList');
+    Object.values(PHOTOS).forEach((p) => {
+      const li = document.createElement('li');
+      li.innerHTML = `<strong>${p.title}</strong> — ${p.credit} (<a href="${p.source}" target="_blank" rel="noopener">${p.license}</a>)`;
+      creditsList.appendChild(li);
+    });
+
+    // Sticky nav transition
+    const nav = document.getElementById('topNav');
+    const onScroll = () => {
+      if (window.scrollY > 60) nav.classList.add('scrolled');
+      else nav.classList.remove('scrolled');
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Editorial Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbTitle = document.getElementById('lbTitle');
+    const lbCaption = document.getElementById('lbCaption');
+    const lbCredit = document.getElementById('lbCredit');
+    let currentIdx = 0;
+
+    function renderLightbox(idx) {
+      currentIdx = (idx + photoOrder.length) % photoOrder.length;
+      const p = PHOTOS[photoOrder[currentIdx]];
+      lbImg.src = p.src;
+      lbImg.alt = p.title;
+      lbTitle.textContent = p.title;
+      lbCaption.textContent = p.caption;
+      lbCredit.textContent = `Photo: ${p.credit} · ${p.license} · Wikimedia Commons (${currentIdx + 1} / ${photoOrder.length})`;
+    }
+
+    function openLightbox(idx) {
+      renderLightbox(idx);
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrev').addEventListener('click', () => renderLightbox(currentIdx - 1));
+    document.getElementById('lbNext').addEventListener('click', () => renderLightbox(currentIdx + 1));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') renderLightbox(currentIdx - 1);
+      if (e.key === 'ArrowRight') renderLightbox(currentIdx + 1);
+    });
+
+    // Dual-mode GPX Downloader (uses static gpx/<file> on GitHub Pages, falls back to client Blob in preview/file://)
+    function triggerBlobDownload(filename, content) {
+      const blob = new Blob([content], { type: 'application/gpx+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 2500);
+    }
+
+    document.querySelectorAll('[data-gpx]').forEach((link) => {
+      link.addEventListener('click', async (e) => {
+        const filename = link.getAttribute('data-gpx');
+        if (window.location.protocol === 'file:') {
+          e.preventDefault();
+          if (GPX_FALLBACK[filename]) triggerBlobDownload(filename, GPX_FALLBACK[filename]);
+          return;
         }
-      };
-
-      // Bind all verified photos from the manifest
-      document.querySelectorAll('img[data-photo-key]').forEach((img) => {
-        const key = img.getAttribute('data-photo-key');
-        const entry = PHOTOS[key];
-        if (entry) {
-          img.src = entry.url;
-          img.alt = entry.caption;
-          img.referrerPolicy = 'no-referrer';
-        }
-        img.onerror = function () {
-          this.onerror = null;
-          this.src = 'https://placehold.co/1200x800/EFE9DE/625E57?text=Corsica+at+Fifty';
-        };
-      });
-
-      // Populate Footer Photo Credits Drawer
-      const creditsList = document.getElementById('credits-list');
-      Object.values(PHOTOS).forEach((item) => {
-        const li = document.createElement('li');
-        li.innerHTML = `<span class="text-ink font-medium">${item.location}:</span> ${item.credit}`;
-        creditsList.appendChild(li);
-      });
-
-      const creditsToggle = document.getElementById('credits-toggle');
-      const creditsDrawer = document.getElementById('credits-drawer');
-      creditsToggle.addEventListener('click', () => {
-        const isHidden = creditsDrawer.classList.toggle('hidden');
-        creditsToggle.setAttribute('aria-expanded', String(!isHidden));
-      });
-
-      // =====================================================================
-      // FLOATING NAVIGATION SCROLL STATE & MOBILE DRAWER
-      // =====================================================================
-      const nav = document.getElementById('site-nav');
-      const mobileToggle = document.getElementById('mobile-toggle');
-      const mobileDrawer = document.getElementById('mobile-drawer');
-
-      function updateNav() {
-        if (window.scrollY > 60) {
-          nav.classList.remove('text-limestone');
-          nav.classList.add('bg-limestone/95', 'backdrop-blur-md', 'text-ink', 'border-b', 'border-hairline');
-        } else {
-          nav.classList.add('text-limestone');
-          nav.classList.remove('bg-limestone/95', 'backdrop-blur-md', 'text-ink', 'border-b', 'border-hairline');
-        }
-      }
-      window.addEventListener('scroll', updateNav, { passive: true });
-      updateNav();
-
-      mobileToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
-      document.querySelectorAll('.mobile-link').forEach((link) => {
-        link.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
-      });
-
-      // =====================================================================
-      // SCROLL REVEAL OBSERVER
-      // =====================================================================
-      const revealObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        },
-        { threshold: 0.06 }
-      );
-      document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-
-      // =====================================================================
-      // FULL-SCREEN EDITORIAL LIGHTBOX (Keyboard + Click Navigation)
-      // =====================================================================
-      const lightbox = document.getElementById('lightbox');
-      const lbImg = document.getElementById('lb-img');
-      const lbLocation = document.getElementById('lb-location');
-      const lbCaption = document.getElementById('lb-caption');
-      const lbCredit = document.getElementById('lb-credit');
-      const lbClose = document.getElementById('lb-close');
-      const lbPrev = document.getElementById('lb-prev');
-      const lbNext = document.getElementById('lb-next');
-
-      const galleryItems = Array.from(document.querySelectorAll('.photo-frame img[data-photo-key]')).map((img) => {
-        const key = img.getAttribute('data-photo-key');
-        return {
-          frame: img.closest('.photo-frame'),
-          photo: PHOTOS[key]
-        };
-      }).filter((item) => Boolean(item.photo));
-
-      let activeIdx = 0;
-
-      function renderLightbox(index) {
-        activeIdx = (index + galleryItems.length) % galleryItems.length;
-        const p = galleryItems[activeIdx].photo;
-        lbImg.src = p.url;
-        lbImg.alt = p.caption;
-        lbLocation.textContent = `${p.location} \u00b7 ${activeIdx + 1} / ${galleryItems.length}`;
-        lbCaption.textContent = p.caption;
-        lbCredit.textContent = `Photo: ${p.credit}`;
-      }
-
-      function openLightbox(index) {
-        renderLightbox(index);
-        lightbox.classList.remove('hidden');
-        requestAnimationFrame(() => lightbox.classList.remove('opacity-0'));
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeLightbox() {
-        lightbox.classList.add('opacity-0');
-        setTimeout(() => {
-          lightbox.classList.add('hidden');
-          document.body.style.overflow = '';
-        }, 250);
-      }
-
-      galleryItems.forEach((item, idx) => {
-        item.frame.addEventListener('click', () => openLightbox(idx));
-      });
-
-      lbClose.addEventListener('click', closeLightbox);
-      lbPrev.addEventListener('click', (e) => { e.stopPropagation(); renderLightbox(activeIdx - 1); });
-      lbNext.addEventListener('click', (e) => { e.stopPropagation(); renderLightbox(activeIdx + 1); });
-      lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
-
-      document.addEventListener('keydown', (e) => {
-        if (lightbox.classList.contains('hidden')) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowLeft') renderLightbox(activeIdx - 1);
-        if (e.key === 'ArrowRight') renderLightbox(activeIdx + 1);
-      });
-
-      // =====================================================================
-      // STATIC-FRIENDLY RSVP GENERATOR (GitHub Pages Ready)
-      // =====================================================================
-      const rsvpForm = document.getElementById('rsvp-form');
-      const rsvpOutput = document.getElementById('rsvp-output');
-      const rsvpPreview = document.getElementById('rsvp-preview');
-      const btnCopy = document.getElementById('btn-copy');
-      const btnEmail = document.getElementById('btn-email');
-
-      let rsvpText = '';
-
-      rsvpForm.addEventListener('submit', (e) => {
         e.preventDefault();
-        const name = document.getElementById('rsvp-name').value.trim();
-        const stages = document.getElementById('rsvp-stages').value;
-        const pace = document.getElementById('rsvp-pace').value;
-        const bike = document.getElementById('rsvp-bike').value;
-        const coffee = document.getElementById('rsvp-coffee').value.trim();
-
-        if (!name) return;
-
-        rsvpText = [
-          `Hey Simon! Count me in for Corsica at Fifty (May 23–29, 2027).`,
-          ``,
-          `Name: ${name}`,
-          `Plan: ${stages}`,
-          `Pace: ${pace}`,
-          `Bike: ${bike}`,
-          coffee ? `Espresso / Dietary: ${coffee}` : null
-        ].filter((line) => line !== null).join('\n');
-
-        rsvpPreview.textContent = rsvpText;
-        btnEmail.href = `mailto:?subject=${encodeURIComponent('Corsica at Fifty — May 2027 RSVP')}&body=${encodeURIComponent(rsvpText)}`;
-        rsvpOutput.classList.remove('hidden');
-        btnCopy.textContent = 'Copy RSVP for WhatsApp / Message';
-      });
-
-      btnCopy.addEventListener('click', () => {
-        if (!rsvpText) return;
-        const ta = document.createElement('textarea');
-        ta.value = rsvpText;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
         try {
-          document.execCommand('copy');
-          btnCopy.textContent = 'Copied to Clipboard!';
-          setTimeout(() => { btnCopy.textContent = 'Copy RSVP for WhatsApp / Message'; }, 2200);
-        } catch (err) {
-          btnCopy.textContent = 'Select & Copy Manually';
+          const res = await fetch('gpx/' + filename);
+          if (!res.ok) throw new Error('Static file unavailable');
+          const text = await res.text();
+          triggerBlobDownload(filename, text);
+        } catch (_) {
+          if (GPX_FALLBACK[filename]) triggerBlobDownload(filename, GPX_FALLBACK[filename]);
         }
-        document.body.removeChild(ta);
       });
-    })();
+    });
+
+    // Static RSVP Message Builder
+    function buildRsvpMessage() {
+      const name = (document.getElementById('rName').value || '').trim() || 'A friend';
+      const from = document.getElementById('rFrom').value;
+      const join = document.getElementById('rJoin').value;
+      const bike = document.getElementById('rBike').value;
+      const notes = (document.getElementById('rNotes').value || '').trim();
+      let msg = `Hi Simon! Count me in for Corsica at Fifty (May 23–29, 2027).\n\n`;
+      msg += `• Name: ${name}\n`;
+      msg += `• Flying from: ${from}\n`;
+      msg += `• Plan: ${join}\n`;
+      msg += `• Bike: ${bike}`;
+      if (notes) msg += `\n• Notes: ${notes}`;
+      return msg;
+    }
+
+    const preview = document.getElementById('rsvpPreview');
+    const btnCopy = document.getElementById('btnCopy');
+
+    btnCopy.addEventListener('click', async () => {
+      const msg = buildRsvpMessage();
+      preview.textContent = msg;
+      preview.classList.add('visible');
+      try {
+        await navigator.clipboard.writeText(msg);
+        btnCopy.textContent = 'Copied to Clipboard ✓';
+        setTimeout(() => { btnCopy.textContent = 'Copy RSVP Message'; }, 2600);
+      } catch (_) {
+        btnCopy.textContent = 'Message Ready Below';
+      }
+    });
+
+    document.getElementById('btnWhatsApp').addEventListener('click', () => {
+      const msg = buildRsvpMessage();
+      preview.textContent = msg;
+      preview.classList.add('visible');
+      window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+
+    document.getElementById('btnEmail').addEventListener('click', () => {
+      const msg = buildRsvpMessage();
+      preview.textContent = msg;
+      preview.classList.add('visible');
+      window.location.href = 'mailto:?subject=' + encodeURIComponent('Corsica at Fifty (May 2027) — RSVP') + '&body=' + encodeURIComponent(msg);
+    });
   </script>
 </body>
 </html>

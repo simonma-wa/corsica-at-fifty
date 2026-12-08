@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Corsica at Fifty — Stage 2: Zonza to Ghisoni (83 km | ~1,800 m)</name>
+    <desc>Pure tarmac mountain spine: D420 (Quenza, Aullene) -&gt; D69 (Col de la Vaccia 1,195m, Zicavo, Cozzano, Col de Verde 1,289m, Ghisoni). All climbs steady 5.5-6.5% avg.</desc>
+    <author>
+      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
+    </author>
+    <time>2026-12-08T17:11:06Z</time>
+  </metadata>
+  <wpt lat="41.750278" lon="9.171111">
+    <ele>762.0</ele>
+    <name>Zonza Start</name>
+    <desc>Stage 2 departure west on D420.</desc>
+    <sym>Flag, Green</sym>
+    <type>Start</type>
+  </wpt>
+  <wpt lat="41.766667" lon="9.139444">
+    <ele>800.0</ele>
+    <name>Quenza (D420)</name>
+    <desc>Granite village along D420.</desc>
+    <sym>Waypoint</sym>
+    <type>Village</type>
+  </wpt>
+  <wpt lat="41.773056" lon="9.081667">
+    <ele>850.0</ele>
+    <name>Aullene - Village Espresso</name>
+    <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.821944" lon="9.084444">
+    <ele>1195.0</ele>
+    <name>Col de la Vaccia (1195m)</name>
+    <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>
+    <sym>Summit</sym>
+    <type>Col</type>
+  </wpt>
+  <wpt lat="41.908056" lon="9.130833">
+    <ele>735.0</ele>
+    <name>Zicavo - Bakery &amp; Le Florida</name>
+    <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.935278" lon="9.155278">
+    <ele>700.0</ele>
+    <name>Cozzano - Coffee &amp; Water</name>
+    <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="42.028333" lon="9.194722">
+    <ele>1289.0</ele>
+    <name>Col de Verde (1289m)</name>
+    <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>
+    <sym>Summit</sym>
+    <type>Col</type>
+  </wpt>
+  <wpt lat="42.104167" lon="9.211667">
+    <ele>650.0</ele>
+    <name>Ghisoni Finish</name>
+    <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>
+    <sym>Flag, Red</sym>
+    <type>Finish</type>
+  </wpt>
+  <rte>
+    <name>C50 D2 Ghisoni</name>
+    <desc>Pure tarmac mountain spine: D420 (Quenza, Aullene) -&gt; D69 (Col de la Vaccia 1,195m, Zicavo, Cozzano, Col de Verde 1,289m, Ghisoni). All climbs steady 5.5-6.5% avg.</desc>
+    <type>Road Cycling</type>
+    <rtept lat="41.750278" lon="9.171111">
+      <ele>762.0</ele>
+      <name>Zonza Start</name>
+      <desc>Stage 2 departure west on D420.</desc>
+      <sym>Flag, Green</sym>
+    </rtept>
+    <rtept lat="41.766667" lon="9.139444">
+      <ele>800.0</ele>
+      <name>Quenza (D420)</name>
+      <desc>Granite village along D420.</desc>
+      <sym>Waypoint</sym>
+    </rtept>
+    <rtept lat="41.773056" lon="9.081667">
+      <ele>850.0</ele>
+      <name>Aullene - Village Espresso</name>
+      <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.821944" lon="9.084444">
+      <ele>1195.0</ele>
+      <name>Col de la Vaccia (1195m)</name>
+      <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>
+      <sym>Summit</sym>
+    </rtept>
+    <rtept lat="41.908056" lon="9.130833">
+      <ele>735.0</ele>
+      <name>Zicavo - Bakery &amp; Le Florida</name>
+      <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.935278" lon="9.155278">
+      <ele>700.0</ele>
+      <name>Cozzano - Coffee &amp; Water</name>
+      <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="42.028333" lon="9.194722">
+      <ele>1289.0</ele>
+      <name>Col de Verde (1289m)</name>
+      <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>
+      <sym>Summit</sym>
+    </rtept>
+    <rtept lat="42.104167" lon="9.211667">
+      <ele>650.0</ele>
+      <name>Ghisoni Finish</name>
+      <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>
+      <sym>Flag, Red</sym>
+    </rtept>
+  </rte>
+</gpx>

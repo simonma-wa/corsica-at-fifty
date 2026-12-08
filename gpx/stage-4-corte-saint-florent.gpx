@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Corsica at Fifty — Stage 4: Corte to Saint-Florent (~78 km | ~1,100 m)</name>
+    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>
+    <author>
+      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
+    </author>
+    <time>2026-12-08T17:11:06Z</time>
+  </metadata>
+  <wpt lat="42.306389" lon="9.151389">
+    <ele>486.0</ele>
+    <name>Corte Start</name>
+    <desc>Stage 4 departure north toward Ponte-Leccia.</desc>
+    <sym>Flag, Green</sym>
+    <type>Start</type>
+  </wpt>
+  <wpt lat="42.465278" lon="9.203889">
+    <ele>195.0</ele>
+    <name>Ponte-Leccia - Valley Bakery</name>
+    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="42.547500" lon="9.186389">
+    <ele>450.0</ele>
+    <name>Pietralba - Les Portes de la Balagne</name>
+    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="42.659444" lon="9.058056">
+    <ele>35.0</ele>
+    <name>Ostriconi Junction (T30 to D81 Lock)</name>
+    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>
+    <sym>Waypoint</sym>
+    <type>Road Lock</type>
+  </wpt>
+  <wpt lat="42.666139" lon="9.141583">
+    <ele>311.0</ele>
+    <name>Bocca di Vezzu (311m)</name>
+    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>
+    <sym>Summit</sym>
+    <type>Col</type>
+  </wpt>
+  <wpt lat="42.664167" lon="9.229167">
+    <ele>265.0</ele>
+    <name>Casta (D81)</name>
+    <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>
+    <sym>Waypoint</sym>
+    <type>Village</type>
+  </wpt>
+  <wpt lat="42.681667" lon="9.303056">
+    <ele>10.0</ele>
+    <name>Saint-Florent Finish</name>
+    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>
+    <sym>Flag, Red</sym>
+    <type>Finish</type>
+  </wpt>
+  <rte>
+    <name>C50 D4 StFlort</name>
+    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>
+    <type>Road Cycling</type>
+    <rtept lat="42.306389" lon="9.151389">
+      <ele>486.0</ele>
+      <name>Corte Start</name>
+      <desc>Stage 4 departure north toward Ponte-Leccia.</desc>
+      <sym>Flag, Green</sym>
+    </rtept>
+    <rtept lat="42.465278" lon="9.203889">
+      <ele>195.0</ele>
+      <name>Ponte-Leccia - Valley Bakery</name>
+      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="42.547500" lon="9.186389">
+      <ele>450.0</ele>
+      <name>Pietralba - Les Portes de la Balagne</name>
+      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="42.659444" lon="9.058056">
+      <ele>35.0</ele>
+      <name>Ostriconi Junction (T30 to D81 Lock)</name>
+      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>
+      <sym>Waypoint</sym>
+    </rtept>
+    <rtept lat="42.666139" lon="9.141583">
+      <ele>311.0</ele>
+      <name>Bocca di Vezzu (311m)</name>
+      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>
+      <sym>Summit</sym>
+    </rtept>
+    <rtept lat="42.664167" lon="9.229167">
+      <ele>265.0</ele>
+      <name>Casta (D81)</name>
+      <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>
+      <sym>Waypoint</sym>
+    </rtept>
+    <rtept lat="42.681667" lon="9.303056">
+      <ele>10.0</ele>
+      <name>Saint-Florent Finish</name>
+      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>
+      <sym>Flag, Red</sym>
+    </rtept>
+  </rte>
+</gpx>
