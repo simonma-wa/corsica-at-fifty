@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
-    <name>Corsica at Fifty — Stage 3: Ghisoni to Corte (40–57 km | ~1,050 m)</name>
-    <desc>Built-in recovery &amp; social stage: D69 over Col de Sorba (1,311m, max 6.9%) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional Scala di Santa Regina granite gorge spin included as POIs.</desc>
+    <name>Corsica at Fifty — Stage 3: Ghisoni to Corte (~40 km | ~1,050 m; ~78 km w/ Gorge)</name>
+    <desc>Pure tarmac mountain col &amp; lunar gorge: D69 over Col de Sorba (1,311m, 6.35% avg, 6.9% max) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional unladen afternoon spin into Scala di Santa Regina (D18/D84, 3-5% avg, total ~1,450m).</desc>
     <author>
       <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
     </author>
-    <time>2026-12-08T17:11:06Z</time>
+    <time>2026-12-08T19:04:45Z</time>
   </metadata>
   <wpt lat="42.104167" lon="9.211667">
     <ele>650.0</ele>
@@ -18,14 +18,14 @@
   <wpt lat="42.144167" lon="9.190278">
     <ele>1311.0</ele>
     <name>Col de Sorba (1311m)</name>
-    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>
+    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins on the kinder south side.</desc>
     <sym>Summit</sym>
     <type>Col</type>
   </wpt>
   <wpt lat="42.171944" lon="9.170278">
     <ele>760.0</ele>
     <name>Vivario - Mountain Cafe</name>
-    <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>
+    <desc>Coffee #1 (~19 km): Mountain café right at the foot of the Col de Sorba descent.</desc>
     <sym>Cafe</sym>
     <type>Coffee Stop</type>
   </wpt>
@@ -39,27 +39,27 @@
   <wpt lat="42.306389" lon="9.151389">
     <ele>486.0</ele>
     <name>Corte - Place Paoli Finish</name>
-    <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>
+    <desc>Stage 3 finish beneath the Citadel. Specialty Corsican espresso at Les Contes Infuses on Place Paoli.</desc>
     <sym>Flag, Red</sym>
     <type>Finish</type>
   </wpt>
   <wpt lat="42.373333" lon="9.144722">
     <ele>340.0</ele>
     <name>Ponte Castirla (D18/D84 Gorge Entry)</name>
-    <desc>Junction north of Corte entering the Scala di Santa Regina gorge on D84.</desc>
+    <desc>Junction north of Corte entering the Scala di Santa Regina granite gorge on D84.</desc>
     <sym>Waypoint</sym>
     <type>Optional Extension</type>
   </wpt>
   <wpt lat="42.343610" lon="9.047220">
     <ele>673.0</ele>
     <name>Scala di Santa Regina Turnaround</name>
-    <desc>Barrage de Corscia / upper Scala di Santa Regina (optional unladen +45-50 km RT spin from Corte, 3-5% avg).</desc>
+    <desc>Optional unladen afternoon spin from Corte (~38 km RT, +400m, 3-5% steady grade; keeps full day &lt;= 1,450m).</desc>
     <sym>Scenic Area</sym>
     <type>Optional Extension</type>
   </wpt>
   <rte>
     <name>C50 D3 Corte</name>
-    <desc>Built-in recovery &amp; social stage: D69 over Col de Sorba (1,311m, max 6.9%) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional Scala di Santa Regina granite gorge spin included as POIs.</desc>
+    <desc>Pure tarmac mountain col &amp; lunar gorge: D69 over Col de Sorba (1,311m, 6.35% avg, 6.9% max) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional unladen afternoon spin into Scala di Santa Regina (D18/D84, 3-5% avg, total ~1,450m).</desc>
     <type>Road Cycling</type>
     <rtept lat="42.104167" lon="9.211667">
       <ele>650.0</ele>
@@ -70,13 +70,13 @@
     <rtept lat="42.144167" lon="9.190278">
       <ele>1311.0</ele>
       <name>Col de Sorba (1311m)</name>
-      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>
+      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins on the kinder south side.</desc>
       <sym>Summit</sym>
     </rtept>
     <rtept lat="42.171944" lon="9.170278">
       <ele>760.0</ele>
       <name>Vivario - Mountain Cafe</name>
-      <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>
+      <desc>Coffee #1 (~19 km): Mountain café right at the foot of the Col de Sorba descent.</desc>
       <sym>Cafe</sym>
     </rtept>
     <rtept lat="42.217500" lon="9.173333">
@@ -88,7 +88,7 @@
     <rtept lat="42.306389" lon="9.151389">
       <ele>486.0</ele>
       <name>Corte - Place Paoli Finish</name>
-      <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>
+      <desc>Stage 3 finish beneath the Citadel. Specialty Corsican espresso at Les Contes Infuses on Place Paoli.</desc>
       <sym>Flag, Red</sym>
     </rtept>
   </rte>

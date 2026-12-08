@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Corsica at Fifty — Stage 1: Bonifacio to Solenzara (~85–92 km | ~800–1,000 m)</name>
+    <desc>Pure tarmac turquoise bays route: Bonifacio -&gt; Santa Giulia &amp; Palombaggia coastal loop (D258) -&gt; Porto-Vecchio -&gt; Pinarello Bay (D468) -&gt; Sainte-Lucie-de-Porto-Vecchio -&gt; Solenzara. Rolling bays (max ~6-7%).</desc>
+    <author>
+      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
+    </author>
+    <time>2026-12-08T19:04:45Z</time>
+  </metadata>
+  <wpt lat="41.386944" lon="9.156944">
+    <ele>20.0</ele>
+    <name>Bonifacio Start</name>
+    <desc>Stage 1 rollout from Bonifacio harbor north toward Santa Giulia and Palombaggia.</desc>
+    <sym>Flag, Green</sym>
+    <type>Start</type>
+  </wpt>
+  <wpt lat="41.527590" lon="9.274490">
+    <ele>15.0</ele>
+    <name>Santa Giulia Bay (D258)</name>
+    <desc>Turquoise lagoon detour off the T10 onto quiet paved coastal tarmac.</desc>
+    <sym>Scenic Area</sym>
+    <type>Scenic Bay</type>
+  </wpt>
+  <wpt lat="41.550750" lon="9.317470">
+    <ele>25.0</ele>
+    <name>Palombaggia Bay (D258)</name>
+    <desc>Umbrella pines and red-granite headlands along Corsica's iconic southeastern cove.</desc>
+    <sym>Scenic Area</sym>
+    <type>Scenic Bay</type>
+  </wpt>
+  <wpt lat="41.591667" lon="9.280278">
+    <ele>45.0</ele>
+    <name>Porto-Vecchio - Old Town Cafes</name>
+    <desc>Coffee #1 (~35 km): Hilltop old-town square cafés and boulangeries overlooking the gulf.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.684327" lon="9.372970">
+    <ele>10.0</ele>
+    <name>Pinarello Bay (D468 Loop)</name>
+    <desc>Scenic bay detour off T10 with quiet waterfront espresso overlooking Pinarello island.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.698889" lon="9.349444">
+    <ele>40.0</ele>
+    <name>Sainte-Lucie - U Furnili Bakery</name>
+    <desc>Coffee #2 (~68 km): U Furnili Di U Palazzu for organic sourdough croissants and pastries.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="41.857820" lon="9.404030">
+    <ele>10.0</ele>
+    <name>Solenzara Harbor Finish</name>
+    <desc>Stage 1 finish at Solenzara's Côte des Nacres marina.</desc>
+    <sym>Flag, Red</sym>
+    <type>Finish</type>
+  </wpt>
+  <wpt lat="41.370000" lon="9.181667">
+    <ele>95.0</ele>
+    <name>Cap Pertusato Viewpoint (Opt +10km RT)</name>
+    <desc>Optional morning out-and-back from Bonifacio for panoramic cliff views back toward the citadel.</desc>
+    <sym>Scenic Area</sym>
+    <type>Optional Extension</type>
+  </wpt>
+  <rte>
+    <name>C50 D1 Solenza</name>
+    <desc>Pure tarmac turquoise bays route: Bonifacio -&gt; Santa Giulia &amp; Palombaggia coastal loop (D258) -&gt; Porto-Vecchio -&gt; Pinarello Bay (D468) -&gt; Sainte-Lucie-de-Porto-Vecchio -&gt; Solenzara. Rolling bays (max ~6-7%).</desc>
+    <type>Road Cycling</type>
+    <rtept lat="41.386944" lon="9.156944">
+      <ele>20.0</ele>
+      <name>Bonifacio Start</name>
+      <desc>Stage 1 rollout from Bonifacio harbor north toward Santa Giulia and Palombaggia.</desc>
+      <sym>Flag, Green</sym>
+    </rtept>
+    <rtept lat="41.527590" lon="9.274490">
+      <ele>15.0</ele>
+      <name>Santa Giulia Bay (D258)</name>
+      <desc>Turquoise lagoon detour off the T10 onto quiet paved coastal tarmac.</desc>
+      <sym>Scenic Area</sym>
+    </rtept>
+    <rtept lat="41.550750" lon="9.317470">
+      <ele>25.0</ele>
+      <name>Palombaggia Bay (D258)</name>
+      <desc>Umbrella pines and red-granite headlands along Corsica's iconic southeastern cove.</desc>
+      <sym>Scenic Area</sym>
+    </rtept>
+    <rtept lat="41.591667" lon="9.280278">
+      <ele>45.0</ele>
+      <name>Porto-Vecchio - Old Town Cafes</name>
+      <desc>Coffee #1 (~35 km): Hilltop old-town square cafés and boulangeries overlooking the gulf.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.684327" lon="9.372970">
+      <ele>10.0</ele>
+      <name>Pinarello Bay (D468 Loop)</name>
+      <desc>Scenic bay detour off T10 with quiet waterfront espresso overlooking Pinarello island.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.698889" lon="9.349444">
+      <ele>40.0</ele>
+      <name>Sainte-Lucie - U Furnili Bakery</name>
+      <desc>Coffee #2 (~68 km): U Furnili Di U Palazzu for organic sourdough croissants and pastries.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="41.857820" lon="9.404030">
+      <ele>10.0</ele>
+      <name>Solenzara Harbor Finish</name>
+      <desc>Stage 1 finish at Solenzara's Côte des Nacres marina.</desc>
+      <sym>Flag, Red</sym>
+    </rtept>
+  </rte>
+</gpx>

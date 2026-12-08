@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+  <metadata>
+    <name>Corsica at Fifty — Stage 2: Solenzara to Ghisoni (~58 km | ~900–1,050 m)</name>
+    <desc>Pure tarmac twin-canyon stage: Solenzara -&gt; Ghisonaccia (T10) -&gt; D344 through Defile de l'Inzecca -&gt; Emerald Lake Sampolo -&gt; Defile des Strette -&gt; Ghisoni. Steady ~3.3% canyon climb (max ~6%).</desc>
+    <author>
+      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
+    </author>
+    <time>2026-12-08T19:04:45Z</time>
+  </metadata>
+  <wpt lat="41.857820" lon="9.404030">
+    <ele>10.0</ele>
+    <name>Solenzara Start</name>
+    <desc>Stage 2 departure north from Solenzara harbor on flat coastal warm-up toward Ghisonaccia.</desc>
+    <sym>Flag, Green</sym>
+    <type>Start</type>
+  </wpt>
+  <wpt lat="42.017500" lon="9.405556">
+    <ele>16.0</ele>
+    <name>Ghisonaccia - L'Avenue Bakery</name>
+    <desc>Coffee #1 (~22 km): Organic coffee and pastries at L'Avenue (Route de Ghisoni) or Caffe di a Funtana before turning onto D344.</desc>
+    <sym>Cafe</sym>
+    <type>Coffee Stop</type>
+  </wpt>
+  <wpt lat="42.096883" lon="9.290650">
+    <ele>260.0</ele>
+    <name>Defile de l'Inzecca (D344 Gorge)</name>
+    <desc>Natura 2000 granite river canyon along the Fiumorbo with rock tunnels and steady ~3.3% climbing.</desc>
+    <sym>Scenic Area</sym>
+    <type>Canyon</type>
+  </wpt>
+  <wpt lat="42.095833" lon="9.278611">
+    <ele>378.0</ele>
+    <name>Lac de Sampolo (378m)</name>
+    <desc>Emerald reservoir linking the Inzecca and Strette gorges along the north shore D344.</desc>
+    <sym>Scenic Area</sym>
+    <type>Scenic Lake</type>
+  </wpt>
+  <wpt lat="42.100500" lon="9.242000">
+    <ele>510.0</ele>
+    <name>Defile des Strette (D344)</name>
+    <desc>Second dramatic narrow canyon corridor climbing gently toward Ghisoni.</desc>
+    <sym>Scenic Area</sym>
+    <type>Canyon</type>
+  </wpt>
+  <wpt lat="42.104167" lon="9.211667">
+    <ele>650.0</ele>
+    <name>Ghisoni - Le Relais Finish</name>
+    <desc>Stage 2 finish (~58 km) beneath the Kyrie Eleison granite spires; coffee and crepes at Le Relais de Ghisoni.</desc>
+    <sym>Flag, Red</sym>
+    <type>Finish</type>
+  </wpt>
+  <rte>
+    <name>C50 D2 Ghisoni</name>
+    <desc>Pure tarmac twin-canyon stage: Solenzara -&gt; Ghisonaccia (T10) -&gt; D344 through Defile de l'Inzecca -&gt; Emerald Lake Sampolo -&gt; Defile des Strette -&gt; Ghisoni. Steady ~3.3% canyon climb (max ~6%).</desc>
+    <type>Road Cycling</type>
+    <rtept lat="41.857820" lon="9.404030">
+      <ele>10.0</ele>
+      <name>Solenzara Start</name>
+      <desc>Stage 2 departure north from Solenzara harbor on flat coastal warm-up toward Ghisonaccia.</desc>
+      <sym>Flag, Green</sym>
+    </rtept>
+    <rtept lat="42.017500" lon="9.405556">
+      <ele>16.0</ele>
+      <name>Ghisonaccia - L'Avenue Bakery</name>
+      <desc>Coffee #1 (~22 km): Organic coffee and pastries at L'Avenue (Route de Ghisoni) or Caffe di a Funtana before turning onto D344.</desc>
+      <sym>Cafe</sym>
+    </rtept>
+    <rtept lat="42.096883" lon="9.290650">
+      <ele>260.0</ele>
+      <name>Defile de l'Inzecca (D344 Gorge)</name>
+      <desc>Natura 2000 granite river canyon along the Fiumorbo with rock tunnels and steady ~3.3% climbing.</desc>
+      <sym>Scenic Area</sym>
+    </rtept>
+    <rtept lat="42.095833" lon="9.278611">
+      <ele>378.0</ele>
+      <name>Lac de Sampolo (378m)</name>
+      <desc>Emerald reservoir linking the Inzecca and Strette gorges along the north shore D344.</desc>
+      <sym>Scenic Area</sym>
+    </rtept>
+    <rtept lat="42.100500" lon="9.242000">
+      <ele>510.0</ele>
+      <name>Defile des Strette (D344)</name>
+      <desc>Second dramatic narrow canyon corridor climbing gently toward Ghisoni.</desc>
+      <sym>Scenic Area</sym>
+    </rtept>
+    <rtept lat="42.104167" lon="9.211667">
+      <ele>650.0</ele>
+      <name>Ghisoni - Le Relais Finish</name>
+      <desc>Stage 2 finish (~58 km) beneath the Kyrie Eleison granite spires; coffee and crepes at Le Relais de Ghisoni.</desc>
+      <sym>Flag, Red</sym>
+    </rtept>
+  </rte>
+</gpx>

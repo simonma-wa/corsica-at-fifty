@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<gpx xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.1" creator="Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
     <name>Corsica at Fifty — Stage 5: Saint-Florent to Bastia (~76 km | ~1,250 m)</name>
     <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>
     <author>
       <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>
     </author>
-    <time>2026-12-08T17:11:06Z</time>
+    <time>2026-12-08T19:04:45Z</time>
   </metadata>
   <wpt lat="42.681667" lon="9.303056">
     <ele>10.0</ele>
@@ -25,7 +25,7 @@
   <wpt lat="42.732778" lon="9.366111">
     <ele>200.0</ele>
     <name>Farinole (D80)</name>
-    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>
+    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent (all under 8%).</desc>
     <sym>Waypoint</sym>
     <type>Village</type>
   </wpt>
@@ -53,7 +53,7 @@
   <wpt lat="42.698333" lon="9.362222">
     <ele>100.0</ele>
     <name>Patrimonio - Wine Village Espresso</name>
-    <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>
+    <desc>Coffee #2 (~52 km): Espresso among the hillside vineyards before climbing Col de Teghime on D81.</desc>
     <sym>Cafe</sym>
     <type>Coffee Stop</type>
   </wpt>
@@ -74,7 +74,7 @@
   <wpt lat="42.700833" lon="9.450278">
     <ele>15.0</ele>
     <name>Bastia - Vieux-Port Finish</name>
-    <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>
+    <desc>Corsica at Fifty grand finish &amp; 50th birthday dinner at Bastia Old Port.</desc>
     <sym>Flag, Red</sym>
     <type>Finish</type>
   </wpt>
@@ -104,7 +104,7 @@
     <rtept lat="42.732778" lon="9.366111">
       <ele>200.0</ele>
       <name>Farinole (D80)</name>
-      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>
+      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent (all under 8%).</desc>
       <sym>Waypoint</sym>
     </rtept>
     <rtept lat="42.785278" lon="9.345000">
@@ -128,7 +128,7 @@
     <rtept lat="42.698333" lon="9.362222">
       <ele>100.0</ele>
       <name>Patrimonio - Wine Village Espresso</name>
-      <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>
+      <desc>Coffee #2 (~52 km): Espresso among the hillside vineyards before climbing Col de Teghime on D81.</desc>
       <sym>Cafe</sym>
     </rtept>
     <rtept lat="42.684722" lon="9.373611">
@@ -146,7 +146,7 @@
     <rtept lat="42.700833" lon="9.450278">
       <ele>15.0</ele>
       <name>Bastia - Vieux-Port Finish</name>
-      <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>
+      <desc>Corsica at Fifty grand finish &amp; 50th birthday dinner at Bastia Old Port.</desc>
       <sym>Flag, Red</sym>
     </rtept>
   </rte>

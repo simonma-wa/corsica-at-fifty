@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Corsica at Fifty — May 23–29, 2027</title>
-  <meta name="description" content="Five days cycling South to North across Corsica for Simon's 50th birthday. Pure road-bike tarmac, under 100 km a day, climbs capped at 6–8%, and village coffee & croissant stops." />
+  <meta name="description" content="Five days cycling South to North across Corsica for Simon's 50th birthday. Pure road-bike tarmac, max 100 km/day, max 1,500 m climbing/day, max 6–7% climbs, and village coffee & croissant stops." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -101,7 +101,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(20,16,13,0.28) 0%, rgba(20,16,13,0.12) 42%, rgba(20,16,13,0.72) 100%);
+      background: linear-gradient(180deg, rgba(20,16,13,0.28) 0%, rgba(20,16,13,0.12) 42%, rgba(20,16,13,0.74) 100%);
       pointer-events: none;
     }
     .hero-content {
@@ -132,15 +132,15 @@
     .hero-sub {
       font-size: 1.05rem;
       font-weight: 300;
-      max-width: 560px;
+      max-width: 590px;
       opacity: 0.92;
       margin-bottom: 2rem;
     }
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 1.6rem 2.6rem;
-      font-size: 0.8rem;
+      gap: 1.4rem 2.4rem;
+      font-size: 0.78rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       border-top: 1px solid rgba(255,255,255,0.26);
@@ -156,9 +156,6 @@
     }
     .section {
       padding: 6.5rem 0;
-    }
-    .section-tight {
-      padding: 4.5rem 0;
     }
     .kicker {
       font-size: 0.72rem;
@@ -210,7 +207,7 @@
       border: 1px solid var(--border);
     }
     .fact-row {
-      padding: 0.95rem 0;
+      padding: 0.9rem 0;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -252,7 +249,7 @@
       right: 0;
       bottom: 0;
       padding: 2.2rem 1.25rem 0.95rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(20,16,13,0.72) 100%);
+      background: linear-gradient(180deg, transparent 0%, rgba(20,16,13,0.74) 100%);
       color: #fff;
       font-size: 0.8rem;
       letter-spacing: 0.03em;
@@ -280,12 +277,12 @@
       gap: 1.5rem 2.5rem;
       margin-bottom: 2.4rem;
     }
-    .chapter-head-left { max-width: 680px; }
+    .chapter-head-left { max-width: 740px; }
     .day-meta-line {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.65rem 1.25rem;
+      gap: 0.65rem 1.2rem;
       font-size: 0.82rem;
       color: var(--muted);
       letter-spacing: 0.04em;
@@ -360,14 +357,21 @@
       gap: 1rem;
       margin-top: 1rem;
     }
-    .layout-strip-3 figure { height: 240px; }
+    .layout-strip-3 figure { height: 245px; }
 
-    .layout-2 {
+    .layout-2-top {
       display: grid;
-      grid-template-columns: 1fr 1.35fr 1fr;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .layout-2-top figure { height: 375px; }
+    .layout-2-bot {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
       gap: 1rem;
     }
-    .layout-2 figure { height: 390px; }
+    .layout-2-bot figure { height: 260px; }
 
     .layout-3-top {
       display: grid;
@@ -784,10 +788,10 @@
       .gpx-grid { grid-template-columns: 1fr 1fr; }
       .layout-1 { grid-template-columns: 1fr; grid-template-rows: auto; }
       .layout-1 figure, .layout-1 .span-tall { grid-row: auto; height: 280px; }
-      .layout-2, .layout-3-top, .layout-3-bot, .layout-4, .layout-4-sub, .layout-5-grid, .layout-5-duo, .layout-strip-3 {
+      .layout-2-top, .layout-2-bot, .layout-3-top, .layout-3-bot, .layout-4, .layout-4-sub, .layout-5-grid, .layout-5-duo, .layout-strip-3 {
         grid-template-columns: 1fr;
       }
-      .layout-2 figure, .layout-3-top figure, .layout-3-bot figure, .layout-4 figure, .layout-4-sub figure, .layout-5-hero, .layout-5-grid figure, .layout-5-duo figure, .layout-strip-3 figure {
+      .layout-2-top figure, .layout-2-bot figure, .layout-3-top figure, .layout-3-bot figure, .layout-4 figure, .layout-4-sub figure, .layout-5-hero, .layout-5-grid figure, .layout-5-duo figure, .layout-strip-3 figure {
         height: 270px;
       }
     }
@@ -820,13 +824,13 @@
     <div class="hero-content">
       <p class="eyebrow">Simon’s 50th Birthday Ride · South to North</p>
       <h1>Corsica <em>at Fifty</em></h1>
-      <p class="hero-sub">Five unhurried days of pure road-bike tarmac from Bonifacio’s white cliffs to Bastia’s Old Port — rhythmic mountain cols, cliffside coastal roads, and warm croissants in stone French villages every morning.</p>
+      <p class="hero-sub">Five unhurried days of pure road-bike tarmac from Bonifacio’s white cliffs to Bastia’s Old Port — turquoise coves, three dramatic granite canyons, silky mountain switchbacks, and warm croissants in stone French villages every morning.</p>
       <div class="hero-meta">
         <span>May 23 – 29, 2027</span>
         <span>Bonifacio → Bastia</span>
         <span>Max 100 km / Day</span>
-        <span>Climbs Capped 6–8%</span>
-        <span>21–23°C Spring Sun</span>
+        <span>Max 1,500 m / Day</span>
+        <span>Climbs ≤ 7% Max</span>
       </div>
     </div>
   </header>
@@ -837,10 +841,10 @@
       <div class="intro-grid">
         <div class="intro-body">
           <p class="kicker">The Invitation</p>
-          <h2>Five days, two seas, and a bakery in every valley.</h2>
-          <p class="lead">Turning fifty deserves better than a single evening around a dinner table. I want to spend a week in late May riding the spine of Corsica with good friends — fast enough to feel earned, civilised enough to linger over espresso.</p>
-          <p>We start on Sunday evening above Bonifacio’s white limestone cliffs and finish six nights later over a long birthday dinner at Bastia’s Old Port. Every stage is intentionally capped under 100 km on 100% pure road-bike tarmac, with every mountain pass audited so we ride smooth 4–6.5% climbs rather than brutal Alpine walls.</p>
-          <p>A shared luggage van carries bags and bike boxes from hotel to hotel, leaving us light on the climbs and free to add optional afternoon spins to Col de Bavella, the Scala di Santa Regina gorge, or pastel Erbalunga whenever the legs want more.</p>
+          <h2>Five landscapes, three canyons, and a bakery in every valley.</h2>
+          <p class="lead">Turning fifty deserves better than a single evening around a dinner table. I want to spend a week in late May riding the length of Corsica with good friends — scenic enough to stop for photos, civilised enough to linger over espresso.</p>
+          <p>We start on Sunday evening above Bonifacio’s white limestone cliffs and finish six nights later over a long birthday dinner at Bastia’s Old Port. Every stage is intentionally crafted for pure road bikes: strictly under 100 km, capped well below 1,500 m of climbing, and gradient-audited so we ride smooth 3–6.5% climbs rather than punishing walls.</p>
+          <p>A shared luggage van carries bags and bike boxes from hotel to hotel, leaving us light on the climbs and free to add optional afternoon spins into the lunar Scala di Santa Regina gorge or along the harbor to pastel Erbalunga whenever the legs want more.</p>
           <p class="signature">— Simon</p>
         </div>
 
@@ -855,15 +859,15 @@
           </div>
           <div class="fact-row">
             <span class="fact-label">Distance</span>
-            <span class="fact-val">~350 km base (~435 km w/ bonuses)</span>
+            <span class="fact-val">~345 km base (~405 km w/ bonuses)</span>
           </div>
           <div class="fact-row">
             <span class="fact-label">Daily Cap</span>
-            <span class="fact-val">40–83 km/day (strictly ≤ 100 km)</span>
+            <span class="fact-val">40–92 km · Max 1,450 m climbing</span>
           </div>
           <div class="fact-row">
             <span class="fact-label">Surface &amp; Grade</span>
-            <span class="fact-val">100% paved tarmac · 6–8% max</span>
+            <span class="fact-val">100% paved tarmac · 6–7% max</span>
           </div>
           <div class="fact-row">
             <span class="fact-label">Village Stops</span>
@@ -884,39 +888,39 @@
       <div class="chapter-head">
         <div class="chapter-head-left">
           <p class="kicker">Day One · Monday, May 24</p>
-          <h2>White Cliffs to the Alta Rocca Spires</h2>
+          <h2>White Cliffs &amp; Turquoise Coves</h2>
           <div class="day-meta-line">
-            <span>Bonifacio → Zonza</span>
+            <span>Bonifacio → Solenzara</span>
             <span class="dot">·</span>
-            <span>71 km / ~1,600 m (89 km w/ Bavella)</span>
+            <span>~85–92 km / ~800–1,000 m</span>
             <span class="dot">·</span>
-            <span>T10 → D59 → D268</span>
+            <span>D258 Bays → Porto-Vecchio → D468 Pinarello</span>
             <span class="dot">·</span>
-            <a class="inline-gpx-link" data-gpx="stage-1-bonifacio-zonza.gpx" href="gpx/stage-1-bonifacio-zonza.gpx">↓ Stage 1 GPX</a>
+            <a class="inline-gpx-link" data-gpx="stage-1-bonifacio-solenzara.gpx" href="gpx/stage-1-bonifacio-solenzara.gpx">↓ Stage 1 GPX</a>
           </div>
         </div>
       </div>
 
       <div class="chapter-narrative">
-        <p>We roll away from Bonifacio’s stratified limestone cliffs as the morning light hits the strait, trading sea air for fragrant maquis shrubland on the quiet D59. Col de Bacinu rises at an easy, conversational 4.9% average (keeping us cleanly off the steep 11% ramps of Col de l’Ospédale) before winding past granite Carbini into Zonza. Drop bags at the hotel and, for anyone still smiling, spin up an unladen 18 km round trip to Col de Bavella — 5.2% average, never over 7%, straight toward Corsica’s jagged granite pinnacles.</p>
+        <p>We roll away from Bonifacio’s stratified white limestone cliffs as the morning light hits the strait (with an optional 10 km warm-up to Cap Pertusato), then duck off the main road onto quiet coastal tarmac threading past the turquoise lagoons of Santa Giulia and umbrella-pine-framed Palombaggia. After a relaxed café stop in hilltop Porto-Vecchio, we swing out around the Pinarello bay loop before cruising north along the Côte des Nacres into Solenzara’s marina — easy, rolling ~6% coastal hills to wake up the legs.</p>
         <div class="cafe-card">
           <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
           <ul class="cafe-list">
-            <li><strong>Sotta (~18 km):</strong> Warm-up pastries at <em>Boulangerie Artisanale de Sotta</em> (open from 6:00 AM) before the opening climb.</li>
-            <li><strong>Levie (~56 km):</strong> Granite-square café terraces and <em>La Boulangerie</em> for fresh croissants and lemon-brocciu tarts.</li>
+            <li><strong>Porto-Vecchio (~35 km):</strong> Hilltop old-town square cafés and bakeries overlooking the gulf.</li>
+            <li><strong>Pinarello &amp; Sainte-Lucie (~68 km):</strong> Waterfront coffee at Pinarello bay plus organic sourdough croissants at <em>U Furnili Di U Palazzu</em>.</li>
           </ul>
         </div>
       </div>
 
       <div class="layout-1">
         <figure class="photo span-tall" data-photo="bonifacio_cliffs"><img alt="" /><figcaption><span class="loc">Falaises de Bonifacio</span><span>Start · 0 km</span></figcaption></figure>
-        <figure class="photo" data-photo="bavella_1"><img alt="" /><figcaption><span class="loc">Col de Bavella</span><span>Optional · 1,218 m</span></figcaption></figure>
-        <figure class="photo" data-photo="levie"><img alt="" /><figcaption><span class="loc">Levie · Alta Rocca</span><span>Coffee #2 · 56 km</span></figcaption></figure>
+        <figure class="photo" data-photo="palombaggia_aerial"><img alt="" /><figcaption><span class="loc">Palombaggia Bay · D258</span><span>Turquoise Loop</span></figcaption></figure>
+        <figure class="photo" data-photo="santa_giulia"><img alt="" /><figcaption><span class="loc">Santa Giulia Lagoon</span><span>Morning Coast</span></figcaption></figure>
       </div>
       <div class="layout-strip-3">
-        <figure class="photo" data-photo="bonifacio_port"><img alt="" /><figcaption><span class="loc">Bonifacio Harbor</span><span>Night 0 Welcome</span></figcaption></figure>
-        <figure class="photo" data-photo="zonza"><img alt="" /><figcaption><span class="loc">Zonza Village</span><span>Finish · 71 km</span></figcaption></figure>
-        <figure class="photo" data-photo="bavella_pano"><img alt="" /><figcaption><span class="loc">Aiguilles de Bavella</span><span>D268 Panorama</span></figcaption></figure>
+        <figure class="photo" data-photo="porto_vecchio"><img alt="" /><figcaption><span class="loc">Porto-Vecchio</span><span>Coffee #1 · 35 km</span></figcaption></figure>
+        <figure class="photo" data-photo="pinarello"><img alt="" /><figcaption><span class="loc">Pinarello Bay · D468</span><span>Coffee #2 · 68 km</span></figcaption></figure>
+        <figure class="photo" data-photo="canella_solenzara"><img alt="" /><figcaption><span class="loc">Côte des Nacres</span><span>Into Solenzara</span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -927,35 +931,38 @@
       <div class="chapter-head">
         <div class="chapter-head-left">
           <p class="kicker">Day Two · Tuesday, May 25</p>
-          <h2>The Quiet Mountain Spine</h2>
+          <h2>Twin Granite Canyons &amp; Emerald Lake</h2>
           <div class="day-meta-line">
-            <span>Zonza → Ghisoni</span>
+            <span>Solenzara → Ghisoni</span>
             <span class="dot">·</span>
-            <span>83 km / ~1,800 m</span>
+            <span>~58 km / ~900–1,050 m</span>
             <span class="dot">·</span>
-            <span>D420 → D69</span>
+            <span>T10 → D344 Inzecca &amp; Strette Gorges</span>
             <span class="dot">·</span>
-            <a class="inline-gpx-link" data-gpx="stage-2-zonza-ghisoni.gpx" href="gpx/stage-2-zonza-ghisoni.gpx">↓ Stage 2 GPX</a>
+            <a class="inline-gpx-link" data-gpx="stage-2-solenzara-ghisoni.gpx" href="gpx/stage-2-solenzara-ghisoni.gpx">↓ Stage 2 GPX</a>
           </div>
         </div>
       </div>
 
       <div class="chapter-narrative">
-        <p>Our Queen Stage threads deep through the forested interior along the D69 with virtually zero traffic. Both major passes — Col de la Vaccia (1,195 m, ~6.3% avg) and Col de Verde (1,289 m, 5.7% avg, 6.0% core max through the Marmanu beech forest) — reward steady cadence and conversation rather than grinding out of the saddle. A sweeping descent drops us into Ghisoni, tucked beneath dramatic granite peaks.</p>
+        <p>A crisp 45-minute morning paceline brings us to Ghisonaccia for fresh pastries and organic espresso — and then the magic begins. Turning west onto the paved D344, the road dives straight into two consecutive Natura 2000 river canyons: the dramatic Défilé de l’Inzecca, past emerald Lake Sampolo, and through the narrow Défilé des Strette. Averaging an effortless ~3.3% through carved rock galleries beside the Fiumorbo river (never exceeding ~6%), we roll into mountain-ringed Ghisoni with fresh legs for lunch.</p>
         <div class="cafe-card">
           <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
           <ul class="cafe-list">
-            <li><strong>Aullène (~15 km):</strong> Early stone-village espresso at the D420/D69 junction before Col de la Vaccia.</li>
-            <li><strong>Zicavo (~46 km):</strong> Village bakery on <em>Quai de l’Église</em> paired with sunlit tables at <em>Le Florida</em>.</li>
-            <li><strong>Cozzano (~58 km):</strong> Quick coffee and cold-fountain bottle refill before the forest climb to Col de Verde.</li>
+            <li><strong>Ghisonaccia (~22 km):</strong> Organic coffee and morning pastries at <em>L’Avenue</em> (right on Route de Ghisoni) or <em>Caffè di a Funtana</em>.</li>
+            <li><strong>Ghisoni (~58 km):</strong> Post-canyon espresso, crêpes, and mountain views at <em>Le Relais de Ghisoni</em> beneath the granite spires.</li>
           </ul>
         </div>
       </div>
 
-      <div class="layout-2">
-        <figure class="photo" data-photo="quenza"><img alt="" /><figcaption><span class="loc">Quenza · D420</span><span>Morning Rollout</span></figcaption></figure>
-        <figure class="photo" data-photo="col_de_verde"><img alt="" /><figcaption><span class="loc">Col de Verde</span><span>1,289 m · Marmanu Forest</span></figcaption></figure>
-        <figure class="photo" data-photo="ghisoni"><img alt="" /><figcaption><span class="loc">Ghisoni</span><span>Finish · 83 km</span></figcaption></figure>
+      <div class="layout-2-top">
+        <figure class="photo" data-photo="inzecca_1"><img alt="" /><figcaption><span class="loc">Défilé de l’Inzecca · D344</span><span>Natura 2000 Canyon</span></figcaption></figure>
+        <figure class="photo" data-photo="inzecca_2"><img alt="" /><figcaption><span class="loc">Inzecca Rock Galleries</span><span>Steady ~3.3% Climb</span></figcaption></figure>
+      </div>
+      <div class="layout-2-bot">
+        <figure class="photo" data-photo="fautea_coast"><img alt="" /><figcaption><span class="loc">Côte des Nacres</span><span>Morning Warm-Up</span></figcaption></figure>
+        <figure class="photo" data-photo="pont_sampolo"><img alt="" /><figcaption><span class="loc">Sampolo &amp; Fiumorbo</span><span>Between the Two Gorges</span></figcaption></figure>
+        <figure class="photo" data-photo="ghisoni"><img alt="" /><figcaption><span class="loc">Ghisoni</span><span>Finish · 58 km</span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -966,11 +973,11 @@
       <div class="chapter-head">
         <div class="chapter-head-left">
           <p class="kicker">Day Three · Wednesday, May 26</p>
-          <h2>Forest Hairpins, Citadel &amp; Canyon</h2>
+          <h2>Forest Hairpins, Citadel &amp; Lunar Gorge</h2>
           <div class="day-meta-line">
             <span>Ghisoni → Corte</span>
             <span class="dot">·</span>
-            <span>40–57 km / ~1,050 m (~90 km w/ Gorge)</span>
+            <span>~40 km / ~1,050 m (~78 km / ~1,450 m w/ Gorge)</span>
             <span class="dot">·</span>
             <span>D69 → T20 (+ D84)</span>
             <span class="dot">·</span>
@@ -980,7 +987,7 @@
       </div>
 
       <div class="chapter-narrative">
-        <p>Our built-in mid-week breather — and the day short-stay friends can join us in Corte. Climbing Col de Sorba from the south puts us on its kinder side: 10.1 km of silky forested switchbacks at 6.35% average (6.9% max). After coasting through Vivario and hilltop Venaco, we roll into Corte by lunchtime. Spend the afternoon lingering on Place Paoli, or spin out unladen into the stark lunar granite canyon of the Scala di Santa Regina on a gentle 3–5% grade.</p>
+        <p>Our iconic mountain pass day — and the day short-stay friends can join us in Corte. Climbing Col de Sorba (1,311 m) from the south puts us on its kinder side: 10.1 km of silky forested switchbacks at 6.35% average (6.9% max). After coasting through Vivario and hilltop Venaco, we roll beneath Corte’s hilltop citadel by lunchtime. Linger over specialty coffee on Place Paoli, or drop your bags and spin out unladen into the stark lunar granite canyon of the Scala di Santa Regina (3–5% steady grade) while still finishing under 80 km and 1,450 m.</p>
         <div class="cafe-card">
           <p class="cafe-card-title">Coffee &amp; Croissant Stops</p>
           <ul class="cafe-list">
@@ -1018,7 +1025,7 @@
         <div class="interlude-item">
           <div class="interlude-num">02</div>
           <h3>Arrive Before 11:00 AM</h3>
-          <p>Mountain bakeries in villages like Levie and Pietralba sell out of warm viennoiserie mid-morning and often close around 12:30 PM. Rolling out around 8:00 AM puts our first café terrace right in the golden window.</p>
+          <p>Village bakeries in places like Pietralba and Venaco sell out of warm viennoiserie mid-morning and often close around 12:30 PM. Rolling out around 8:00 AM puts our first café terrace right in the golden window.</p>
         </div>
         <div class="interlude-item">
           <div class="interlude-num">03</div>
@@ -1086,7 +1093,7 @@
           <div class="day-meta-line">
             <span>Saint-Florent → Bastia</span>
             <span class="dot">·</span>
-            <span>~76 km / ~1,250 m (~96 km w/ Erbalunga)</span>
+            <span>~76 km / ~1,250 m (~96 km / ~1,350 m w/ Erbalunga)</span>
             <span class="dot">·</span>
             <span>D80 → D81 (+ flat D80)</span>
             <span class="dot">·</span>
@@ -1155,7 +1162,7 @@
         <article class="travel-card">
           <span class="travel-tag">Zero-Stress Support</span>
           <h3>Shared Luggage Van &amp; Equipment</h3>
-          <p>We’ll split one local luggage van across the group to transfer suitcases (and any empty bike boxes from Figari straight to Bastia) each morning, and keep spare wheels, water, and rain jackets handy over the mountain spine.</p>
+          <p>We’ll split one local luggage van across the group to transfer suitcases (and any empty bike boxes from Figari straight to Bastia) each morning, and keep spare wheels, water, and rain jackets handy through the canyons and passes.</p>
           <p><strong>Recommended setup:</strong> 28–30 mm tubeless road tires for Corsica’s lively secondary tarmac, and compact gearing (50/34 with 30–34T) for relaxed spinning.</p>
         </article>
       </div>
@@ -1167,23 +1174,23 @@
     <div class="container">
       <p class="kicker">Navigation &amp; Bike Computers</p>
       <h2>Route Files &amp; Garmin GPX</h2>
-      <p style="color: var(--muted); max-width: 680px; font-size: 0.96rem;">Every stage file is pre-loaded with verified coordinates, mountain passes, village bakery &amp; coffee stop POIs, and the exact gradient road locks (D59 Bacinu, T30 Pietralba, Canari turnaround, and the gentler 14.3 km D81 up Col de Teghime).</p>
+      <p style="color: var(--muted); max-width: 700px; font-size: 0.96rem;">Every stage file is capped strictly under 100 km and 1,500 m of climbing, pre-loaded with verified coordinates, coastal bay loops, canyon landmarks, village bakeries, and our exact gradient road locks (D344 Inzecca, T30 Pietralba, Canari turnaround, and the gentler 14.3 km D81 up Col de Teghime).</p>
 
       <div class="gpx-grid">
-        <a class="gpx-card" data-gpx="stage-1-bonifacio-zonza.gpx" href="gpx/stage-1-bonifacio-zonza.gpx">
+        <a class="gpx-card" data-gpx="stage-1-bonifacio-solenzara.gpx" href="gpx/stage-1-bonifacio-solenzara.gpx">
           <div>
-            <div class="gpx-eyebrow">Stage 1 · C50 D1 Zonza</div>
-            <div class="gpx-title">Bonifacio → Zonza</div>
-            <div class="gpx-sub">71 km · ~1,600 m · Sotta &amp; Levie cafés + Bavella POI</div>
+            <div class="gpx-eyebrow">Stage 1 · C50 D1 Solenza</div>
+            <div class="gpx-title">Bonifacio → Solenzara</div>
+            <div class="gpx-sub">~85–92 km · ~800–1,000 m · Santa Giulia, Palombaggia &amp; Pinarello</div>
           </div>
           <span class="gpx-dl-label">↓ Download GPX</span>
         </a>
 
-        <a class="gpx-card" data-gpx="stage-2-zonza-ghisoni.gpx" href="gpx/stage-2-zonza-ghisoni.gpx">
+        <a class="gpx-card" data-gpx="stage-2-solenzara-ghisoni.gpx" href="gpx/stage-2-solenzara-ghisoni.gpx">
           <div>
             <div class="gpx-eyebrow">Stage 2 · C50 D2 Ghisoni</div>
-            <div class="gpx-title">Zonza → Ghisoni</div>
-            <div class="gpx-sub">83 km · ~1,800 m · Vaccia &amp; Col de Verde · 3 cafés</div>
+            <div class="gpx-title">Solenzara → Ghisoni</div>
+            <div class="gpx-sub">~58 km · ~900–1,050 m · Inzecca &amp; Strette Gorges (~3.3% avg)</div>
           </div>
           <span class="gpx-dl-label">↓ Download GPX</span>
         </a>
@@ -1192,7 +1199,7 @@
           <div>
             <div class="gpx-eyebrow">Stage 3 · C50 D3 Corte</div>
             <div class="gpx-title">Ghisoni → Corte</div>
-            <div class="gpx-sub">40–57 km · ~1,050 m · Col de Sorba + Santa Regina POIs</div>
+            <div class="gpx-sub">~40 km · ~1,050 m · Col de Sorba (6.9% max) + Santa Regina POIs</div>
           </div>
           <span class="gpx-dl-label">↓ Download GPX</span>
         </a>
@@ -1201,7 +1208,7 @@
           <div>
             <div class="gpx-eyebrow">Stage 4 · C50 D4 StFlort</div>
             <div class="gpx-title">Corte → Saint-Florent</div>
-            <div class="gpx-sub">~78 km · ~1,100 m · Pietralba &amp; Bocca di Vezzu (6% max)</div>
+            <div class="gpx-sub">~78 km · ~1,100 m · Pietralba &amp; Bocca di Vezzu (6.0% max)</div>
           </div>
           <span class="gpx-dl-label">↓ Download GPX</span>
         </a>
@@ -1210,7 +1217,7 @@
           <div>
             <div class="gpx-eyebrow">Stage 5 · C50 D5 Bastia</div>
             <div class="gpx-title">Saint-Florent → Bastia</div>
-            <div class="gpx-sub">~76 km · ~1,250 m · Nonza, Patrimonio &amp; Teghime D81</div>
+            <div class="gpx-sub">~76 km · ~1,250 m · Nonza, Patrimonio &amp; Teghime D81 (6.5% max)</div>
           </div>
           <span class="gpx-dl-label">↓ Download GPX</span>
         </a>
@@ -1219,7 +1226,7 @@
           <div>
             <div class="gpx-eyebrow">Complete Traverse · C50 Full 5Days</div>
             <div class="gpx-title">All 5 Stages Combined</div>
-            <div class="gpx-sub">Bonifacio → Bastia · ~350 km · All 36 Café, Col &amp; Road-Lock POIs</div>
+            <div class="gpx-sub">Bonifacio → Bastia · ~345–405 km · Max 1,500 m/day · All POIs</div>
           </div>
           <span class="gpx-dl-label">↓ Download Full Route GPX</span>
         </a>
@@ -1230,7 +1237,7 @@
         <ol>
           <li><strong>Garmin Connect / Edge:</strong> Open Garmin Connect → Training &amp; Planning → Courses → Import, drop in the GPX file, choose <em>Road Cycling</em>, and click <em>Send to Device</em>.</li>
           <li><strong>Wahoo ELEMNT:</strong> Open the downloaded <code>.gpx</code> directly in the Wahoo ELEMNT companion app and tap <em>Sync</em>.</li>
-          <li><strong>Komoot / RideWithGPS:</strong> Drag any file into the route planner (set to <em>Road Cycling</em>) to inspect every café pin and elevation profile before syncing.</li>
+          <li><strong>Komoot / RideWithGPS:</strong> Drag any file into the route planner (set to <em>Road Cycling</em>) to inspect every café pin, canyon landmark, and elevation profile before syncing.</li>
         </ol>
       </details>
     </div>
@@ -1277,7 +1284,7 @@
             </div>
             <div class="form-field full">
               <label for="rNotes">Anything Else (Room sharing, dietary, pastry preferences)</label>
-              <textarea id="rNotes" rows="3" placeholder="e.g. Happy to share a room, definitely in for Col de Bavella and double espresso in Nonza."></textarea>
+              <textarea id="rNotes" rows="3" placeholder="e.g. Happy to share a room, definitely in for the Scala di Santa Regina spin and double espresso in Nonza."></textarea>
             </div>
           </div>
 
@@ -1297,10 +1304,10 @@
     <div class="container">
       <div class="footer-top">
         <span style="font-family: var(--serif); font-size: 1.25rem; color: var(--ink);">Corsica at Fifty · May 23–29, 2027</span>
-        <span>Bonifacio → Zonza → Ghisoni → Corte → Saint-Florent → Bastia</span>
+        <span>Bonifacio → Solenzara → Ghisoni → Corte → Saint-Florent → Bastia</span>
       </div>
       <details class="credits-drawer">
-        <summary>Photography Credits (29 Verified Corsica Route Photographs · Wikimedia Commons)</summary>
+        <summary>Photography Credits (31 Verified Corsica Route Photographs · Wikimedia Commons)</summary>
         <ul class="credits-list" id="creditsList"></ul>
       </details>
     </div>
@@ -1342,83 +1349,110 @@
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bonifacio_les_falaises.jpg"
   },
-  "bonifacio_port": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio_port.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonifacio_port.jpg?width=1100",
-    "title": "Bonifacio Harbor",
-    "caption": "Welcome drinks at the southern fjord before the morning departure.",
-    "credit": "Matthieu Faure",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bonifacio_port.jpg"
+  "palombaggia_aerial": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Palombaggia_Beach%2C_Corsica%2C_France_(52724214180).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_of_Palombaggia_Beach%2C_Corsica%2C_France_(52724214180).jpg?width=1100",
+    "title": "Palombaggia Bay · D258",
+    "caption": "Turquoise coves and red-granite headlands on the quiet coastal loop off the T10.",
+    "credit": "dronepicr",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Palombaggia_Beach%2C_Corsica%2C_France_(52724214180).jpg"
   },
-  "levie": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Levie_VI1JPG.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Levie_VI1JPG.jpg?width=1100",
-    "title": "Levie · Alta Rocca",
-    "caption": "Mid-morning croissants, espresso, and lemon-brocciu tarts on Levie’s granite square.",
+  "santa_giulia": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse_-_Santa_Giulia_-_4_mai_2016.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse_-_Santa_Giulia_-_4_mai_2016.jpg?width=1100",
+    "title": "Santa Giulia Lagoon",
+    "caption": "Crystal-clear May waters along the southeastern coastal loop.",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corse_-_Santa_Giulia_-_4_mai_2016.jpg"
+  },
+  "porto_vecchio": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Porto-Vecchio_bastion.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Porto-Vecchio_bastion.jpg?width=1100",
+    "title": "Porto-Vecchio Old Town",
+    "caption": "Mid-morning espresso and croissants on the hilltop squares overlooking the gulf.",
+    "credit": "Marc Roussel (Markus3)",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto-Vecchio_bastion.jpg"
+  },
+  "pinarello": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinarellu_beach.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinarellu_beach.jpg?width=1100",
+    "title": "Pinarello Bay · D468",
+    "caption": "Quiet waterfront coffee loop beneath umbrella pines before Solenzara.",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pinarellu_beach.jpg"
+  },
+  "canella_solenzara": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_of_Canella%2C_Sari-Solenzara%2C_France_(52724277338).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_of_Canella%2C_Sari-Solenzara%2C_France_(52724277338).jpg?width=1100",
+    "title": "Côte des Nacres · Solenzara",
+    "caption": "Approaching Solenzara’s marina along the emerald coves of the southeast coast.",
+    "credit": "dronepicr",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beach_of_Canella%2C_Sari-Solenzara%2C_France_(52724277338).jpg"
+  },
+  "fautea_coast": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_Fautea_1.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_Fautea_1.jpg?width=1100",
+    "title": "Côte des Nacres Morning",
+    "caption": "Warm morning rollout along the southeastern shoreline before turning inland at Ghisonaccia.",
     "credit": "Wikimedia Commons",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Levie_VI1JPG.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Zonza_Fautea_1.jpg"
   },
-  "zonza": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_Korsika.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Zonza_Korsika.jpg?width=1100",
-    "title": "Zonza",
-    "caption": "Granite mountain village at 762 m — Stage 1 base camp beneath the Bavella needles.",
-    "credit": "Herbert wie",
+  "inzecca_1": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9fil%C3%A9_de_l'Inzecca-001.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9fil%C3%A9_de_l'Inzecca-001.jpg?width=1100",
+    "title": "Défilé de l’Inzecca · D344",
+    "caption": "Natura 2000 granite river canyon climbing gently (~3.3% avg) beside the Fiumorbo.",
+    "credit": "Bonachera jf",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Zonza_Korsika.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9fil%C3%A9_de_l'Inzecca-001.jpg"
   },
-  "bavella_1": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Bavella_1.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Bavella_1.jpg?width=1100",
-    "title": "Col de Bavella (1,218 m)",
-    "caption": "Optional unladen afternoon spin up the D268 (5.2% avg, 7.0% max) to the jagged granite spires.",
-    "credit": "goooder",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Col_de_Bavella_1.jpg"
-  },
-  "bavella_pano": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bavella_col_(panorama).jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bavella_col_(panorama).jpg?width=1100",
-    "title": "Aiguilles de Bavella",
-    "caption": "Wind-sculpted pines and wide-open alpine panoramas above Zonza.",
-    "credit": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bavella_col_(panorama).jpg"
-  },
-  "quenza": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Quenza_monument_et_mairie.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Quenza_monument_et_mairie.jpg?width=1100",
-    "title": "Quenza · D420",
-    "caption": "Quiet granite lanes leaving Zonza toward morning espresso in Aullène.",
-    "credit": "Pierre Bona",
+  "inzecca_2": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9fil%C3%A9_de_l'Inzecca-002.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C3%A9fil%C3%A9_de_l'Inzecca-002.jpg?width=1100",
+    "title": "Inzecca Canyon Walls",
+    "caption": "Carved rock galleries and emerald river bends climbing cleanly below 6% max.",
+    "credit": "Bonachera jf",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Quenza_monument_et_mairie.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%A9fil%C3%A9_de_l'Inzecca-002.jpg"
   },
-  "col_de_verde": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Verde_Punta_di_l'Usciolu.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Col_de_Verde_Punta_di_l'Usciolu.jpg?width=1100",
-    "title": "Col de Verde (1,289 m)",
-    "caption": "Rhythmic 5.7% forest tarmac climbing through the Marmanu beech and pine canopy.",
-    "credit": "Wikimedia Commons",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Col_de_Verde_Punta_di_l'Usciolu.jpg"
+  "pont_sampolo": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_de_Sampolo.JPG?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pont_de_Sampolo.JPG?width=1100",
+    "title": "Sampolo & Fiumorbo Gorge",
+    "caption": "Crossing the Fiumorbo valley between emerald Lake Sampolo and the Défilé des Strette.",
+    "credit": "Fr.Latreille",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pont_de_Sampolo.JPG"
   },
   "ghisoni": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghisoni_Corse.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Ghisoni_Corse.jpg?width=1100",
     "title": "Ghisoni",
-    "caption": "Stage 2 finish tucked beneath the towering granite spires of central Corsica.",
+    "caption": "Stage 2 finish tucked beneath Corsica’s jagged central granite spires.",
     "credit": "Herzi Pinki",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Ghisoni_Corse.jpg"
   },
+  "corte_citadel": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg?width=1100",
+    "title": "Citadelle de Corte",
+    "caption": "Corsica’s historic mountain capital — Stage 3 base camp with an easy lunchtime rollout.",
+    "credit": "Bj.schoenmakers",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg"
+  },
   "col_de_sorba": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Muracciole_col_de_Sorba.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Muracciole_col_de_Sorba.jpg?width=1100",
-    "title": "Col de Sorba (1,311 m)",
-    "caption": "Clean, traffic-free D69 switchbacks (6.35% avg, 6.9% max) above Ghisoni.",
+    "title": "Col de Sorba · D69",
+    "caption": "Clean, traffic-free forested hairpins (10.1 km, 6.35% avg, 6.9% max) above Ghisoni.",
     "credit": "Pierre Bona",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Muracciole_col_de_Sorba.jpg"
@@ -1441,20 +1475,11 @@
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Venaco-village.jpg"
   },
-  "corte_citadel": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg?width=1100",
-    "title": "Citadelle de Corte",
-    "caption": "Corsica’s historic mountain capital — Stage 3 base camp with an easy lunch rollout.",
-    "credit": "Bj.schoenmakers",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Citadelle_de_Corte%2C_Corte%2C_Corsica%2C_France.jpg"
-  },
   "corte_paoli": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_Paoli_-_Corte_(FR2B)_-_2021-09-08_-_3.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_Paoli_-_Corte_(FR2B)_-_2021-09-08_-_3.jpg?width=1100",
     "title": "Place Paoli · Corte",
-    "caption": "Afternoon specialty espresso at Les Contes Infusés beneath the plane trees.",
+    "caption": "Afternoon specialty Corsican espresso at Les Contes Infusés beneath the plane trees.",
     "credit": "Chabe01",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Place_Paoli_-_Corte_(FR2B)_-_2021-09-08_-_3.jpg"
@@ -1462,20 +1487,20 @@
   "scala_regina": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corscia_dans_le_d%C3%A9fil%C3%A9_de_la_Scala_di_Santa_Regina_route_D84.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corscia_dans_le_d%C3%A9fil%C3%A9_de_la_Scala_di_Santa_Regina_route_D84.jpg?width=1100",
-    "title": "Scala di Santa Regina",
-    "caption": "Optional unladen afternoon spin into the stark D84 granite gorge (3–5% steady grade).",
+    "title": "Scala di Santa Regina · D84",
+    "caption": "Optional unladen afternoon spin into Corsica’s stark lunar granite canyon (3–5% steady grade).",
     "credit": "Pierre Bona",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Corscia_dans_le_d%C3%A9fil%C3%A9_de_la_Scala_di_Santa_Regina_route_D84.jpg"
   },
-  "pietralba": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietralba_Clocher_de_Santa_Maria_Assunta.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietralba_Clocher_de_Santa_Maria_Assunta.jpg?width=1100",
-    "title": "Pietralba · Balagne Gate",
-    "caption": "Fresh pastries at Boulangerie Les Portes de la Balagne right on the smooth T30 line.",
-    "credit": "Pierre Bona",
+  "st_florent_port": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1100",
+    "title": "Port de Saint-Florent",
+    "caption": "Stage 4 harbor finish — waterfront aperitifs after crossing the wild Agriates.",
+    "credit": "Gzen92",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pietralba_Clocher_de_Santa_Maria_Assunta.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Port_(Saint-Florent).jpg"
   },
   "agriates_1": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Paysage_(d%C3%A9sert_des_Agriates)_(5).jpg?width=1600",
@@ -1486,6 +1511,15 @@
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Paysage_(d%C3%A9sert_des_Agriates)_(5).jpg"
   },
+  "pietralba": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietralba_Clocher_de_Santa_Maria_Assunta.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Pietralba_Clocher_de_Santa_Maria_Assunta.jpg?width=1100",
+    "title": "Pietralba · Balagne Gate",
+    "caption": "Fresh pastries at Boulangerie Les Portes de la Balagne right on the smooth T30 line.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pietralba_Clocher_de_Santa_Maria_Assunta.jpg"
+  },
   "agriates_2": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04713-D%C3%A9sert_des_Agriates.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04713-D%C3%A9sert_des_Agriates.jpg?width=1100",
@@ -1495,15 +1529,6 @@
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Corse-04713-D%C3%A9sert_des_Agriates.jpg"
   },
-  "st_florent_port": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Port_(Saint-Florent).jpg?width=1100",
-    "title": "Port de Saint-Florent",
-    "caption": "Stage 4 harbor finish — waterfront aperitifs after crossing the Agriates.",
-    "credit": "Gzen92",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Port_(Saint-Florent).jpg"
-  },
   "st_florent_citadel": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Florent_la_citadelle.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Florent_la_citadelle.jpg?width=1100",
@@ -1512,6 +1537,15 @@
     "credit": "Pierre Bona",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Saint-Florent_la_citadelle.jpg"
+  },
+  "bastia_port": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastia-le-vieux-port.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastia-le-vieux-port.jpg?width=1100",
+    "title": "Bastia Vieux-Port · Finish",
+    "caption": "Grand finale and 50th birthday dinner at Bastia’s Old Port, 25 minutes from the airport.",
+    "credit": "Pasteur",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bastia-le-vieux-port.jpg"
   },
   "cap_corse_west": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/C%C3%B4te_Ouest_du_Cap_Corse_-_panoramio_(1).jpg?width=1600",
@@ -1549,15 +1583,6 @@
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Corse-04642-marine_de_Giottani-_cap_Corse.jpg"
   },
-  "patrimonio": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrimonio_village.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrimonio_village.jpg?width=1100",
-    "title": "Patrimonio Vineyards",
-    "caption": "Second coffee stop among Corsica’s famed hillside vineyards before Col de Teghime.",
-    "credit": "Pierre Bona",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Patrimonio_village.jpg"
-  },
   "col_teghime": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_depuis_Col_Teghime_-_Patrimonio_(FR2B)_-_2021-09-12_-_1.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_depuis_Col_Teghime_-_Patrimonio_(FR2B)_-_2021-09-12_-_1.jpg?width=1100",
@@ -1567,6 +1592,15 @@
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Vue_depuis_Col_Teghime_-_Patrimonio_(FR2B)_-_2021-09-12_-_1.jpg"
   },
+  "patrimonio": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrimonio_village.jpg?width=1600",
+    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrimonio_village.jpg?width=1100",
+    "title": "Patrimonio Vineyards",
+    "caption": "Second coffee stop among Corsica’s famed hillside vineyards before Col de Teghime.",
+    "credit": "Pierre Bona",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Patrimonio_village.jpg"
+  },
   "erbalunga": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04595-Erbalunga-port.jpg?width=1600",
     "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Corse-04595-Erbalunga-port.jpg?width=1100",
@@ -1575,20 +1609,11 @@
     "credit": "Pinpin",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Corse-04595-Erbalunga-port.jpg"
-  },
-  "bastia_port": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastia-le-vieux-port.jpg?width=1600",
-    "thumb": "https://commons.wikimedia.org/wiki/Special:FilePath/Bastia-le-vieux-port.jpg?width=1100",
-    "title": "Bastia Vieux-Port · Finish",
-    "caption": "Grand finale and 50th birthday dinner at Bastia’s Old Port, 25 minutes from the airport.",
-    "credit": "Pasteur",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bastia-le-vieux-port.jpg"
   }
 };
 
     // Embedded GPX 1.1 fallback for standalone local preview (file://)
-    const GPX_FALLBACK = {"stage-1-bonifacio-zonza.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 1: Bonifacio to Zonza (71 km | ~1,600 m)</name>\n    <desc>Pure tarmac South-to-North Stage 1: T10 -&gt; D59 (Sotta, Col de Bacinu 809m, Carbini, Levie) -&gt; D268 (Zonza). Optional +18 km RT out-and-back to Col de Bavella (1,218m, max 7.0%) included as POI.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"41.386944\" lon=\"9.156944\">\n    <ele>20.0</ele>\n    <name>Bonifacio Start</name>\n    <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.545556\" lon=\"9.195556\">\n    <ele>100.0</ele>\n    <name>Sotta - Boulangerie Artisanale</name>\n    <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.631458\" lon=\"9.152136\">\n    <ele>809.0</ele>\n    <name>Col de Bacinu (809m)</name>\n    <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.679722\" lon=\"9.147222\">\n    <ele>600.0</ele>\n    <name>Carbini (D59)</name>\n    <desc>Quiet Alta Rocca granite village on D59.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.704722\" lon=\"9.123611\">\n    <ele>656.0</ele>\n    <name>Levie - La Boulangerie</name>\n    <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.750278\" lon=\"9.171111\">\n    <ele>762.0</ele>\n    <name>Zonza Finish</name>\n    <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.795833\" lon=\"9.224722\">\n    <ele>1218.0</ele>\n    <name>Col de Bavella (Optional +18km RT)</name>\n    <desc>Optional unladen afternoon climb from Zonza on D268 (8.9 km, 5.2% avg, 7.0% max).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D1 Zonza</name>\n    <desc>Pure tarmac South-to-North Stage 1: T10 -&gt; D59 (Sotta, Col de Bacinu 809m, Carbini, Levie) -&gt; D268 (Zonza). Optional +18 km RT out-and-back to Col de Bavella (1,218m, max 7.0%) included as POI.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.386944\" lon=\"9.156944\">\n      <ele>20.0</ele>\n      <name>Bonifacio Start</name>\n      <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.545556\" lon=\"9.195556\">\n      <ele>100.0</ele>\n      <name>Sotta - Boulangerie Artisanale</name>\n      <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.631458\" lon=\"9.152136\">\n      <ele>809.0</ele>\n      <name>Col de Bacinu (809m)</name>\n      <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.679722\" lon=\"9.147222\">\n      <ele>600.0</ele>\n      <name>Carbini (D59)</name>\n      <desc>Quiet Alta Rocca granite village on D59.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.704722\" lon=\"9.123611\">\n      <ele>656.0</ele>\n      <name>Levie - La Boulangerie</name>\n      <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.750278\" lon=\"9.171111\">\n      <ele>762.0</ele>\n      <name>Zonza Finish</name>\n      <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-2-zonza-ghisoni.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 2: Zonza to Ghisoni (83 km | ~1,800 m)</name>\n    <desc>Pure tarmac mountain spine: D420 (Quenza, Aullene) -&gt; D69 (Col de la Vaccia 1,195m, Zicavo, Cozzano, Col de Verde 1,289m, Ghisoni). All climbs steady 5.5-6.5% avg.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"41.750278\" lon=\"9.171111\">\n    <ele>762.0</ele>\n    <name>Zonza Start</name>\n    <desc>Stage 2 departure west on D420.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.766667\" lon=\"9.139444\">\n    <ele>800.0</ele>\n    <name>Quenza (D420)</name>\n    <desc>Granite village along D420.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.773056\" lon=\"9.081667\">\n    <ele>850.0</ele>\n    <name>Aullene - Village Espresso</name>\n    <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.821944\" lon=\"9.084444\">\n    <ele>1195.0</ele>\n    <name>Col de la Vaccia (1195m)</name>\n    <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.908056\" lon=\"9.130833\">\n    <ele>735.0</ele>\n    <name>Zicavo - Bakery &amp; Le Florida</name>\n    <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.935278\" lon=\"9.155278\">\n    <ele>700.0</ele>\n    <name>Cozzano - Coffee &amp; Water</name>\n    <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.028333\" lon=\"9.194722\">\n    <ele>1289.0</ele>\n    <name>Col de Verde (1289m)</name>\n    <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Finish</name>\n    <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <rte>\n    <name>C50 D2 Ghisoni</name>\n    <desc>Pure tarmac mountain spine: D420 (Quenza, Aullene) -&gt; D69 (Col de la Vaccia 1,195m, Zicavo, Cozzano, Col de Verde 1,289m, Ghisoni). All climbs steady 5.5-6.5% avg.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.750278\" lon=\"9.171111\">\n      <ele>762.0</ele>\n      <name>Zonza Start</name>\n      <desc>Stage 2 departure west on D420.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.766667\" lon=\"9.139444\">\n      <ele>800.0</ele>\n      <name>Quenza (D420)</name>\n      <desc>Granite village along D420.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.773056\" lon=\"9.081667\">\n      <ele>850.0</ele>\n      <name>Aullene - Village Espresso</name>\n      <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.821944\" lon=\"9.084444\">\n      <ele>1195.0</ele>\n      <name>Col de la Vaccia (1195m)</name>\n      <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.908056\" lon=\"9.130833\">\n      <ele>735.0</ele>\n      <name>Zicavo - Bakery &amp; Le Florida</name>\n      <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.935278\" lon=\"9.155278\">\n      <ele>700.0</ele>\n      <name>Cozzano - Coffee &amp; Water</name>\n      <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.028333\" lon=\"9.194722\">\n      <ele>1289.0</ele>\n      <name>Col de Verde (1289m)</name>\n      <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Finish</name>\n      <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-3-ghisoni-corte.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 3: Ghisoni to Corte (40–57 km | ~1,050 m)</name>\n    <desc>Built-in recovery &amp; social stage: D69 over Col de Sorba (1,311m, max 6.9%) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional Scala di Santa Regina granite gorge spin included as POIs.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Start</name>\n    <desc>Stage 3 start northbound on D69 climbing straight onto Col de Sorba.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.144167\" lon=\"9.190278\">\n    <ele>1311.0</ele>\n    <name>Col de Sorba (1311m)</name>\n    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.171944\" lon=\"9.170278\">\n    <ele>760.0</ele>\n    <name>Vivario - Mountain Cafe</name>\n    <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.217500\" lon=\"9.173333\">\n    <ele>600.0</ele>\n    <name>Venaco - L'Ami du Pain</name>\n    <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte - Place Paoli Finish</name>\n    <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.373333\" lon=\"9.144722\">\n    <ele>340.0</ele>\n    <name>Ponte Castirla (D18/D84 Gorge Entry)</name>\n    <desc>Junction north of Corte entering the Scala di Santa Regina gorge on D84.</desc>\n    <sym>Waypoint</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.343610\" lon=\"9.047220\">\n    <ele>673.0</ele>\n    <name>Scala di Santa Regina Turnaround</name>\n    <desc>Barrage de Corscia / upper Scala di Santa Regina (optional unladen +45-50 km RT spin from Corte, 3-5% avg).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D3 Corte</name>\n    <desc>Built-in recovery &amp; social stage: D69 over Col de Sorba (1,311m, max 6.9%) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional Scala di Santa Regina granite gorge spin included as POIs.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Start</name>\n      <desc>Stage 3 start northbound on D69 climbing straight onto Col de Sorba.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.144167\" lon=\"9.190278\">\n      <ele>1311.0</ele>\n      <name>Col de Sorba (1311m)</name>\n      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.171944\" lon=\"9.170278\">\n      <ele>760.0</ele>\n      <name>Vivario - Mountain Cafe</name>\n      <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.217500\" lon=\"9.173333\">\n      <ele>600.0</ele>\n      <name>Venaco - L'Ami du Pain</name>\n      <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte - Place Paoli Finish</name>\n      <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-4-corte-saint-florent.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 4: Corte to Saint-Florent (~78 km | ~1,100 m)</name>\n    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte Start</name>\n    <desc>Stage 4 departure north toward Ponte-Leccia.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.465278\" lon=\"9.203889\">\n    <ele>195.0</ele>\n    <name>Ponte-Leccia - Valley Bakery</name>\n    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.547500\" lon=\"9.186389\">\n    <ele>450.0</ele>\n    <name>Pietralba - Les Portes de la Balagne</name>\n    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.659444\" lon=\"9.058056\">\n    <ele>35.0</ele>\n    <name>Ostriconi Junction (T30 to D81 Lock)</name>\n    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.666139\" lon=\"9.141583\">\n    <ele>311.0</ele>\n    <name>Bocca di Vezzu (311m)</name>\n    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.664167\" lon=\"9.229167\">\n    <ele>265.0</ele>\n    <name>Casta (D81)</name>\n    <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Finish</name>\n    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <rte>\n    <name>C50 D4 StFlort</name>\n    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte Start</name>\n      <desc>Stage 4 departure north toward Ponte-Leccia.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.465278\" lon=\"9.203889\">\n      <ele>195.0</ele>\n      <name>Ponte-Leccia - Valley Bakery</name>\n      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.547500\" lon=\"9.186389\">\n      <ele>450.0</ele>\n      <name>Pietralba - Les Portes de la Balagne</name>\n      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.659444\" lon=\"9.058056\">\n      <ele>35.0</ele>\n      <name>Ostriconi Junction (T30 to D81 Lock)</name>\n      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.666139\" lon=\"9.141583\">\n      <ele>311.0</ele>\n      <name>Bocca di Vezzu (311m)</name>\n      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.664167\" lon=\"9.229167\">\n      <ele>265.0</ele>\n      <name>Casta (D81)</name>\n      <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Finish</name>\n      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-5-saint-florent-bastia.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 5: Saint-Florent to Bastia (~76 km | ~1,250 m)</name>\n    <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Start</name>\n    <desc>Stage 5 departure east/north toward Patrimonio and Cap Corse D80.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio (Outbound D80)</name>\n    <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.732778\" lon=\"9.366111\">\n    <ele>200.0</ele>\n    <name>Farinole (D80)</name>\n    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza - Cliffside Terrace Cafes</name>\n    <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.846389\" lon=\"9.330833\">\n    <ele>360.0</ele>\n    <name>Canari (D80 Turnaround)</name>\n    <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n    <sym>Scenic Area</sym>\n    <type>Turnaround</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza (Return South D80)</name>\n    <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio - Wine Village Espresso</name>\n    <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.684722\" lon=\"9.373611\">\n    <ele>300.0</ele>\n    <name>Barbaggio (D81 Climb Lock)</name>\n    <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.676944\" lon=\"9.382778\">\n    <ele>536.0</ele>\n    <name>Col de Teghime (536m)</name>\n    <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.700833\" lon=\"9.450278\">\n    <ele>15.0</ele>\n    <name>Bastia - Vieux-Port Finish</name>\n    <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.773611\" lon=\"9.476944\">\n    <ele>10.0</ele>\n    <name>Erbalunga - Optional Flat Coffee (+20km RT)</name>\n    <desc>Optional flat east-coast spin north from Bastia on D80 to Erbalunga's pastel fishing harbor and Straboni &amp; Fils bakery.</desc>\n    <sym>Cafe</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D5 Bastia</name>\n    <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Start</name>\n      <desc>Stage 5 departure east/north toward Patrimonio and Cap Corse D80.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio (Outbound D80)</name>\n      <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.732778\" lon=\"9.366111\">\n      <ele>200.0</ele>\n      <name>Farinole (D80)</name>\n      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza - Cliffside Terrace Cafes</name>\n      <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.846389\" lon=\"9.330833\">\n      <ele>360.0</ele>\n      <name>Canari (D80 Turnaround)</name>\n      <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza (Return South D80)</name>\n      <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio - Wine Village Espresso</name>\n      <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.684722\" lon=\"9.373611\">\n      <ele>300.0</ele>\n      <name>Barbaggio (D81 Climb Lock)</name>\n      <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.676944\" lon=\"9.382778\">\n      <ele>536.0</ele>\n      <name>Col de Teghime (536m)</name>\n      <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.700833\" lon=\"9.450278\">\n      <ele>15.0</ele>\n      <name>Bastia - Vieux-Port Finish</name>\n      <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "corsica-50-all-stages.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Full 5-Day South-to-North Route (Bonifacio to Bastia, ~350 km)</name>\n    <desc>Complete 5-day pure-tarmac Corsica road cycling traverse (May 23-29, 2027), every stage under 100 km and climbs capped at 6-8%. Includes all village bakery/coffee stops and optional scenic extensions.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T17:11:06Z</time>\n  </metadata>\n  <wpt lat=\"41.386944\" lon=\"9.156944\">\n    <ele>20.0</ele>\n    <name>Bonifacio Start</name>\n    <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.545556\" lon=\"9.195556\">\n    <ele>100.0</ele>\n    <name>Sotta - Boulangerie Artisanale</name>\n    <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.631458\" lon=\"9.152136\">\n    <ele>809.0</ele>\n    <name>Col de Bacinu (809m)</name>\n    <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.679722\" lon=\"9.147222\">\n    <ele>600.0</ele>\n    <name>Carbini (D59)</name>\n    <desc>Quiet Alta Rocca granite village on D59.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.704722\" lon=\"9.123611\">\n    <ele>656.0</ele>\n    <name>Levie - La Boulangerie</name>\n    <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.750278\" lon=\"9.171111\">\n    <ele>762.0</ele>\n    <name>Zonza Finish</name>\n    <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.766667\" lon=\"9.139444\">\n    <ele>800.0</ele>\n    <name>Quenza (D420)</name>\n    <desc>Granite village along D420.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"41.773056\" lon=\"9.081667\">\n    <ele>850.0</ele>\n    <name>Aullene - Village Espresso</name>\n    <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.821944\" lon=\"9.084444\">\n    <ele>1195.0</ele>\n    <name>Col de la Vaccia (1195m)</name>\n    <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"41.908056\" lon=\"9.130833\">\n    <ele>735.0</ele>\n    <name>Zicavo - Bakery &amp; Le Florida</name>\n    <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.935278\" lon=\"9.155278\">\n    <ele>700.0</ele>\n    <name>Cozzano - Coffee &amp; Water</name>\n    <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.028333\" lon=\"9.194722\">\n    <ele>1289.0</ele>\n    <name>Col de Verde (1289m)</name>\n    <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Finish</name>\n    <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.144167\" lon=\"9.190278\">\n    <ele>1311.0</ele>\n    <name>Col de Sorba (1311m)</name>\n    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.171944\" lon=\"9.170278\">\n    <ele>760.0</ele>\n    <name>Vivario - Mountain Cafe</name>\n    <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.217500\" lon=\"9.173333\">\n    <ele>600.0</ele>\n    <name>Venaco - L'Ami du Pain</name>\n    <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte - Place Paoli Finish</name>\n    <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.465278\" lon=\"9.203889\">\n    <ele>195.0</ele>\n    <name>Ponte-Leccia - Valley Bakery</name>\n    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.547500\" lon=\"9.186389\">\n    <ele>450.0</ele>\n    <name>Pietralba - Les Portes de la Balagne</name>\n    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.659444\" lon=\"9.058056\">\n    <ele>35.0</ele>\n    <name>Ostriconi Junction (T30 to D81 Lock)</name>\n    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.666139\" lon=\"9.141583\">\n    <ele>311.0</ele>\n    <name>Bocca di Vezzu (311m)</name>\n    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.664167\" lon=\"9.229167\">\n    <ele>265.0</ele>\n    <name>Casta (D81)</name>\n    <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Finish</name>\n    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio (Outbound D80)</name>\n    <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.732778\" lon=\"9.366111\">\n    <ele>200.0</ele>\n    <name>Farinole (D80)</name>\n    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza - Cliffside Terrace Cafes</name>\n    <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.846389\" lon=\"9.330833\">\n    <ele>360.0</ele>\n    <name>Canari (D80 Turnaround)</name>\n    <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n    <sym>Scenic Area</sym>\n    <type>Turnaround</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza (Return South D80)</name>\n    <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio - Wine Village Espresso</name>\n    <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.684722\" lon=\"9.373611\">\n    <ele>300.0</ele>\n    <name>Barbaggio (D81 Climb Lock)</name>\n    <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.676944\" lon=\"9.382778\">\n    <ele>536.0</ele>\n    <name>Col de Teghime (536m)</name>\n    <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.700833\" lon=\"9.450278\">\n    <ele>15.0</ele>\n    <name>Bastia - Vieux-Port Finish</name>\n    <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.795833\" lon=\"9.224722\">\n    <ele>1218.0</ele>\n    <name>Col de Bavella (Optional +18km RT)</name>\n    <desc>Optional unladen afternoon climb from Zonza on D268 (8.9 km, 5.2% avg, 7.0% max).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.373333\" lon=\"9.144722\">\n    <ele>340.0</ele>\n    <name>Ponte Castirla (D18/D84 Gorge Entry)</name>\n    <desc>Junction north of Corte entering the Scala di Santa Regina gorge on D84.</desc>\n    <sym>Waypoint</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.343610\" lon=\"9.047220\">\n    <ele>673.0</ele>\n    <name>Scala di Santa Regina Turnaround</name>\n    <desc>Barrage de Corscia / upper Scala di Santa Regina (optional unladen +45-50 km RT spin from Corte, 3-5% avg).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.773611\" lon=\"9.476944\">\n    <ele>10.0</ele>\n    <name>Erbalunga - Optional Flat Coffee (+20km RT)</name>\n    <desc>Optional flat east-coast spin north from Bastia on D80 to Erbalunga's pastel fishing harbor and Straboni &amp; Fils bakery.</desc>\n    <sym>Cafe</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 Full 5Days</name>\n    <desc>Complete 5-day pure-tarmac Corsica road cycling traverse (May 23-29, 2027), every stage under 100 km and climbs capped at 6-8%. Includes all village bakery/coffee stops and optional scenic extensions.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.386944\" lon=\"9.156944\">\n      <ele>20.0</ele>\n      <name>Bonifacio Start</name>\n      <desc>Stage 1 rollout from Bonifacio harbor. Head north on T10 toward D59.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.545556\" lon=\"9.195556\">\n      <ele>100.0</ele>\n      <name>Sotta - Boulangerie Artisanale</name>\n      <desc>Coffee #1 (~18 km): Warm-up croissants and espresso at Boulangerie Artisanale de Sotta on D59 before climbing.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.631458\" lon=\"9.152136\">\n      <ele>809.0</ele>\n      <name>Col de Bacinu (809m)</name>\n      <desc>D59 summit (15.5 km, 4.9% avg). Keeps route off steeper Col de l'Ospedale.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.679722\" lon=\"9.147222\">\n      <ele>600.0</ele>\n      <name>Carbini (D59)</name>\n      <desc>Quiet Alta Rocca granite village on D59.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.704722\" lon=\"9.123611\">\n      <ele>656.0</ele>\n      <name>Levie - La Boulangerie</name>\n      <desc>Coffee #2 (~56 km): Stone-square terrace cafés and La Boulangerie (lemon-brocciu tarts, closes ~12:30).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.750278\" lon=\"9.171111\">\n      <ele>762.0</ele>\n      <name>Zonza Finish</name>\n      <desc>Stage 1 overnight base on D268. Drop bags before optional Col de Bavella spin.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"41.766667\" lon=\"9.139444\">\n      <ele>800.0</ele>\n      <name>Quenza (D420)</name>\n      <desc>Granite village along D420.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"41.773056\" lon=\"9.081667\">\n      <ele>850.0</ele>\n      <name>Aullene - Village Espresso</name>\n      <desc>Coffee #1 (~15 km): Quiet granite-village espresso at D420/D69 junction before Col de la Vaccia.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.821944\" lon=\"9.084444\">\n      <ele>1195.0</ele>\n      <name>Col de la Vaccia (1195m)</name>\n      <desc>D69 summit (6.3% avg, ~8% max). Open mountain plateau views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"41.908056\" lon=\"9.130833\">\n      <ele>735.0</ele>\n      <name>Zicavo - Bakery &amp; Le Florida</name>\n      <desc>Coffee #2 (~46 km): Village bakery on Quai de l'Eglise + Le Florida terrace.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.935278\" lon=\"9.155278\">\n      <ele>700.0</ele>\n      <name>Cozzano - Coffee &amp; Water</name>\n      <desc>Coffee #3 (~58 km): Quick espresso and bottle refill before climbing into the forest.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.028333\" lon=\"9.194722\">\n      <ele>1289.0</ele>\n      <name>Col de Verde (1289m)</name>\n      <desc>D69 summit through Marmanu beech/pine forest (5.7% avg, 6.0% core max).</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Finish</name>\n      <desc>Stage 2 overnight stop beneath the Kyrie Eleison granite spires.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.144167\" lon=\"9.190278\">\n      <ele>1311.0</ele>\n      <name>Col de Sorba (1311m)</name>\n      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.171944\" lon=\"9.170278\">\n      <ele>760.0</ele>\n      <name>Vivario - Mountain Cafe</name>\n      <desc>Coffee #1 (~19 km): Mountain café right at the bottom of the Col de Sorba descent.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.217500\" lon=\"9.173333\">\n      <ele>600.0</ele>\n      <name>Venaco - L'Ami du Pain</name>\n      <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte - Place Paoli Finish</name>\n      <desc>Stage 3 finish beneath the Citadel. Specialty espresso at Les Contes Infuses on Place Paoli.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.465278\" lon=\"9.203889\">\n      <ele>195.0</ele>\n      <name>Ponte-Leccia - Valley Bakery</name>\n      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before climbing north.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.547500\" lon=\"9.186389\">\n      <ele>450.0</ele>\n      <name>Pietralba - Les Portes de la Balagne</name>\n      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.659444\" lon=\"9.058056\">\n      <ele>35.0</ele>\n      <name>Ostriconi Junction (T30 to D81 Lock)</name>\n      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal pistes.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.666139\" lon=\"9.141583\">\n      <ele>311.0</ele>\n      <name>Bocca di Vezzu (311m)</name>\n      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Sweeping scrubland views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.664167\" lon=\"9.229167\">\n      <ele>265.0</ele>\n      <name>Casta (D81)</name>\n      <desc>Agriates hamlet on D81 before fast descent into Saint-Florent bay.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Finish</name>\n      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio (Outbound D80)</name>\n      <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.732778\" lon=\"9.366111\">\n      <ele>200.0</ele>\n      <name>Farinole (D80)</name>\n      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza - Cliffside Terrace Cafes</name>\n      <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.846389\" lon=\"9.330833\">\n      <ele>360.0</ele>\n      <name>Canari (D80 Turnaround)</name>\n      <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza (Return South D80)</name>\n      <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio - Wine Village Espresso</name>\n      <desc>Coffee #2 (~52 km): Espresso among the vineyards before climbing Col de Teghime on D81.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.684722\" lon=\"9.373611\">\n      <ele>300.0</ele>\n      <name>Barbaggio (D81 Climb Lock)</name>\n      <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.676944\" lon=\"9.382778\">\n      <ele>536.0</ele>\n      <name>Col de Teghime (536m)</name>\n      <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.700833\" lon=\"9.450278\">\n      <ele>15.0</ele>\n      <name>Bastia - Vieux-Port Finish</name>\n      <desc>Corsica at Fifty grand finish at Bastia Old Port.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n"};
+    const GPX_FALLBACK = {"stage-1-bonifacio-solenzara.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 1: Bonifacio to Solenzara (~85–92 km | ~800–1,000 m)</name>\n    <desc>Pure tarmac turquoise bays route: Bonifacio -&gt; Santa Giulia &amp; Palombaggia coastal loop (D258) -&gt; Porto-Vecchio -&gt; Pinarello Bay (D468) -&gt; Sainte-Lucie-de-Porto-Vecchio -&gt; Solenzara. Rolling bays (max ~6-7%).</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T19:04:45Z</time>\n  </metadata>\n  <wpt lat=\"41.386944\" lon=\"9.156944\">\n    <ele>20.0</ele>\n    <name>Bonifacio Start</name>\n    <desc>Stage 1 rollout from Bonifacio harbor north toward Santa Giulia and Palombaggia.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.527590\" lon=\"9.274490\">\n    <ele>15.0</ele>\n    <name>Santa Giulia Bay (D258)</name>\n    <desc>Turquoise lagoon detour off the T10 onto quiet paved coastal tarmac.</desc>\n    <sym>Scenic Area</sym>\n    <type>Scenic Bay</type>\n  </wpt>\n  <wpt lat=\"41.550750\" lon=\"9.317470\">\n    <ele>25.0</ele>\n    <name>Palombaggia Bay (D258)</name>\n    <desc>Umbrella pines and red-granite headlands along Corsica's iconic southeastern cove.</desc>\n    <sym>Scenic Area</sym>\n    <type>Scenic Bay</type>\n  </wpt>\n  <wpt lat=\"41.591667\" lon=\"9.280278\">\n    <ele>45.0</ele>\n    <name>Porto-Vecchio - Old Town Cafes</name>\n    <desc>Coffee #1 (~35 km): Hilltop old-town square cafés and boulangeries overlooking the gulf.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.684327\" lon=\"9.372970\">\n    <ele>10.0</ele>\n    <name>Pinarello Bay (D468 Loop)</name>\n    <desc>Scenic bay detour off T10 with quiet waterfront espresso overlooking Pinarello island.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.698889\" lon=\"9.349444\">\n    <ele>40.0</ele>\n    <name>Sainte-Lucie - U Furnili Bakery</name>\n    <desc>Coffee #2 (~68 km): U Furnili Di U Palazzu for organic sourdough croissants and pastries.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.857820\" lon=\"9.404030\">\n    <ele>10.0</ele>\n    <name>Solenzara Harbor Finish</name>\n    <desc>Stage 1 finish at Solenzara's Côte des Nacres marina.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.370000\" lon=\"9.181667\">\n    <ele>95.0</ele>\n    <name>Cap Pertusato Viewpoint (Opt +10km RT)</name>\n    <desc>Optional morning out-and-back from Bonifacio for panoramic cliff views back toward the citadel.</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D1 Solenza</name>\n    <desc>Pure tarmac turquoise bays route: Bonifacio -&gt; Santa Giulia &amp; Palombaggia coastal loop (D258) -&gt; Porto-Vecchio -&gt; Pinarello Bay (D468) -&gt; Sainte-Lucie-de-Porto-Vecchio -&gt; Solenzara. Rolling bays (max ~6-7%).</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.386944\" lon=\"9.156944\">\n      <ele>20.0</ele>\n      <name>Bonifacio Start</name>\n      <desc>Stage 1 rollout from Bonifacio harbor north toward Santa Giulia and Palombaggia.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.527590\" lon=\"9.274490\">\n      <ele>15.0</ele>\n      <name>Santa Giulia Bay (D258)</name>\n      <desc>Turquoise lagoon detour off the T10 onto quiet paved coastal tarmac.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"41.550750\" lon=\"9.317470\">\n      <ele>25.0</ele>\n      <name>Palombaggia Bay (D258)</name>\n      <desc>Umbrella pines and red-granite headlands along Corsica's iconic southeastern cove.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"41.591667\" lon=\"9.280278\">\n      <ele>45.0</ele>\n      <name>Porto-Vecchio - Old Town Cafes</name>\n      <desc>Coffee #1 (~35 km): Hilltop old-town square cafés and boulangeries overlooking the gulf.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.684327\" lon=\"9.372970\">\n      <ele>10.0</ele>\n      <name>Pinarello Bay (D468 Loop)</name>\n      <desc>Scenic bay detour off T10 with quiet waterfront espresso overlooking Pinarello island.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.698889\" lon=\"9.349444\">\n      <ele>40.0</ele>\n      <name>Sainte-Lucie - U Furnili Bakery</name>\n      <desc>Coffee #2 (~68 km): U Furnili Di U Palazzu for organic sourdough croissants and pastries.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.857820\" lon=\"9.404030\">\n      <ele>10.0</ele>\n      <name>Solenzara Harbor Finish</name>\n      <desc>Stage 1 finish at Solenzara's Côte des Nacres marina.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-2-solenzara-ghisoni.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 2: Solenzara to Ghisoni (~58 km | ~900–1,050 m)</name>\n    <desc>Pure tarmac twin-canyon stage: Solenzara -&gt; Ghisonaccia (T10) -&gt; D344 through Defile de l'Inzecca -&gt; Emerald Lake Sampolo -&gt; Defile des Strette -&gt; Ghisoni. Steady ~3.3% canyon climb (max ~6%).</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T19:04:45Z</time>\n  </metadata>\n  <wpt lat=\"41.857820\" lon=\"9.404030\">\n    <ele>10.0</ele>\n    <name>Solenzara Start</name>\n    <desc>Stage 2 departure north from Solenzara harbor on flat coastal warm-up toward Ghisonaccia.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.017500\" lon=\"9.405556\">\n    <ele>16.0</ele>\n    <name>Ghisonaccia - L'Avenue Bakery</name>\n    <desc>Coffee #1 (~22 km): Organic coffee and pastries at L'Avenue (Route de Ghisoni) or Caffe di a Funtana before turning onto D344.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.096883\" lon=\"9.290650\">\n    <ele>260.0</ele>\n    <name>Defile de l'Inzecca (D344 Gorge)</name>\n    <desc>Natura 2000 granite river canyon along the Fiumorbo with rock tunnels and steady ~3.3% climbing.</desc>\n    <sym>Scenic Area</sym>\n    <type>Canyon</type>\n  </wpt>\n  <wpt lat=\"42.095833\" lon=\"9.278611\">\n    <ele>378.0</ele>\n    <name>Lac de Sampolo (378m)</name>\n    <desc>Emerald reservoir linking the Inzecca and Strette gorges along the north shore D344.</desc>\n    <sym>Scenic Area</sym>\n    <type>Scenic Lake</type>\n  </wpt>\n  <wpt lat=\"42.100500\" lon=\"9.242000\">\n    <ele>510.0</ele>\n    <name>Defile des Strette (D344)</name>\n    <desc>Second dramatic narrow canyon corridor climbing gently toward Ghisoni.</desc>\n    <sym>Scenic Area</sym>\n    <type>Canyon</type>\n  </wpt>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni - Le Relais Finish</name>\n    <desc>Stage 2 finish (~58 km) beneath the Kyrie Eleison granite spires; coffee and crepes at Le Relais de Ghisoni.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <rte>\n    <name>C50 D2 Ghisoni</name>\n    <desc>Pure tarmac twin-canyon stage: Solenzara -&gt; Ghisonaccia (T10) -&gt; D344 through Defile de l'Inzecca -&gt; Emerald Lake Sampolo -&gt; Defile des Strette -&gt; Ghisoni. Steady ~3.3% canyon climb (max ~6%).</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.857820\" lon=\"9.404030\">\n      <ele>10.0</ele>\n      <name>Solenzara Start</name>\n      <desc>Stage 2 departure north from Solenzara harbor on flat coastal warm-up toward Ghisonaccia.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.017500\" lon=\"9.405556\">\n      <ele>16.0</ele>\n      <name>Ghisonaccia - L'Avenue Bakery</name>\n      <desc>Coffee #1 (~22 km): Organic coffee and pastries at L'Avenue (Route de Ghisoni) or Caffe di a Funtana before turning onto D344.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.096883\" lon=\"9.290650\">\n      <ele>260.0</ele>\n      <name>Defile de l'Inzecca (D344 Gorge)</name>\n      <desc>Natura 2000 granite river canyon along the Fiumorbo with rock tunnels and steady ~3.3% climbing.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.095833\" lon=\"9.278611\">\n      <ele>378.0</ele>\n      <name>Lac de Sampolo (378m)</name>\n      <desc>Emerald reservoir linking the Inzecca and Strette gorges along the north shore D344.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.100500\" lon=\"9.242000\">\n      <ele>510.0</ele>\n      <name>Defile des Strette (D344)</name>\n      <desc>Second dramatic narrow canyon corridor climbing gently toward Ghisoni.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni - Le Relais Finish</name>\n      <desc>Stage 2 finish (~58 km) beneath the Kyrie Eleison granite spires; coffee and crepes at Le Relais de Ghisoni.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-3-ghisoni-corte.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 3: Ghisoni to Corte (~40 km | ~1,050 m; ~78 km w/ Gorge)</name>\n    <desc>Pure tarmac mountain col &amp; lunar gorge: D69 over Col de Sorba (1,311m, 6.35% avg, 6.9% max) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional unladen afternoon spin into Scala di Santa Regina (D18/D84, 3-5% avg, total ~1,450m).</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T19:04:45Z</time>\n  </metadata>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni Start</name>\n    <desc>Stage 3 start northbound on D69 climbing straight onto Col de Sorba.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.144167\" lon=\"9.190278\">\n    <ele>1311.0</ele>\n    <name>Col de Sorba (1311m)</name>\n    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins on the kinder south side.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.171944\" lon=\"9.170278\">\n    <ele>760.0</ele>\n    <name>Vivario - Mountain Cafe</name>\n    <desc>Coffee #1 (~19 km): Mountain café right at the foot of the Col de Sorba descent.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.217500\" lon=\"9.173333\">\n    <ele>600.0</ele>\n    <name>Venaco - L'Ami du Pain</name>\n    <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte - Place Paoli Finish</name>\n    <desc>Stage 3 finish beneath the Citadel. Specialty Corsican espresso at Les Contes Infuses on Place Paoli.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.373333\" lon=\"9.144722\">\n    <ele>340.0</ele>\n    <name>Ponte Castirla (D18/D84 Gorge Entry)</name>\n    <desc>Junction north of Corte entering the Scala di Santa Regina granite gorge on D84.</desc>\n    <sym>Waypoint</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.343610\" lon=\"9.047220\">\n    <ele>673.0</ele>\n    <name>Scala di Santa Regina Turnaround</name>\n    <desc>Optional unladen afternoon spin from Corte (~38 km RT, +400m, 3-5% steady grade; keeps full day &lt;= 1,450m).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D3 Corte</name>\n    <desc>Pure tarmac mountain col &amp; lunar gorge: D69 over Col de Sorba (1,311m, 6.35% avg, 6.9% max) -&gt; Vivario -&gt; T20 -&gt; Venaco -&gt; Corte. Optional unladen afternoon spin into Scala di Santa Regina (D18/D84, 3-5% avg, total ~1,450m).</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni Start</name>\n      <desc>Stage 3 start northbound on D69 climbing straight onto Col de Sorba.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.144167\" lon=\"9.190278\">\n      <ele>1311.0</ele>\n      <name>Col de Sorba (1311m)</name>\n      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins on the kinder south side.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.171944\" lon=\"9.170278\">\n      <ele>760.0</ele>\n      <name>Vivario - Mountain Cafe</name>\n      <desc>Coffee #1 (~19 km): Mountain café right at the foot of the Col de Sorba descent.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.217500\" lon=\"9.173333\">\n      <ele>600.0</ele>\n      <name>Venaco - L'Ami du Pain</name>\n      <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte - Place Paoli Finish</name>\n      <desc>Stage 3 finish beneath the Citadel. Specialty Corsican espresso at Les Contes Infuses on Place Paoli.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-4-corte-saint-florent.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 4: Corte to Saint-Florent (~78 km | ~1,100 m)</name>\n    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T19:04:45Z</time>\n  </metadata>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte Start</name>\n    <desc>Stage 4 departure north toward Ponte-Leccia.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.465278\" lon=\"9.203889\">\n    <ele>195.0</ele>\n    <name>Ponte-Leccia - Valley Bakery</name>\n    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before heading north.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.547500\" lon=\"9.186389\">\n    <ele>450.0</ele>\n    <name>Pietralba - Les Portes de la Balagne</name>\n    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.659444\" lon=\"9.058056\">\n    <ele>35.0</ele>\n    <name>Ostriconi Junction (T30 to D81 Lock)</name>\n    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal gravel pistes.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.666139\" lon=\"9.141583\">\n    <ele>311.0</ele>\n    <name>Bocca di Vezzu (311m)</name>\n    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Wide wild-maquis views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.664167\" lon=\"9.229167\">\n    <ele>265.0</ele>\n    <name>Casta (D81)</name>\n    <desc>Agriates hamlet on D81 before the fast descent into Saint-Florent bay.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Finish</name>\n    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <rte>\n    <name>C50 D4 StFlort</name>\n    <desc>Pure tarmac Agriates crossing: T20 -&gt; Ponte-Leccia -&gt; T30 (Pietralba, avoiding steep Lama/San Colombano ramps) -&gt; Ostriconi junction -&gt; D81 over Bocca di Vezzu (311m, max 6.0%) -&gt; Casta -&gt; Saint-Florent.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte Start</name>\n      <desc>Stage 4 departure north toward Ponte-Leccia.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.465278\" lon=\"9.203889\">\n      <ele>195.0</ele>\n      <name>Ponte-Leccia - Valley Bakery</name>\n      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before heading north.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.547500\" lon=\"9.186389\">\n      <ele>450.0</ele>\n      <name>Pietralba - Les Portes de la Balagne</name>\n      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.659444\" lon=\"9.058056\">\n      <ele>35.0</ele>\n      <name>Ostriconi Junction (T30 to D81 Lock)</name>\n      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal gravel pistes.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.666139\" lon=\"9.141583\">\n      <ele>311.0</ele>\n      <name>Bocca di Vezzu (311m)</name>\n      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Wide wild-maquis views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.664167\" lon=\"9.229167\">\n      <ele>265.0</ele>\n      <name>Casta (D81)</name>\n      <desc>Agriates hamlet on D81 before the fast descent into Saint-Florent bay.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Finish</name>\n      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "stage-5-saint-florent-bastia.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Stage 5: Saint-Florent to Bastia (~76 km | ~1,250 m)</name>\n    <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T19:04:45Z</time>\n  </metadata>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Start</name>\n    <desc>Stage 5 departure east/north toward Patrimonio and Cap Corse D80.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio (Outbound D80)</name>\n    <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.732778\" lon=\"9.366111\">\n    <ele>200.0</ele>\n    <name>Farinole (D80)</name>\n    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent (all under 8%).</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza - Cliffside Terrace Cafes</name>\n    <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.846389\" lon=\"9.330833\">\n    <ele>360.0</ele>\n    <name>Canari (D80 Turnaround)</name>\n    <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n    <sym>Scenic Area</sym>\n    <type>Turnaround</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza (Return South D80)</name>\n    <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio - Wine Village Espresso</name>\n    <desc>Coffee #2 (~52 km): Espresso among the hillside vineyards before climbing Col de Teghime on D81.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.684722\" lon=\"9.373611\">\n    <ele>300.0</ele>\n    <name>Barbaggio (D81 Climb Lock)</name>\n    <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.676944\" lon=\"9.382778\">\n    <ele>536.0</ele>\n    <name>Col de Teghime (536m)</name>\n    <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.700833\" lon=\"9.450278\">\n    <ele>15.0</ele>\n    <name>Bastia - Vieux-Port Finish</name>\n    <desc>Corsica at Fifty grand finish &amp; 50th birthday dinner at Bastia Old Port.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.773611\" lon=\"9.476944\">\n    <ele>10.0</ele>\n    <name>Erbalunga - Optional Flat Coffee (+20km RT)</name>\n    <desc>Optional flat east-coast spin north from Bastia on D80 to Erbalunga's pastel fishing harbor and Straboni &amp; Fils bakery.</desc>\n    <sym>Cafe</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 D5 Bastia</name>\n    <desc>Cap Corse West Coast + Col de Teghime finale: D80 north to Nonza &amp; Canari turnaround (skips 10-12% Col de Santa Lucia) -&gt; return to Patrimonio -&gt; D81 via Barbaggio over Col de Teghime (536m, max 6.5%; avoids 9.9% shortcut) -&gt; Bastia Vieux-Port.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Start</name>\n      <desc>Stage 5 departure east/north toward Patrimonio and Cap Corse D80.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio (Outbound D80)</name>\n      <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.732778\" lon=\"9.366111\">\n      <ele>200.0</ele>\n      <name>Farinole (D80)</name>\n      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent (all under 8%).</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza - Cliffside Terrace Cafes</name>\n      <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.846389\" lon=\"9.330833\">\n      <ele>360.0</ele>\n      <name>Canari (D80 Turnaround)</name>\n      <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza (Return South D80)</name>\n      <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio - Wine Village Espresso</name>\n      <desc>Coffee #2 (~52 km): Espresso among the hillside vineyards before climbing Col de Teghime on D81.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.684722\" lon=\"9.373611\">\n      <ele>300.0</ele>\n      <name>Barbaggio (D81 Climb Lock)</name>\n      <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.676944\" lon=\"9.382778\">\n      <ele>536.0</ele>\n      <name>Col de Teghime (536m)</name>\n      <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.700833\" lon=\"9.450278\">\n      <ele>15.0</ele>\n      <name>Bastia - Vieux-Port Finish</name>\n      <desc>Corsica at Fifty grand finish &amp; 50th birthday dinner at Bastia Old Port.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n", "corsica-50-all-stages.gpx": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<gpx xmlns=\"http://www.topografix.com/GPX/1/1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"1.1\" creator=\"Corsica at Fifty (May 2027) — Road Bike GPX Pack (Max 100km / Max 1500m)\" xsi:schemaLocation=\"http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd\">\n  <metadata>\n    <name>Corsica at Fifty — Full 5-Day Optimized Scenic Route (Bonifacio to Bastia, ~350–405 km)</name>\n    <desc>Complete 5-day pure-tarmac Corsica South-to-North traverse (May 23-29, 2027), every stage under 100 km, max 1,500 m climbing/day, max 6-7% climbs. Turquoise bays, Inzecca &amp; Strette canyons, Col de Sorba, Agriates, and Cap Corse cliffs.</desc>\n    <author>\n      <name>Corsica at Fifty — Simon's 50th Birthday Ride</name>\n    </author>\n    <time>2026-12-08T19:04:45Z</time>\n  </metadata>\n  <wpt lat=\"41.386944\" lon=\"9.156944\">\n    <ele>20.0</ele>\n    <name>Bonifacio Start</name>\n    <desc>Stage 1 rollout from Bonifacio harbor north toward Santa Giulia and Palombaggia.</desc>\n    <sym>Flag, Green</sym>\n    <type>Start</type>\n  </wpt>\n  <wpt lat=\"41.527590\" lon=\"9.274490\">\n    <ele>15.0</ele>\n    <name>Santa Giulia Bay (D258)</name>\n    <desc>Turquoise lagoon detour off the T10 onto quiet paved coastal tarmac.</desc>\n    <sym>Scenic Area</sym>\n    <type>Scenic Bay</type>\n  </wpt>\n  <wpt lat=\"41.550750\" lon=\"9.317470\">\n    <ele>25.0</ele>\n    <name>Palombaggia Bay (D258)</name>\n    <desc>Umbrella pines and red-granite headlands along Corsica's iconic southeastern cove.</desc>\n    <sym>Scenic Area</sym>\n    <type>Scenic Bay</type>\n  </wpt>\n  <wpt lat=\"41.591667\" lon=\"9.280278\">\n    <ele>45.0</ele>\n    <name>Porto-Vecchio - Old Town Cafes</name>\n    <desc>Coffee #1 (~35 km): Hilltop old-town square cafés and boulangeries overlooking the gulf.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.684327\" lon=\"9.372970\">\n    <ele>10.0</ele>\n    <name>Pinarello Bay (D468 Loop)</name>\n    <desc>Scenic bay detour off T10 with quiet waterfront espresso overlooking Pinarello island.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.698889\" lon=\"9.349444\">\n    <ele>40.0</ele>\n    <name>Sainte-Lucie - U Furnili Bakery</name>\n    <desc>Coffee #2 (~68 km): U Furnili Di U Palazzu for organic sourdough croissants and pastries.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"41.857820\" lon=\"9.404030\">\n    <ele>10.0</ele>\n    <name>Solenzara Harbor Finish</name>\n    <desc>Stage 1 finish at Solenzara's Côte des Nacres marina.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.017500\" lon=\"9.405556\">\n    <ele>16.0</ele>\n    <name>Ghisonaccia - L'Avenue Bakery</name>\n    <desc>Coffee #1 (~22 km): Organic coffee and pastries at L'Avenue (Route de Ghisoni) or Caffe di a Funtana before turning onto D344.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.096883\" lon=\"9.290650\">\n    <ele>260.0</ele>\n    <name>Defile de l'Inzecca (D344 Gorge)</name>\n    <desc>Natura 2000 granite river canyon along the Fiumorbo with rock tunnels and steady ~3.3% climbing.</desc>\n    <sym>Scenic Area</sym>\n    <type>Canyon</type>\n  </wpt>\n  <wpt lat=\"42.095833\" lon=\"9.278611\">\n    <ele>378.0</ele>\n    <name>Lac de Sampolo (378m)</name>\n    <desc>Emerald reservoir linking the Inzecca and Strette gorges along the north shore D344.</desc>\n    <sym>Scenic Area</sym>\n    <type>Scenic Lake</type>\n  </wpt>\n  <wpt lat=\"42.100500\" lon=\"9.242000\">\n    <ele>510.0</ele>\n    <name>Defile des Strette (D344)</name>\n    <desc>Second dramatic narrow canyon corridor climbing gently toward Ghisoni.</desc>\n    <sym>Scenic Area</sym>\n    <type>Canyon</type>\n  </wpt>\n  <wpt lat=\"42.104167\" lon=\"9.211667\">\n    <ele>650.0</ele>\n    <name>Ghisoni - Le Relais Finish</name>\n    <desc>Stage 2 finish (~58 km) beneath the Kyrie Eleison granite spires; coffee and crepes at Le Relais de Ghisoni.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.144167\" lon=\"9.190278\">\n    <ele>1311.0</ele>\n    <name>Col de Sorba (1311m)</name>\n    <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins on the kinder south side.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.171944\" lon=\"9.170278\">\n    <ele>760.0</ele>\n    <name>Vivario - Mountain Cafe</name>\n    <desc>Coffee #1 (~19 km): Mountain café right at the foot of the Col de Sorba descent.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.217500\" lon=\"9.173333\">\n    <ele>600.0</ele>\n    <name>Venaco - L'Ami du Pain</name>\n    <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.306389\" lon=\"9.151389\">\n    <ele>486.0</ele>\n    <name>Corte - Place Paoli Finish</name>\n    <desc>Stage 3 finish beneath the Citadel. Specialty Corsican espresso at Les Contes Infuses on Place Paoli.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.465278\" lon=\"9.203889\">\n    <ele>195.0</ele>\n    <name>Ponte-Leccia - Valley Bakery</name>\n    <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before heading north.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.547500\" lon=\"9.186389\">\n    <ele>450.0</ele>\n    <name>Pietralba - Les Portes de la Balagne</name>\n    <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.659444\" lon=\"9.058056\">\n    <ele>35.0</ele>\n    <name>Ostriconi Junction (T30 to D81 Lock)</name>\n    <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal gravel pistes.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.666139\" lon=\"9.141583\">\n    <ele>311.0</ele>\n    <name>Bocca di Vezzu (311m)</name>\n    <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Wide wild-maquis views.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.664167\" lon=\"9.229167\">\n    <ele>265.0</ele>\n    <name>Casta (D81)</name>\n    <desc>Agriates hamlet on D81 before the fast descent into Saint-Florent bay.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.681667\" lon=\"9.303056\">\n    <ele>10.0</ele>\n    <name>Saint-Florent Finish</name>\n    <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio (Outbound D80)</name>\n    <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.732778\" lon=\"9.366111\">\n    <ele>200.0</ele>\n    <name>Farinole (D80)</name>\n    <desc>Cliffside coastal rollers above the Gulf of Saint-Florent (all under 8%).</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza - Cliffside Terrace Cafes</name>\n    <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.846389\" lon=\"9.330833\">\n    <ele>360.0</ele>\n    <name>Canari (D80 Turnaround)</name>\n    <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n    <sym>Scenic Area</sym>\n    <type>Turnaround</type>\n  </wpt>\n  <wpt lat=\"42.785278\" lon=\"9.345000\">\n    <ele>120.0</ele>\n    <name>Nonza (Return South D80)</name>\n    <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n    <sym>Waypoint</sym>\n    <type>Village</type>\n  </wpt>\n  <wpt lat=\"42.698333\" lon=\"9.362222\">\n    <ele>100.0</ele>\n    <name>Patrimonio - Wine Village Espresso</name>\n    <desc>Coffee #2 (~52 km): Espresso among the hillside vineyards before climbing Col de Teghime on D81.</desc>\n    <sym>Cafe</sym>\n    <type>Coffee Stop</type>\n  </wpt>\n  <wpt lat=\"42.684722\" lon=\"9.373611\">\n    <ele>300.0</ele>\n    <name>Barbaggio (D81 Climb Lock)</name>\n    <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n    <sym>Waypoint</sym>\n    <type>Road Lock</type>\n  </wpt>\n  <wpt lat=\"42.676944\" lon=\"9.382778\">\n    <ele>536.0</ele>\n    <name>Col de Teghime (536m)</name>\n    <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n    <sym>Summit</sym>\n    <type>Col</type>\n  </wpt>\n  <wpt lat=\"42.700833\" lon=\"9.450278\">\n    <ele>15.0</ele>\n    <name>Bastia - Vieux-Port Finish</name>\n    <desc>Corsica at Fifty grand finish &amp; 50th birthday dinner at Bastia Old Port.</desc>\n    <sym>Flag, Red</sym>\n    <type>Finish</type>\n  </wpt>\n  <wpt lat=\"41.370000\" lon=\"9.181667\">\n    <ele>95.0</ele>\n    <name>Cap Pertusato Viewpoint (Opt +10km RT)</name>\n    <desc>Optional morning out-and-back from Bonifacio for panoramic cliff views back toward the citadel.</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.373333\" lon=\"9.144722\">\n    <ele>340.0</ele>\n    <name>Ponte Castirla (D18/D84 Gorge Entry)</name>\n    <desc>Junction north of Corte entering the Scala di Santa Regina granite gorge on D84.</desc>\n    <sym>Waypoint</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.343610\" lon=\"9.047220\">\n    <ele>673.0</ele>\n    <name>Scala di Santa Regina Turnaround</name>\n    <desc>Optional unladen afternoon spin from Corte (~38 km RT, +400m, 3-5% steady grade; keeps full day &lt;= 1,450m).</desc>\n    <sym>Scenic Area</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <wpt lat=\"42.773611\" lon=\"9.476944\">\n    <ele>10.0</ele>\n    <name>Erbalunga - Optional Flat Coffee (+20km RT)</name>\n    <desc>Optional flat east-coast spin north from Bastia on D80 to Erbalunga's pastel fishing harbor and Straboni &amp; Fils bakery.</desc>\n    <sym>Cafe</sym>\n    <type>Optional Extension</type>\n  </wpt>\n  <rte>\n    <name>C50 Full 5Days</name>\n    <desc>Complete 5-day pure-tarmac Corsica South-to-North traverse (May 23-29, 2027), every stage under 100 km, max 1,500 m climbing/day, max 6-7% climbs. Turquoise bays, Inzecca &amp; Strette canyons, Col de Sorba, Agriates, and Cap Corse cliffs.</desc>\n    <type>Road Cycling</type>\n    <rtept lat=\"41.386944\" lon=\"9.156944\">\n      <ele>20.0</ele>\n      <name>Bonifacio Start</name>\n      <desc>Stage 1 rollout from Bonifacio harbor north toward Santa Giulia and Palombaggia.</desc>\n      <sym>Flag, Green</sym>\n    </rtept>\n    <rtept lat=\"41.527590\" lon=\"9.274490\">\n      <ele>15.0</ele>\n      <name>Santa Giulia Bay (D258)</name>\n      <desc>Turquoise lagoon detour off the T10 onto quiet paved coastal tarmac.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"41.550750\" lon=\"9.317470\">\n      <ele>25.0</ele>\n      <name>Palombaggia Bay (D258)</name>\n      <desc>Umbrella pines and red-granite headlands along Corsica's iconic southeastern cove.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"41.591667\" lon=\"9.280278\">\n      <ele>45.0</ele>\n      <name>Porto-Vecchio - Old Town Cafes</name>\n      <desc>Coffee #1 (~35 km): Hilltop old-town square cafés and boulangeries overlooking the gulf.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.684327\" lon=\"9.372970\">\n      <ele>10.0</ele>\n      <name>Pinarello Bay (D468 Loop)</name>\n      <desc>Scenic bay detour off T10 with quiet waterfront espresso overlooking Pinarello island.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.698889\" lon=\"9.349444\">\n      <ele>40.0</ele>\n      <name>Sainte-Lucie - U Furnili Bakery</name>\n      <desc>Coffee #2 (~68 km): U Furnili Di U Palazzu for organic sourdough croissants and pastries.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"41.857820\" lon=\"9.404030\">\n      <ele>10.0</ele>\n      <name>Solenzara Harbor Finish</name>\n      <desc>Stage 1 finish at Solenzara's Côte des Nacres marina.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.017500\" lon=\"9.405556\">\n      <ele>16.0</ele>\n      <name>Ghisonaccia - L'Avenue Bakery</name>\n      <desc>Coffee #1 (~22 km): Organic coffee and pastries at L'Avenue (Route de Ghisoni) or Caffe di a Funtana before turning onto D344.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.096883\" lon=\"9.290650\">\n      <ele>260.0</ele>\n      <name>Defile de l'Inzecca (D344 Gorge)</name>\n      <desc>Natura 2000 granite river canyon along the Fiumorbo with rock tunnels and steady ~3.3% climbing.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.095833\" lon=\"9.278611\">\n      <ele>378.0</ele>\n      <name>Lac de Sampolo (378m)</name>\n      <desc>Emerald reservoir linking the Inzecca and Strette gorges along the north shore D344.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.100500\" lon=\"9.242000\">\n      <ele>510.0</ele>\n      <name>Defile des Strette (D344)</name>\n      <desc>Second dramatic narrow canyon corridor climbing gently toward Ghisoni.</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.104167\" lon=\"9.211667\">\n      <ele>650.0</ele>\n      <name>Ghisoni - Le Relais Finish</name>\n      <desc>Stage 2 finish (~58 km) beneath the Kyrie Eleison granite spires; coffee and crepes at Le Relais de Ghisoni.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.144167\" lon=\"9.190278\">\n      <ele>1311.0</ele>\n      <name>Col de Sorba (1311m)</name>\n      <desc>D69 summit (10.1 km, 6.35% avg, 6.9% max). Clean forested hairpins on the kinder south side.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.171944\" lon=\"9.170278\">\n      <ele>760.0</ele>\n      <name>Vivario - Mountain Cafe</name>\n      <desc>Coffee #1 (~19 km): Mountain café right at the foot of the Col de Sorba descent.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.217500\" lon=\"9.173333\">\n      <ele>600.0</ele>\n      <name>Venaco - L'Ami du Pain</name>\n      <desc>Coffee #2 (~29 km): Terraced hilltop village with L'Ami du Pain bakery and Bar de la Place.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.306389\" lon=\"9.151389\">\n      <ele>486.0</ele>\n      <name>Corte - Place Paoli Finish</name>\n      <desc>Stage 3 finish beneath the Citadel. Specialty Corsican espresso at Les Contes Infuses on Place Paoli.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.465278\" lon=\"9.203889\">\n      <ele>195.0</ele>\n      <name>Ponte-Leccia - Valley Bakery</name>\n      <desc>Coffee #1 (~22 km): Valley bakery stop at T20/T30 junction before heading north.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.547500\" lon=\"9.186389\">\n      <ele>450.0</ele>\n      <name>Pietralba - Les Portes de la Balagne</name>\n      <desc>Coffee #2 (~36 km): Boulangerie Les Portes de la Balagne right on the smooth T30 line. Stay on T30 (skip steep Lama ramp).</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.659444\" lon=\"9.058056\">\n      <ele>35.0</ele>\n      <name>Ostriconi Junction (T30 to D81 Lock)</name>\n      <desc>Turn right onto paved D81 crossing the Desert des Agriates. Ignore coastal gravel pistes.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.666139\" lon=\"9.141583\">\n      <ele>311.0</ele>\n      <name>Bocca di Vezzu (311m)</name>\n      <desc>D81 Agriates pass (6.3 km, 4.1% avg, 6.0% max). Wide wild-maquis views.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.664167\" lon=\"9.229167\">\n      <ele>265.0</ele>\n      <name>Casta (D81)</name>\n      <desc>Agriates hamlet on D81 before the fast descent into Saint-Florent bay.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.681667\" lon=\"9.303056\">\n      <ele>10.0</ele>\n      <name>Saint-Florent Finish</name>\n      <desc>Stage 4 coastal harbor finish on the Gulf of Saint-Florent.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio (Outbound D80)</name>\n      <desc>Turn left onto D80 heading north along the Cap Corse west coast.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.732778\" lon=\"9.366111\">\n      <ele>200.0</ele>\n      <name>Farinole (D80)</name>\n      <desc>Cliffside coastal rollers above the Gulf of Saint-Florent (all under 8%).</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza - Cliffside Terrace Cafes</name>\n      <desc>Coffee #1 (~19 km): Shaded square cafés beside the stone watchtower above the black-pebble beach.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.846389\" lon=\"9.330833\">\n      <ele>360.0</ele>\n      <name>Canari (D80 Turnaround)</name>\n      <desc>Gradient lock turnaround on D80. Turn south here to skip steep Col de Santa Lucia (10-12%) and Col de la Serra (12%).</desc>\n      <sym>Scenic Area</sym>\n    </rtept>\n    <rtept lat=\"42.785278\" lon=\"9.345000\">\n      <ele>120.0</ele>\n      <name>Nonza (Return South D80)</name>\n      <desc>Fast undulating return south along Cap Corse cliffs.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.698333\" lon=\"9.362222\">\n      <ele>100.0</ele>\n      <name>Patrimonio - Wine Village Espresso</name>\n      <desc>Coffee #2 (~52 km): Espresso among the hillside vineyards before climbing Col de Teghime on D81.</desc>\n      <sym>Cafe</sym>\n    </rtept>\n    <rtept lat=\"42.684722\" lon=\"9.373611\">\n      <ele>300.0</ele>\n      <name>Barbaggio (D81 Climb Lock)</name>\n      <desc>Locks route onto the gentler 14.3 km D81 climb (max 6.5%) and blocks the 9.9% direct shortcut.</desc>\n      <sym>Waypoint</sym>\n    </rtept>\n    <rtept lat=\"42.676944\" lon=\"9.382778\">\n      <ele>536.0</ele>\n      <name>Col de Teghime (536m)</name>\n      <desc>D81 summit (3.7% avg, 6.5% max) with panoramic views of both coasts before descending into Bastia.</desc>\n      <sym>Summit</sym>\n    </rtept>\n    <rtept lat=\"42.700833\" lon=\"9.450278\">\n      <ele>15.0</ele>\n      <name>Bastia - Vieux-Port Finish</name>\n      <desc>Corsica at Fifty grand finish &amp; 50th birthday dinner at Bastia Old Port.</desc>\n      <sym>Flag, Red</sym>\n    </rtept>\n  </rte>\n</gpx>\n"};
 
     // Hydrate all images and build ordered lightbox list
     const photoOrder = [];
