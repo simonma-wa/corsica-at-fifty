@@ -8,6 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <style>
     :root {
       --bg: #f7f3ec;
@@ -800,6 +802,105 @@
       .form-field.full { grid-column: auto; }
       .rsvp-form { padding: 1.6rem; }
     }
+    /* ROUTE MAP OVERVIEW */
+    .map-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 4.5rem 0;
+    }
+    .map-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .map-header h2 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 3.6vw, 2.8rem);
+      font-weight: 400;
+      line-height: 1.08;
+      margin-top: 0.35rem;
+    }
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+    #corsicaMap {
+      width: 100%;
+      height: 540px;
+      background: #e9e4da;
+      border: 1px solid var(--border);
+      z-index: 1;
+    }
+    .map-legend {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .map-stage-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 0.95rem 1.1rem;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.15s ease, background 0.2s ease;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      font-family: var(--sans);
+    }
+    .map-stage-btn:hover,
+    .map-stage-btn.active {
+      border-color: var(--ink);
+      background: #fff;
+      transform: translateY(-1px);
+    }
+    .map-swatch {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      margin-top: 0.32rem;
+      flex-shrink: 0;
+    }
+    .map-stage-title {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .map-stage-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+    .map-reset-btn {
+      align-self: flex-start;
+      background: transparent;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      padding: 0.55rem 1rem;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .map-reset-btn:hover {
+      background: var(--ink);
+      color: var(--bg);
+    }
+    @media (max-width: 900px) {
+      .map-grid { grid-template-columns: 1fr; }
+      #corsicaMap { height: 420px; }
+    }
   </style>
 </head>
 <body>
@@ -808,6 +909,7 @@
     <a href="#" class="nav-brand">Corsica at Fifty</a>
     <ul class="nav-links">
       <li><a href="#invitation">The Ride</a></li>
+      <li><a href="#route-map">Route Map</a></li>
       <li><a href="#day-1">Five Days</a></li>
       <li><a href="#cafes">Café Rhythm</a></li>
       <li><a href="#travel">Getting There</a></li>
@@ -878,6 +980,61 @@
             <span class="fact-val">21–23°C · Clear of French holidays</span>
           </div>
         </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ISLAND ROUTE MAP OVERVIEW -->
+  <section class="map-section" id="route-map">
+    <div class="container">
+      <div class="map-header">
+        <div>
+          <p class="kicker">Island Overview · South to North</p>
+          <h2>Bonifacio to Bastia, <em>at a Glance</em></h2>
+        </div>
+        <button type="button" class="map-reset-btn" id="mapResetBtn">Show All 5 Stages</button>
+      </div>
+
+      <div class="map-grid">
+        <div id="corsicaMap" aria-label="Interactive map of Corsica showing the 5-day cycling route"></div>
+
+        <div class="map-legend" id="mapLegend">
+          <button type="button" class="map-stage-btn" data-stage="0">
+            <span class="map-swatch" style="background:#a65738"></span>
+            <div>
+              <div class="map-stage-title">Day 1 · Bonifacio → Solenzara</div>
+              <div class="map-stage-meta">Mon, May 24 · Coastal cliffs &amp; turquoise coves</div>
+            </div>
+          </button>
+          <button type="button" class="map-stage-btn" data-stage="1">
+            <span class="map-swatch" style="background:#2b4c59"></span>
+            <div>
+              <div class="map-stage-title">Day 2 · Solenzara → Ghisoni</div>
+              <div class="map-stage-meta">Tue, May 25 · Bavella needles &amp; granite spine</div>
+            </div>
+          </button>
+          <button type="button" class="map-stage-btn" data-stage="2">
+            <span class="map-swatch" style="background:#56634d"></span>
+            <div>
+              <div class="map-stage-title">Day 3 · Ghisoni → Corte</div>
+              <div class="map-stage-meta">Wed, May 26 · Col de Sorba &amp; optional Scala gorge</div>
+            </div>
+          </button>
+          <button type="button" class="map-stage-btn" data-stage="3">
+            <span class="map-swatch" style="background:#b37a3b"></span>
+            <div>
+              <div class="map-stage-title">Day 4 · Corte → Saint-Florent</div>
+              <div class="map-stage-meta">Thu, May 27 · Perched villages &amp; Désert des Agriates</div>
+            </div>
+          </button>
+          <button type="button" class="map-stage-btn" data-stage="4">
+            <span class="map-swatch" style="background:#6e4756"></span>
+            <div>
+              <div class="map-stage-title">Day 5 · Saint-Florent → Bastia</div>
+              <div class="map-stage-meta">Fri, May 28 · Cap Corse cliffs &amp; 50th dinner</div>
+            </div>
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -1766,6 +1923,110 @@
       preview.classList.add('visible');
       window.location.href = 'mailto:?subject=' + encodeURIComponent('Corsica at Fifty (May 2027) — RSVP') + '&body=' + encodeURIComponent(msg);
     });
+
+    // ISLAND ROUTE MAP (Leaflet + GPX tracks)
+    (function initCorsicaMap() {
+      const mapEl = document.getElementById('corsicaMap');
+      if (!mapEl || typeof L === 'undefined') return;
+
+      const map = L.map('corsicaMap', {
+        scrollWheelZoom: false
+      }).setView([42.15, 9.12], 8);
+
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+        attribution: '&copy; OpenStreetMap &copy; CARTO',
+        maxZoom: 18
+      }).addTo(map);
+
+      const stages = [
+        { file: 'gpx/stage-1-bonifacio-solenzara.gpx', color: '#a65738', label: 'Day 1: Bonifacio → Solenzara' },
+        { file: 'gpx/stage-2-solenzara-ghisoni.gpx', color: '#2b4c59', label: 'Day 2: Solenzara → Ghisoni' },
+        { file: 'gpx/stage-3-ghisoni-corte.gpx', color: '#56634d', label: 'Day 3: Ghisoni → Corte' },
+        { file: 'gpx/stage-4-corte-saint-florent.gpx', color: '#b37a3b', label: 'Day 4: Corte → Saint-Florent' },
+        { file: 'gpx/stage-5-saint-florent-bastia.gpx', color: '#6e4756', label: 'Day 5: Saint-Florent → Bastia' }
+      ];
+
+      const towns = [
+        { name: 'Bonifacio (Start)', coords: [41.3874, 9.1594] },
+        { name: 'Solenzara', coords: [41.8558, 9.3992] },
+        { name: 'Ghisoni', coords: [42.1033, 9.2114] },
+        { name: 'Corte', coords: [42.3094, 9.1492] },
+        { name: 'Saint-Florent', coords: [42.6811, 9.3025] },
+        { name: 'Bastia (Finish)', coords: [42.6973, 9.4509] }
+      ];
+
+      towns.forEach((t) => {
+        L.circleMarker(t.coords, {
+          radius: 5,
+          color: '#1f1b18',
+          weight: 2,
+          fillColor: '#fbf8f3',
+          fillOpacity: 1
+        }).addTo(map).bindTooltip(t.name, { direction: 'right', offset: [6, 0] });
+      });
+
+      const polylines = new Array(stages.length);
+      const allBounds = L.latLngBounds();
+
+      Promise.all(
+        stages.map((s, idx) =>
+          fetch(s.file)
+            .then((r) => r.text())
+            .then((xmlText) => {
+              const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
+              const pts = Array.from(doc.querySelectorAll('trkpt')).map((pt) => [
+                parseFloat(pt.getAttribute('lat')),
+                parseFloat(pt.getAttribute('lon'))
+              ]);
+              if (!pts.length) return;
+              const line = L.polyline(pts, {
+                color: s.color,
+                weight: 4,
+                opacity: 0.9
+              }).addTo(map);
+              line.bindTooltip(s.label, { sticky: true });
+              polylines[idx] = line;
+              allBounds.extend(line.getBounds());
+            })
+            .catch(() => {})
+        )
+      ).then(() => {
+        if (allBounds.isValid()) {
+          map.fitBounds(allBounds, { padding: [24, 24] });
+        }
+      });
+
+      const buttons = document.querySelectorAll('.map-stage-btn');
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = parseInt(btn.dataset.stage, 10);
+          buttons.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          polylines.forEach((line, i) => {
+            if (!line) return;
+            line.setStyle({
+              opacity: i === idx ? 1 : 0.22,
+              weight: i === idx ? 5.5 : 3
+            });
+            if (i === idx) {
+              line.bringToFront();
+              map.fitBounds(line.getBounds(), { padding: [32, 32] });
+            }
+          });
+        });
+      });
+
+      document.getElementById('mapResetBtn').addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        polylines.forEach((line) => {
+          if (!line) return;
+          line.setStyle({ opacity: 0.9, weight: 4 });
+        });
+        if (allBounds.isValid()) {
+          map.fitBounds(allBounds, { padding: [24, 24] });
+        }
+      });
+    })();
   </script>
 </body>
 </html>
