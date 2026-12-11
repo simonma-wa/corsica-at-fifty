@@ -837,6 +837,9 @@
       border: 1px solid var(--border);
       z-index: 1;
     }
+    #corsicaMap .leaflet-tile-pane {
+      filter: saturate(0.72) sepia(0.1) contrast(0.96);
+    }
     .map-legend {
       display: flex;
       flex-direction: column;
@@ -1933,8 +1936,8 @@
         scrollWheelZoom: false
       }).setView([42.15, 9.12], 8);
 
-      L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap &copy; CARTO',
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors',
         maxZoom: 18
       }).addTo(map);
 
@@ -1974,7 +1977,7 @@
             .then((r) => r.text())
             .then((xmlText) => {
               const doc = new DOMParser().parseFromString(xmlText, 'application/xml');
-              const pts = Array.from(doc.querySelectorAll('trkpt')).map((pt) => [
+              const pts = Array.from(doc.querySelectorAll('trkpt, rtept')).map((pt) => [
                 parseFloat(pt.getAttribute('lat')),
                 parseFloat(pt.getAttribute('lon'))
               ]);
